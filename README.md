@@ -11309,6 +11309,12 @@ En esta sección se definen los líderes y colaboradores de cada aspecto conside
 
 En esta sección se presenta el Sprint Backlog correspondiente al Sprint 3, el cual contiene las historias de usuario e historias técnicas seleccionadas y las tareas definidas por el equipo para alcanzar el Sprint Goal establecido. Las 43 tasks se estimaron entre 4 y 8 horas cada una (264 horas en total) y se descompusieron a partir de los commits de cada repositorio, de modo que cada task corresponde a trabajo versionado en GitHub (sección 6.2.3.4).
 
+<p align="center">
+  <img src="assets/img/sprint3.jpeg" alt="Tablero del Sprint 3 en Trello" width="900" />
+</p>
+
+Enlace público del Board en Trello: [https://trello.com/b/E4Qydiov/sprint-3](https://trello.com/b/E4Qydiov/sprint-3)
+
 <table>
   <tr>
     <td colspan="1"><strong>Sprint #</strong></td>
