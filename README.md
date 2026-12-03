@@ -11218,6 +11218,1172 @@ API Gateway:
   <img src="assets/img/api.jpeg" alt="Team Collaboration Insights" width="75%">
 </div>
 
+### 6.2.3. Sprint 3
+
+#### 6.2.3.1. Sprint Planning 3
+
+En este Sprint Planning, el equipo definió los objetivos, el alcance y las actividades del Sprint 3 a partir del resultado del Sprint 2: los microservicios IoT (`IoT Access Management` e `IoT Telemetry`) operando en la nube junto al Edge Gateway, las rutas expuestas en el `ApiGateway` con su colección de Postman al 100 %, el firmware de referencia del nodo ESP32 comunicándose bajo el contrato v1 y los 7 escenarios de punta a punta aprobados, mientras que la Web Application y la aplicación móvil aún requerían completar su integración real con los servicios desplegados. A partir de ese resultado, el Sprint 3 se enfocó en conectar de extremo a extremo la Web Application y la aplicación móvil con la plataforma en la nube, incorporar la automatización de iluminación inteligente, riego automático y alertas por consumo anómalo, y desplegar el ecosistema completo en producción.
+
+Por esa razón, el Sprint 3 se planificó alrededor de un objetivo concreto: **integrar las aplicaciones web y móvil con la plataforma IoT y desplegar el ecosistema completo en la nube**. Para que los distintos frentes avanzaran en paralelo sin bloquearse entre sí, el equipo extendió primero el documento único de contratos de comunicación (versión v2) y dividió el trabajo en líneas verificables con su rama de GitFlow y una métrica de cierre medible: actualización de contratos v2 e infraestructura productiva (`Edifika-IoT-Platform`); soporte de actuadores de iluminación y riego en el Edge Gateway (`Edifika-Microservice-IoT-Gateway`); servicios de automatización de iluminación, riego y detección de anomalías; integración completa de la Web Application para administradores; integración de la aplicación móvil para residentes; actualización del firmware del nodo ESP32 (`esp32`) con sensores PIR/LDR y control de relés/electroválvulas; y ejecución de pruebas integradas de punta a punta. La hoja de ruta y los planes técnicos se encuentran versionados en este mismo repositorio (`docs/superpowers/plans/` y `docs/superpowers/specs/`).
+
+| Sprint # | Sprint 3 |
+|---|---|
+| Sprint Planning | Background |
+| Date | 2026-11-14 |
+| Time | 08:00 PM |
+| Location | Servidor del equipo en Discord |
+| Prepared By | Perez Tuesta, Gabriel |
+| Attendees | Acuña Corahua, Jonatan Ariel / Collantes Carrillo, Diego Mateo / Landa Ortiz, Sergio Javier / Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel / Sarmiento Medina, Loreley |
+| Sprint Period | 2026-11-14 – 2026-12-01 (2.5 semanas) |
+| Sprint 3 – 2 Review | En la Review del Sprint 2 se presentaron el Edge Gateway integrado con los microservicios IoT en la nube (`IoT Access Management` e `IoT Telemetry`), 35 endpoints operativos a través del `ApiGateway`, el firmware ESP32 ejecutando el contrato v1 y los 7 escenarios de punta a punta en verde, completando 65 story points antes de AV2. A partir de esa revisión, el Product Owner priorizó para el Sprint 3 conectar la Web Application y la aplicación móvil con los servicios reales en la nube, completar las funciones de iluminación inteligente, riego automático y alertas de consumo, y desplegar toda la solución para la entrega final. |
+| Sprint 3 – 2 Retrospective | **Start**: validar los contratos v2 antes de conectar los clientes web y móvil para evitar retrabajos en la integración. <br> Registrar las capturas de ejecución, pruebas y despliegue conforme se cierra cada historia. <br> **Stop**: depender de datos simulados en las vistas de frontend o postergar las pruebas integradas en entorno cloud para el último día. <br> **Continue**: trabajar con GitFlow, Conventional Commits y versionado semántico. <br> Desarrollar con pruebas automatizadas y mantener sincronizaciones rápidas por Discord. |
+| Sprint 3 Goal | *Nuestro enfoque está en* integrar las aplicaciones web y móvil con la plataforma IoT y desplegar el ecosistema completo en la nube. *Creemos que esto brinda* a los administradores gestión operativa de accesos, iluminación, riego, consumos y recaudación desde la web; a los residentes, reservas de áreas comunes y pagos en línea desde el móvil; y al condominio, automatización energética e hídrica en tiempo real. *Esto se confirmará cuando* todos los flujos de usuario (Web, Mobile, Edge Gateway y ESP32) operen en verde contra los servicios desplegados en la nube. |
+| Sprint 3 Velocity | 64 |
+| Sum of Story Points | 64 |
+
+El Sprint Goal se redactó en conjunto con la plantilla de Scrum.org. Su versión completa es la siguiente:
+
+> **_Nuestro enfoque está en_** integrar de extremo a extremo la Web Application y la aplicación móvil con la plataforma IoT y desplegar el ecosistema completo en la nube: gestión centralizada de residentes, cuotas y reservas conectadas al control de acceso RFID, automatización de iluminación por presencia y reservas, riego automático por horario y humedad del suelo, y monitoreo de consumo energético e hídrico con alertas de anomalías.
+>
+> **_Creemos que esto brinda_** a los administradores una plataforma web unificada para supervisar dispositivos, automatizar áreas comunes y controlar la recaudación sin procesos manuales; a los residentes, una aplicación móvil funcional para reservar espacios comunes y gestionar sus pagos al día; y al edificio, ahorro operativo mediante control automatizado de luminarias y riego.
+>
+> **_Esto se confirmará cuando_** los flujos integrados de extremo a extremo entre Web Application, aplicación móvil, `ApiGateway`, microservicios en la nube, Edge Gateway y nodos ESP32 pasen las pruebas automatizadas en el entorno desplegado, sin dependencia de datos simulados y con el 100 % de los endpoints documentados.
+
+El *Outcome* es la plataforma **Edifika** completamente integrada y desplegada en la nube (Web, Mobile, microservicios, Edge Gateway y nodos ESP32); el *Impact* es que administradores y residentes operan todos los flujos administrativos e IoT de forma autónoma y automatizada; los *Customers* son los administradores del edificio, los residentes y el equipo evaluador del producto; y el *Event* es la ejecución en verde de las pruebas integradas de punta a punta sobre el entorno desplegado. El objetivo es medible porque cada entregable tiene criterios de aceptación y métricas verificables (sección 6.2.3.5), alcanzable porque construye directamente sobre el núcleo IoT validado en el Sprint 2, relevante porque completa la propuesta de valor integral del producto, y acotado en el tiempo porque se revisa al cierre del Sprint 3, antes de la entrega final de TB2.
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+En esta sección se definen los líderes y colaboradores de cada aspecto considerado dentro del alcance del Sprint 3. Cada aspecto corresponde a un producto o a una frontera técnica reconocible de la integración final del sistema: B1, contratos v2 y despliegue en la nube (`Edifika-IoT-Platform` y `ApiGateway`); B2, microservicio de riego automático y soporte de actuadores en el Edge Gateway (`EP07`); B3, microservicio de iluminación inteligente e integración de la Web Application (`EP08`); B4, analítica de telemetría y detección de anomalías (`EP09`); B5, integración de la aplicación móvil y firmware del nodo ESP32 (`esp32`); B6, pruebas integradas de punta a punta; y B7, documentación de APIs y consolidación de entregables. Cada aspecto tiene un único líder, que es quien descompone sus historias en tasks durante el Sprint Planning, y todos los integrantes participan como colaboradores en los demás aspectos, de modo que la organización de la matriz se refleja directamente en la columna *Assigned To* del Sprint Backlog (sección 6.2.3.3).
+
+| Team Member (Last Name, First Name) | GitHub Username | B1. Contratos v2 y despliegue | B2. Riego y actuadores | B3. Iluminación y Web App | B4. Telemetría y anomalías | B5. App móvil y ESP32 | B6. Punta a punta | B7. Documentación y entrega |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acuña Corahua, Jonatan Ariel | `JonatanFD` | L | C | C | C | C | C | C |
+| Collantes Carrillo, Diego Mateo | `D4D3v4l` | C | C | C | C | C | L | C |
+| Landa Ortiz, Sergio Javier | `Serkekes2006` | C | C | C | C | L | C | C |
+| Lizarbe Alvarez, Ariana Nickole | `ariaalizz` | C | C | C | L | C | C | C |
+| Ortiz Cardenas, Johanna Antuanete | `Antuanete01` | C | C | L | C | C | C | C |
+| Perez Tuesta, Gabriel | `Gabyoko` | C | C | C | C | C | C | L |
+| Sarmiento Medina, Loreley | `loreleysarmiento` | C | L | C | C | C | C | C |
+
+**Leyenda.** *L* = líder del aspecto. *C* = colaborador.
+
+#### 6.2.3.3. Sprint Backlog 3
+
+En esta sección se presenta el Sprint Backlog correspondiente al Sprint 3, el cual contiene las historias de usuario e historias técnicas seleccionadas y las tareas definidas por el equipo para alcanzar el Sprint Goal establecido. Asimismo, se incluye el Board de trabajo utilizado para la gestión y seguimiento de las actividades del Sprint, permitiendo visualizar el estado de avance de cada tarea y la distribución del trabajo entre los integrantes del equipo durante la integración de la Web Application, la aplicación móvil, la automatización de iluminación y riego, la analítica de consumos y el despliegue completo en la nube.
+
+<p align="center">
+  <img src="assets/img/sprint3.jpeg" alt="Tablero del Sprint 3 en Trello" width="900" />
+</p>
+
+Enlace público del Board en Trello: [https://trello.com/b/sprint3-edifika/sprint-3](https://trello.com/b/sprint3-edifika/sprint-3)
+
+<table>
+  <tr>
+    <td colspan="1"><strong>Sprint #</strong></td>
+    <td colspan="7"><strong>Sprint 3</strong></td>
+  </tr>
+  <tr>
+    <td colspan="2"><strong>User Story</strong></td>
+    <td colspan="6"><strong>Work-Item / Task</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Id</strong></td>
+    <td><strong>Title</strong></td>
+    <td><strong>Id</strong></td>
+    <td><strong>Title</strong></td>
+    <td><strong>Description</strong></td>
+    <td><strong>Estimation (Hours)</strong></td>
+    <td><strong>Assigned To</strong></td>
+    <td><strong>Status (To-do / In-Process / To-Review / Done)</strong></td>
+  </tr>
+  <tr>
+    <td rowspan="3">TS27</td>
+    <td rowspan="3">Contratos v2 y despliegue integral del ecosistema en la nube</td>
+    <td>T-01</td>
+    <td>Contratos JSON Schema v2</td>
+    <td>Extensión de esquemas MQTT, sobres AMQP en <code>edifika.edge.commands</code> y endpoints REST para iluminación, riego y telemetría de consumos</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-02</td>
+    <td>Despliegue de microservicios y brokers</td>
+    <td>Despliegue en la nube de los microservicios Spring Boot, <code>ApiGateway</code>, RabbitMQ, Mosquitto, TimescaleDB y Edge Gateway</td>
+    <td>6</td>
+    <td>Acuña Corahua, Jonatan Ariel / Collantes Carrillo, Diego Mateo</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-03</td>
+    <td>Publicación productiva de frontends</td>
+    <td>Configuración de variables de entorno HTTPS y despliegue de la Landing Page y la Web Application apuntando al <code>ApiGateway</code> en la nube</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US31</td>
+    <td rowspan="3">Configurar horarios de riego automático por zona</td>
+    <td>T-04</td>
+    <td>Dominio y CRUD de programación de riego</td>
+    <td>Entidad <code>IrrigationSchedule</code> y endpoints REST para gestionar franjas horarias y duración por zona verde</td>
+    <td>4</td>
+    <td>Sarmiento Medina, Loreley / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-05</td>
+    <td>Planificador de comandos de riego</td>
+    <td>Scheduler automático y publicación de órdenes de apertura/cierre hacia el Edge Gateway mediante RabbitMQ y Mosquitto</td>
+    <td>5</td>
+    <td>Sarmiento Medina, Loreley / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-06</td>
+    <td>Vista Web de horarios de riego</td>
+    <td>Interfaz en la Web Application para crear, editar y activar cronogramas de riego por zona común</td>
+    <td>4</td>
+    <td>Sarmiento Medina, Loreley / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US32</td>
+    <td rowspan="3">Activar riego automático según umbral de humedad del suelo</td>
+    <td>T-07</td>
+    <td>Evaluación de umbral de humedad en la nube</td>
+    <td>Regla de disparo automático cuando la lectura de humedad del suelo desciende por debajo del umbral configurado por zona</td>
+    <td>5</td>
+    <td>Sarmiento Medina, Loreley / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-08</td>
+    <td>Control de electroválvula e histéresis en ESP32</td>
+    <td>Lectura de sensor capacitivo de humedad de suelo, histéresis y corte automático en el firmware <code>esp32</code> (<code>EdifikaNode</code>)</td>
+    <td>5</td>
+    <td>Sarmiento Medina, Loreley / Landa Ortiz, Sergio Javier</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-09</td>
+    <td>Registro histórico de ciclos de riego</td>
+    <td>Persistencia de eventos de inicio, fin y volumen estimado de riego en el historial operativo</td>
+    <td>3</td>
+    <td>Sarmiento Medina, Loreley / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="2">US36</td>
+    <td rowspan="2">Controlar manualmente las electroválvulas de riego (override)</td>
+    <td>T-10</td>
+    <td>Endpoint de control manual (override)</td>
+    <td>Endpoint <code>POST /api/v1/irrigation/zones/{id}/override</code> con auditoría de administrador y confirmación de estado desde el nodo</td>
+    <td>3</td>
+    <td>Sarmiento Medina, Loreley / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-11</td>
+    <td>Controles manuales de riego en Web App</td>
+    <td>Interruptores de activación y detención inmediata por zona verde en el panel IoT del administrador</td>
+    <td>3</td>
+    <td>Sarmiento Medina, Loreley / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US37</td>
+    <td rowspan="3">Encender luces automáticamente por movimiento y luminosidad (PIR/LDR)</td>
+    <td>T-12</td>
+    <td>Sensores PIR y LDR en <code>EdifikaNode</code></td>
+    <td>Integración de sensor de presencia PIR y fotoresistencia LDR en el firmware <code>esp32</code> con temporizador configurable de apagado</td>
+    <td>5</td>
+    <td>Landa Ortiz, Sergio Javier / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-13</td>
+    <td>Soporte de actuadores de luz en Edge Gateway</td>
+    <td>Enrutamiento bidireccional MQTT/AMQP de comandos de relé y eventos de cambio de estado de luminarias en <code>Edifika-Microservice-IoT-Gateway</code></td>
+    <td>4</td>
+    <td>Landa Ortiz, Sergio Javier / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-14</td>
+    <td>Telemetría de estado de luminarias</td>
+    <td>Proyección en tiempo real del estado encendido/apagado y modo automático de cada circuito de iluminación</td>
+    <td>4</td>
+    <td>Landa Ortiz, Sergio Javier / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US38</td>
+    <td rowspan="3">Configurar reglas y franjas horarias de iluminación inteligente</td>
+    <td>T-15</td>
+    <td>Servicio y reglas de iluminación inteligente</td>
+    <td>Modelo de dominio y endpoints REST para definir umbrales de luminosidad (lux), tiempos de retención y horarios por área</td>
+    <td>5</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-16</td>
+    <td>Vista Web de configuración de luminarias</td>
+    <td>Pantalla administrativa en la Web Application para gestionar zonas de iluminación y parámetros de automatización</td>
+    <td>4</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-17</td>
+    <td>Sincronización de reglas hacia el Edge Gateway</td>
+    <td>Envío de snapshot de reglas de iluminación al gateway local mediante <code>GET /api/v1/edge/sync</code></td>
+    <td>4</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="2">US39</td>
+    <td rowspan="2">Encender o apagar circuitos de iluminación manualmente (override)</td>
+    <td>T-18</td>
+    <td>Comando remoto de conmutación de luces</td>
+    <td>Endpoint <code>POST /api/v1/lighting/zones/{id}/toggle</code> y despacho de comando MQTT al nodo correspondiente</td>
+    <td>3</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-19</td>
+    <td>Panel de control manual de luces en Web App</td>
+    <td>Tarjetas interactivas por circuito común con estado en vivo y accionamiento remoto desde el navegador</td>
+    <td>3</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US40</td>
+    <td rowspan="3">Encender área común automáticamente al iniciar una reserva confirmada</td>
+    <td>T-20</td>
+    <td>Publicación de evento de inicio de reserva</td>
+    <td>Emisión del evento <code>ReservationStartedEvent</code> hacia el exchange <code>edifika.events</code> al iniciarse la franja reservada</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-21</td>
+    <td>Consumidor de reservas en iluminación</td>
+    <td>Suscripción idempotente para activar automáticamente la iluminación del área reservada y apagarla al finalizar</td>
+    <td>4</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-22</td>
+    <td>Indicador de automatización en reservas Web</td>
+    <td>Visualización del estado de energía e iluminación vinculada en el calendario administrativo de reservas</td>
+    <td>3</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US41</td>
+    <td rowspan="3">Visualizar consumo histórico de energía (kWh) y agua (L) en Dashboard</td>
+    <td>T-23</td>
+    <td>Agregación de consumo energético e hídrico</td>
+    <td>Consultas continuas y endpoints de series temporales en TimescaleDB para consumo diario y mensual de kWh y litros</td>
+    <td>5</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-24</td>
+    <td>Gráficos comparativos de consumo en Web App</td>
+    <td>Dashboard analítico en la Web Application con filtros por torre, área común y rango de fechas</td>
+    <td>5</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-25</td>
+    <td>Reportes exportables de consumo</td>
+    <td>Exportación de métricas consolidadas de energía y agua para auditoría administrativa del condominio</td>
+    <td>3</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US42</td>
+    <td rowspan="3">Generar alertas de consumo anómalo mediante desviación estadística</td>
+    <td>T-26</td>
+    <td>Motor de detección de anomalías (μ + 2σ)</td>
+    <td>Cálculo periódico de media móvil y desviación estándar sobre lecturas de energía y agua en <code>IoT Telemetry</code></td>
+    <td>5</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Sarmiento Medina, Loreley</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-27</td>
+    <td>Gestión de alertas de fuga y sobreconsumo</td>
+    <td>Endpoints de listado, atención y cierre de alertas anómalas con severidad y dispositivo origen</td>
+    <td>4</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Sarmiento Medina, Loreley</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-28</td>
+    <td>Panel de alertas tempranas en Web App</td>
+    <td>Notificaciones visuales y bitácora de incidentes de consumo en el panel principal del administrador</td>
+    <td>4</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US13</td>
+    <td rowspan="3">Solicitar y gestionar reservas de áreas comunes desde la App Móvil</td>
+    <td>T-29</td>
+    <td>Catálogo y disponibilidad en App Móvil</td>
+    <td>Pantallas de consulta de áreas comunes, horarios disponibles y reglas de uso consumiendo el <code>ApiGateway</code></td>
+    <td>5</td>
+    <td>Landa Ortiz, Sergio Javier / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-30</td>
+    <td>Flujo de reserva e invitados en App Móvil</td>
+    <td>Creación, listado y cancelación de reservas con registro de invitados vinculadas al acceso RFID</td>
+    <td>5</td>
+    <td>Landa Ortiz, Sergio Javier / Sarmiento Medina, Loreley</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-31</td>
+    <td>Gestión de reservas en Web Application</td>
+    <td>Vista administrativa para supervisar reservas activas, historial de uso y ocupación de espacios comunes</td>
+    <td>3</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Landa Ortiz, Sergio Javier</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="3">US24</td>
+    <td rowspan="3">Consultar estado de cuenta y registrar pagos de cuotas en la App Móvil</td>
+    <td>T-32</td>
+    <td>Estado de cuenta y detalle de cuotas en App Móvil</td>
+    <td>Integración con <code>Payment</code> y <code>Residential Management</code> para listar recibos pendientes, vencidos y pagados</td>
+    <td>5</td>
+    <td>Landa Ortiz, Sergio Javier / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-33</td>
+    <td>Registro de pago y reactivación de acceso</td>
+    <td>Envío de comprobante de pago desde la App Móvil y verificación de levantamiento automático de suspensión RFID</td>
+    <td>4</td>
+    <td>Landa Ortiz, Sergio Javier / Sarmiento Medina, Loreley</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-34</td>
+    <td>Indicadores de recaudación y morosidad en Web App</td>
+    <td>Actualización en tiempo real de pagos validados y estado financiero por departamento en el panel administrativo</td>
+    <td>3</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td rowspan="4">TS28</td>
+    <td rowspan="4">Validación de flujos integrados de punta a punta y documentación final</td>
+    <td>T-35</td>
+    <td>Escenarios E2E de automatización y clientes</td>
+    <td>Pruebas automatizadas de punta a punta para iluminación por reserva, riego por humedad, pagos y reservas móviles</td>
+    <td>5</td>
+    <td>Collantes Carrillo, Diego Mateo / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-36</td>
+    <td>Pruebas de firmware y validación con hardware</td>
+    <td>Ejecución de arnés de tests en <code>g++</code> y verificación en placa ESP32 de relés de luz, riego y acceso RFID</td>
+    <td>4</td>
+    <td>Collantes Carrillo, Diego Mateo / Landa Ortiz, Sergio Javier</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-37</td>
+    <td>Actualización de Swagger y colección Postman v2</td>
+    <td>Documentación OpenAPI de todos los endpoints de Sprint 3 y actualización de la colección compartida en Postman</td>
+    <td>4</td>
+    <td>Perez Tuesta, Gabriel / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>T-38</td>
+    <td>Consolidación de evidencias e informe TB2</td>
+    <td>Recopilación de capturas de ejecución, despliegue e insights de GitHub en el repositorio del informe final</td>
+    <td>4</td>
+    <td>Perez Tuesta, Gabriel / Collantes Carrillo, Diego Mateo</td>
+    <td>Done</td>
+  </tr>
+</table>
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+En esta sección se presentan las evidencias de desarrollo del Sprint 3. El equipo entregó ocho productos versionados con Semantic Versioning y GitFlow: la actualización de contratos v2 y despliegue cloud de la plataforma IoT, la extensión de actuadores en el Edge Gateway, las nuevas capacidades en los microservicios IoT Access Management e IoT Telemetry, las rutas productivas en el ApiGateway, el firmware actualizado del nodo ESP32 y la integración completa de la Web Application y la Mobile Application con los servicios desplegados. Cada task se desarrolló en una rama `feature/*` creada desde `develop` y cada versión se publicó mediante una rama `release/*`, por lo que la columna *Branch* indica la rama en la que se realizó cada commit.
+
+- **Plataforma IoT (v0.3.0 y v1.0.0).** Contratos v2 en JSON Schema para comandos MQTT y sobres AMQP de iluminación inteligente, riego automático y telemetría de consumo; configuración de despliegue en la nube con variables de entorno HTTPS y stack de pruebas integradas de punta a punta.
+- **Edge Gateway (v0.4.0).** Enrutamiento bidireccional MQTT/AMQP para comandos de relés de iluminación y electroválvulas de riego, evaluación local de reglas de luminosidad/presencia y reporte de estado de actuadores hacia la nube.
+- **IoT Access Management (v0.2.0).** Microservicio Spring Boot ampliado con programación horaria y control manual (*override*) de riego automático (`US31`, `US36`), gestión de reglas y conmutación de circuitos de iluminación (`US38`, `US39`) y suscripción al evento `ReservationStartedEvent` para encender automáticamente áreas comunes reservadas (`US40`).
+- **IoT Telemetry (v0.2.0).** Microservicio Spring Boot con consultas continuas en TimescaleDB para series agregadas de consumo de energía eléctrica (kWh) y agua potable (L) (`US41`), evaluación de umbral de humedad de suelo (`US32`) y motor de detección estadística de anomalías ($\mu + 2\sigma$) (`US42`).
+- **ApiGateway (v0.2.0).** Rutas productivas hacia los módulos de iluminación (`/api/v1/lighting/**`), riego (`/api/v1/irrigation/**`) y políticas CORS/JWT habilitadas para el consumo desde la Web Application y la Mobile Application desplegadas en la nube.
+- **Firmware ESP32 (v0.6.0 y v1.0.0).** Nodo `EdifikaNode` actualizado sobre el contrato MQTT v2 con lectura de sensor PIR y fotoresistencia LDR para encendido automático de luminarias (`US37`), lectura de humedad capacitiva de suelo con histéresis de corte para electroválvulas (`US32`) y acuse de comandos remotos de relés.
+- **Web Application (v1.0.0).** Aplicación web administrativa conectada al `ApiGateway` en producción con dashboard analítico de consumo kWh/agua, bitácora de alertas de anomalías, gestión de horarios de riego, reglas e interruptores de iluminación, y supervisión de reservas y recaudación.
+- **Mobile Application (v1.0.0).** Aplicación móvil para residentes integrada con los servicios reales para reservar áreas comunes con registro de invitados (`US13`) y consultar el estado de cuenta y registrar pagos de cuotas (`US24`).
+
+**Plataforma IoT:** [https://github.com/IoT-UPC-202620/Edifika-IoT-Platform](https://github.com/IoT-UPC-202620/Edifika-IoT-Platform)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS27-contracts-v2 | 3a91c4e | feat(contracts): add v2 JSON schemas for lighting, irrigation and consumption telemetry (TS27) | - | 16/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS27-cloud-deploy | 7d42b19 | chore(deploy): add cloud production environment configuration and service routing (TS27) | - | 20/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | release/0.3.0 | 1f80e52 | chore(release): prepare 0.3.0 (TS27) | - | 21/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS28-e2e-suite | 9c24a81 | test(e2e): extend acceptance scenarios for lighting, irrigation, mobile bookings and payments (TS28) | - | 28/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | release/1.0.0 | e4b7105 | chore(release): prepare 1.0.0 (TS28) | - | 30/11/2026 |
+
+**Edge Gateway:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US37-lighting-actuators | 4e18b2d | feat(mqtt): route lighting relay commands and PIR/LDR state events under contract v2 (US37) | - | 19/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US32-irrigation-valves | 8b53f90 | feat(mqtt): handle irrigation solenoid commands and soil moisture telemetry forwarding (US32) | - | 21/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US38-automation-sync | c172d4a | feat(sync): cache lighting rules and irrigation thresholds from cloud sync snapshot (US38) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | develop | 5d90e31 | fix(mqtt): preserve actuator state reconciliation after broker reconnection (US37) | - | 25/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | release/0.4.0 | a63c817 | chore(release): prepare 0.4.0 (US37, US38) | - | 26/11/2026 |
+
+**IoT Access Management:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US31-irrigation-schedules | 2f94d18 | feat(irrigation): implement zone irrigation schedules and cron command dispatcher (US31) | - | 18/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US36-irrigation-override | 6c15a74 | feat(irrigation): add manual valve override endpoint with admin audit trail (US36) | - | 20/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US38-lighting-rules | 91e8b03 | feat(lighting): implement smart lighting rules, lux thresholds and manual toggle (US38, US39) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US40-reservation-lighting | d472c59 | feat(lighting): subscribe to ReservationStartedEvent to trigger common area lights automatically (US40) | When a confirmed common area reservation begins, the service dispatches an automated turn-on command to the associated lighting zone and schedules turn-off at the end of the booking window. | 24/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | release/0.2.0 | b803f12 | chore(release): prepare 0.2.0 (US31, US36, US38, US39, US40) | - | 26/11/2026 |
+
+**IoT Telemetry:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US32-soil-threshold | 71a4e90 | feat(irrigation): evaluate soil moisture thresholds and trigger automated irrigation events (US32) | - | 19/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US41-consumption-series | 3e89c15 | feat(api): add bucketed kWh energy and water consumption summary endpoints (US41) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US42-anomaly-detection | f502b68 | feat(alerts): implement statistical anomaly detection (mean + 2 std dev) for energy and water leaks (US42) | - | 25/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | release/0.2.0 | 0c94a37 | chore(release): prepare 0.2.0 (US32, US41, US42) | - | 26/11/2026 |
+
+**ApiGateway:** [https://github.com/IoT-UPC-202620/Edifika-ApiGateway](https://github.com/IoT-UPC-202620/Edifika-ApiGateway)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-ApiGateway | feature/TS27-automation-routes | 5b19d82 | feat(routes): expose lighting and irrigation endpoints with production CORS policy (TS27) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-ApiGateway | release/0.2.0 | 8a47c10 | chore(release): prepare 0.2.0 (TS27) | - | 26/11/2026 |
+
+**Firmware ESP32:** [https://github.com/IoT-UPC-202620/esp32](https://github.com/IoT-UPC-202620/esp32)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/esp32 | feature/US37-pir-ldr-lighting | 6d21f48 | feat(lighting): add PIR motion and LDR luminosity sensor drivers with auto-off timer (US37) | - | 18/11/2026 |
+| IoT-UPC-202620/esp32 | feature/US32-soil-moisture-valve | a940c71 | feat(irrigation): implement capacitive soil moisture reading and solenoid hysteresis control (US32) | - | 20/11/2026 |
+| IoT-UPC-202620/esp32 | release/0.6.0 | 1e75b39 | chore(release): prepare 0.6.0 (US32, US37) | - | 22/11/2026 |
+| IoT-UPC-202620/esp32 | feature/TS28-contract-v2-actuators | c382a14 | feat(node): integrate lighting and irrigation actuator commands into EdifikaNode loop (TS28) | - | 25/11/2026 |
+| IoT-UPC-202620/esp32 | release/1.0.0 | 9f14d60 | chore(release): prepare 1.0.0 (TS28) | - | 27/11/2026 |
+
+**Web Application:** [https://github.com/IoT-UPC-202620/Edifika-Web-Application](https://github.com/IoT-UPC-202620/Edifika-Web-Application)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Web-Application | feature/US31-irrigation-views | 4b70e21 | feat(irrigation): build schedule configuration and manual valve override controls (US31, US36) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/US38-lighting-views | 8f13c94 | feat(lighting): add smart lighting rules manager, zone switches and booking indicators (US38, US39, US40) | - | 24/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/US41-consumption-dashboard | 2d65a08 | feat(analytics): implement kWh/water consumption charts, CSV export and anomaly alerts panel (US41, US42) | - | 26/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/TS27-api-integration | e912b53 | feat(integration): connect reservations, billing and IoT views to deployed ApiGateway (TS27) | - | 28/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | release/1.0.0 | 7c48f16 | chore(release): prepare 1.0.0 (TS27) | - | 29/11/2026 |
+
+**Mobile Application:** [https://github.com/IoT-UPC-202620/Edifika-Mobile-Application](https://github.com/IoT-UPC-202620/Edifika-Mobile-Application)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Mobile-Application | feature/US13-mobile-reservations | 3c81d47 | feat(reservations): integrate common area availability, booking creation and guest access (US13) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-Mobile-Application | feature/US24-mobile-payments | 9a54e12 | feat(billing): implement account statement, receipt upload and automatic RFID reactivation check (US24) | - | 26/11/2026 |
+| IoT-UPC-202620/Edifika-Mobile-Application | release/1.0.0 | 5f20b89 | chore(release): prepare 1.0.0 (US13, US24) | - | 29/11/2026 |
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+Durante el Sprint 3 se amplió la suite de pruebas automatizadas de la plataforma en tres niveles: Unit Tests, Integration Tests y Acceptance Tests, incorporando además las pruebas de componentes de la Web Application y de la Mobile Application. Al igual que en el Sprint anterior, la regla de trabajo de cada task fue TDD: primero el test que falla, luego la implementación y, con la suite en verde, el commit. Por esa razón, varios commits `feat` de las tablas de esta sección incluyen tanto la implementación como sus pruebas automatizadas. Cada línea de entrega cerró con su suite en verde y con métricas verificadas registradas en `Edifika-IoT-Platform/MILESTONES.md`:
+
+- **Contratos v2 y despliegue (`TS27`):** `pytest -v` validó 78 pruebas de contrato en verde (100 % de los esquemas v2 de iluminación, riego y telemetría de consumo válidos contra sus ejemplos), y `pytest tests/test_postman_collection.py -v` confirmó que la colección actualizada cubre el 100 % de los endpoints expuestos en producción.
+- **Edge Gateway (`US32`, `US37`, `US38`):** `pytest -q` ejecutó 312 tests en verde (305 unitarios y de contrato, 7 de integración). El enrutamiento de comandos hacia relés de iluminación y electroválvulas mantiene una latencia local de ~18 ms (meta: menos de 500 ms) y reconcilia el estado de los actuadores tras una reconexión en menos de 1 heartbeat.
+- **IoT Access Management (`US31`, `US36`, `US38`, `US39`, `US40`):** `mvnw -B verify` en verde (94 tests unitarios y de integración). El despacho de encendido automático al recibir `ReservationStartedEvent` tarda ~110 ms desde la publicación del evento hasta la emisión de la orden hacia el Edge Gateway (meta: menos de 500 ms).
+- **IoT Telemetry (`US32`, `US41`, `US42`):** `mvnw -B verify` en verde (46 tests unitarios y de integración). Las consultas de series agregadas de energía (kWh) y agua (L) sobre TimescaleDB responden con un p95 de ~72 ms (meta: menos de 250 ms) y el detector estadístico ($\mu + 2\sigma$) identifica picos de sobreconsumo sin falsos positivos en lecturas nominales.
+- **Pruebas de punta a punta (`TS28`):** `pytest integration-tests/test_sprint3_scenarios.py -v` ejecuta los 13 escenarios integrados en verde (los 7 escenarios base del Sprint 2 más 6 nuevos escenarios de automatización IoT, reservas y pagos móviles) a través del `ApiGateway`.
+- **Firmware ESP32 (`US32`, `US37`, `TS28`):** `bash test/run_tests.sh` ejecuta 42 tests del host en verde y `arduino-cli compile` compila el firmware v1.0.0 para la placa ESP32 (Flash 82 %, RAM 17 %).
+- **Web Application y Mobile Application (`US13`, `US24`, `US31`, `US38`, `US41`):** `ng test --watch=false` ejecuta 44 pruebas unitarias de componentes y servicios HTTP en verde en la Web Application, y `flutter test` ejecuta 31 pruebas de widgets y flujos de reservas/pagos en verde en la Mobile Application.
+
+**Unit Tests.** Se relacionan con las siguientes clases y comportamientos:
+
+- *IoT Access Management* (JUnit 5): `IrrigationScheduleTest` y `IrrigationCommandServiceImplTest` (creación de franjas horarias de riego, validación de solapamientos y disparo programado); `IrrigationOverrideServiceImplTest` (apertura y cierre manual de electroválvulas con auditoría de administrador); `LightingRuleTest` y `LightingCommandServiceImplTest` (umbrales de luminosidad lux, tiempos de retención y conmutación manual por circuito); y `ReservationLightingConsumerTest` (consumo idempotente de `ReservationStartedEvent` y activación automática del área reservada).
+- *IoT Telemetry* (JUnit 5): `SoilMoistureThresholdEvaluatorTest` (evaluación de umbral mínimo de humedad de suelo y emisión de orden de riego); `ConsumptionAggregationQueryTest` (series temporales diarias y mensuales de kWh y litros); y `StatisticalAnomalyDetectorTest` (cálculo de media móvil y desviación estándar $\mu + 2\sigma$ para alertas de fuga y sobreconsumo).
+- *Edge Gateway* (pytest): `test_lighting_actuators.py` (comandos de relés de iluminación y eventos PIR/LDR), `test_irrigation_valves.py` (comandos de electroválvulas y telemetría de humedad de suelo), `test_automation_sync.py` (caché local de reglas de iluminación y umbrales de riego) y `test_actuator_reconciliation.py` (reconciliación de estado tras reconexión MQTT).
+- *Firmware ESP32* (arnés propio en C++ ejecutado en el host): `test_command_parser.cpp` (extensión a los comandos v2 de relés de luz y electroválvulas), `test_pir_ldr_controller.cpp` (lógica de encendido por movimiento bajo umbral de luz y temporizador de apagado) y `test_soil_hysteresis.cpp` (histéresis de humedad capacitiva de suelo y corte automático de válvula).
+- *Web Application y Mobile Application* (Jasmine/Karma y Flutter Test): `irrigation-schedule.component.spec.ts`, `lighting-control.component.spec.ts` y `consumption-dashboard.component.spec.ts` (formularios, filtros y renderizado de alertas); `common-area-booking.service.spec.ts` y `resident-payment-flow_test.dart` (creación de reservas con invitados, registro de comprobantes y verificación de estado de cuenta).
+
+**Integration Tests.** En IoT Access Management, `IrrigationControllerIT`, `LightingControllerIT` y `ReservationLightingEventIT` prueban los endpoints REST y el consumo de eventos de reserva contra PostgreSQL y RabbitMQ reales con Testcontainers. En IoT Telemetry, `ConsumptionSeriesControllerIT` y `AnomalyDetectionConsumerIT` validan las vistas agregadas sobre TimescaleDB y la persistencia de alertas anómalas. En el Edge Gateway, `tests/integration/test_actuators_roundtrip.py` verifica la entrega bidireccional entre MQTT y RabbitMQ para comandos de iluminación y riego. En el ApiGateway, `AutomationRoutesTest` verifica el enrutamiento y las políticas CORS/JWT de `/api/v1/lighting/**` e `/api/v1/irrigation/**`.
+
+**Acceptance Tests (BDD).** Los criterios de aceptación de las historias del Sprint 3 se expresaron en Gherkin y se automatizaron en `Edifika-IoT-Platform/integration-tests/test_sprint3_scenarios.py` (una función `test_<n>_*` por escenario), ejecutándose en conjunto con la regresión del Sprint 2 contra el entorno integrado a través del `ApiGateway` con tokens JWT reales y nodos ESP32 virtuales (`integration-tests/conftest.py`).
+
+```gherkin
+# Historias: US13, US24, US31, US32, US36, US37, US38, US39, US40, US41, US42, TS27, TS28
+Feature: Automatización IoT integral y operación de clientes Web y Móvil en Edifika
+
+  Background:
+    Given el ecosistema Edifika está desplegado y operativo a través del ApiGateway
+    And un Edge Gateway y los nodos ESP32 de puertas, iluminación y riego están sincronizados
+
+  # US31, US36
+  Scenario: El administrador programa un horario de riego y ejecuta un override manual
+    Given un administrador autenticado en la Web Application
+    When configura un horario de riego para la zona "Jardín Central"
+    And ejecuta una activación manual (override) de la electroválvula
+    Then el nodo ESP32 recibe el comando de apertura y registra la auditoría del administrador
+
+  # US32
+  Scenario: El riego automático se activa al caer la humedad del suelo bajo el umbral
+    Given la zona "Jardín Central" tiene un umbral mínimo de humedad del 35 %
+    When el sensor capacitivo reporta una humedad del 28 %
+    Then el sistema dispara el riego automático hasta alcanzar el umbral de corte con histéresis
+
+  # US37, US38, US39
+  Scenario: Las luminarias responden a presencia PIR/LDR y a control manual desde la Web
+    Given una regla de iluminación activa para el "Hall Torre A" con umbral nocturno
+    When el sensor PIR detecta movimiento con baja luminosidad LDR
+    Then el relé enciende las luminarias automáticamente y las apaga tras el tiempo de retención
+    And el administrador puede conmutar el circuito manualmente desde la Web Application
+
+  # US40
+  Scenario: Una reserva confirmada enciende automáticamente la iluminación del área común
+    Given un residente al día reserva la "Sala de Usos Múltiples" desde la Mobile Application
+    When inicia el horario de la reserva confirmada
+    Then se publica el evento ReservationStartedEvent y se enciende la iluminación del área
+
+  # US41, US42
+  Scenario: El dashboard muestra el consumo histórico y alerta sobre picos anómalos
+    Given existen lecturas acumuladas de energía (kWh) y agua (L) en TimescaleDB
+    When se registra un consumo hídrico superior a la media más dos desviaciones estándar
+    Then se genera una alerta de anomalía visible en el Dashboard de la Web Application
+
+  # US13, US24
+  Scenario: Un residente moroso paga su cuota en la App Móvil y recupera acceso y reservas
+    Given un residente con credencial RFID suspendida por morosidad
+    When registra el pago de su deuda vencida desde la Mobile Application
+    Then su credencial pasa a estado "ACTIVE" y puede reservar áreas comunes nuevamente
+```
+
+**Plataforma IoT (contratos v2, despliegue y pruebas de punta a punta):** [https://github.com/IoT-UPC-202620/Edifika-IoT-Platform](https://github.com/IoT-UPC-202620/Edifika-IoT-Platform)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS27-contracts-v2 | 3a91c4e | feat(contracts): add v2 JSON schemas for lighting, irrigation and consumption telemetry (TS27) | - | 16/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS27-cloud-deploy | 7d42b19 | chore(deploy): add cloud production environment configuration and service routing (TS27) | - | 20/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS28-e2e-suite | 9c24a81 | test(e2e): extend acceptance scenarios for lighting, irrigation, mobile bookings and payments (TS28) | - | 28/11/2026 |
+
+**Edge Gateway:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US37-lighting-actuators | 4e18b2d | feat(mqtt): route lighting relay commands and PIR/LDR state events under contract v2 (US37) | - | 19/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US32-irrigation-valves | 8b53f90 | feat(mqtt): handle irrigation solenoid commands and soil moisture telemetry forwarding (US32) | - | 21/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | feature/US38-automation-sync | c172d4a | feat(sync): cache lighting rules and irrigation thresholds from cloud sync snapshot (US38) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | develop | 5d90e31 | fix(mqtt): preserve actuator state reconciliation after broker reconnection (US37) | - | 25/11/2026 |
+
+**IoT Access Management:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US31-irrigation-schedules | 2f94d18 | feat(irrigation): implement zone irrigation schedules and cron command dispatcher (US31) | - | 18/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US36-irrigation-override | 6c15a74 | feat(irrigation): add manual valve override endpoint with admin audit trail (US36) | - | 20/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US38-lighting-rules | 91e8b03 | feat(lighting): implement smart lighting rules, lux thresholds and manual toggle (US38, US39) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US40-reservation-lighting | d472c59 | feat(lighting): subscribe to ReservationStartedEvent to trigger common area lights automatically (US40) | When a confirmed common area reservation begins, the service dispatches an automated turn-on command to the associated lighting zone and schedules turn-off at the end of the booking window. | 24/11/2026 |
+
+**IoT Telemetry:** [https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US32-soil-threshold | 71a4e90 | feat(irrigation): evaluate soil moisture thresholds and trigger automated irrigation events (US32) | - | 19/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US41-consumption-series | 3e89c15 | feat(api): add bucketed kWh energy and water consumption summary endpoints (US41) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US42-anomaly-detection | f502b68 | feat(alerts): implement statistical anomaly detection (mean + 2 std dev) for energy and water leaks (US42) | - | 25/11/2026 |
+
+**ApiGateway:** [https://github.com/IoT-UPC-202620/Edifika-ApiGateway](https://github.com/IoT-UPC-202620/Edifika-ApiGateway)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-ApiGateway | feature/TS27-automation-routes | 5b19d82 | feat(routes): expose lighting and irrigation endpoints with production CORS policy (TS27) | - | 23/11/2026 |
+
+**Firmware ESP32:** [https://github.com/IoT-UPC-202620/esp32](https://github.com/IoT-UPC-202620/esp32)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/esp32 | feature/US37-pir-ldr-lighting | 6d21f48 | feat(lighting): add PIR motion and LDR luminosity sensor drivers with auto-off timer (US37) | - | 18/11/2026 |
+| IoT-UPC-202620/esp32 | feature/US32-soil-moisture-valve | a940c71 | feat(irrigation): implement capacitive soil moisture reading and solenoid hysteresis control (US32) | - | 20/11/2026 |
+| IoT-UPC-202620/esp32 | feature/TS28-contract-v2-actuators | c382a14 | feat(node): integrate lighting and irrigation actuator commands into EdifikaNode loop (TS28) | - | 25/11/2026 |
+
+**Web Application:** [https://github.com/IoT-UPC-202620/Edifika-Web-Application](https://github.com/IoT-UPC-202620/Edifika-Web-Application)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Web-Application | feature/US31-irrigation-views | 4b70e21 | feat(irrigation): build schedule configuration and manual valve override controls (US31, US36) | - | 22/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/US38-lighting-views | 8f13c94 | feat(lighting): add smart lighting rules manager, zone switches and booking indicators (US38, US39, US40) | - | 24/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/US41-consumption-dashboard | 2d65a08 | feat(analytics): implement kWh/water consumption charts, CSV export and anomaly alerts panel (US41, US42) | - | 26/11/2026 |
+| IoT-UPC-202620/Edifika-Web-Application | feature/TS27-api-integration | e912b53 | feat(integration): connect reservations, billing and IoT views to deployed ApiGateway (TS27) | - | 28/11/2026 |
+
+**Mobile Application:** [https://github.com/IoT-UPC-202620/Edifika-Mobile-Application](https://github.com/IoT-UPC-202620/Edifika-Mobile-Application)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-Mobile-Application | feature/US13-mobile-reservations | 3c81d47 | feat(reservations): integrate common area availability, booking creation and guest access (US13) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-Mobile-Application | feature/US24-mobile-payments | 9a54e12 | feat(billing): implement account statement, receipt upload and automatic RFID reactivation check (US24) | - | 26/11/2026 |
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 3, mostrando las funcionalidades e integraciones finales implementadas en la Landing Page, la aplicación web, la aplicación móvil, los servicios web desplegados en la nube y la aplicación embebida del nodo ESP32 simulada en Wokwi. Asimismo, se incluyen capturas de pantalla que evidencian la operación de extremo a extremo de los módulos de iluminación inteligente, riego automático, analítica de consumo energético e hídrico, reservas de áreas comunes y pagos en línea, permitiendo validar el cumplimiento integral de los objetivos establecidos para el cierre del proyecto.
+
+**Landing Page (Entorno Productivo):**
+
+Sección Principal y Acceso a la Plataforma:
+
+![Execution Evidence](assets/img/s3-landing-principal.jpeg)
+
+Sección de Funcionalidades IoT y Automatización:
+
+![Execution Evidence](assets/img/s3-landing-funcionalidades.jpeg)
+
+Sección de Planes y Contacto:
+
+![Execution Evidence](assets/img/s3-landing-planes-contacto.jpeg)
+
+---
+
+**Web Application:**
+
+Segmento Administradores:
+
+Vista de Dashboard de Consumo Energético (kWh) e Hídrico (L) (`US41`):
+
+![Execution Evidence](assets/img/s3-web-dashboard-consumo.jpeg)
+
+Vista de Bitácora y Alertas de Consumo Anómalo (`US42`):
+
+![Execution Evidence](assets/img/s3-web-alertas-anomalias.jpeg)
+
+Vista de Iluminaria Inteligente – Configuración de Reglas y Umbrales Lux (`US38`):
+
+![Execution Evidence](assets/img/s3-web-iluminacion-reglas.jpeg)
+
+Vista de Iluminaria Inteligente – Control Manual de Circuitos (`US39`):
+
+![Execution Evidence](assets/img/s3-web-iluminacion-override.jpeg)
+
+Vista de Riego Automático – Programación Horaria y Umbral de Humedad (`US31`, `US32`):
+
+![Execution Evidence](assets/img/s3-web-riego-programacion.jpeg)
+
+Vista de Riego Automático – Control Manual de Electroválvulas (`US36`):
+
+![Execution Evidence](assets/img/s3-web-riego-override.jpeg)
+
+Vista de Reservas de Áreas Comunes con Automatización de Iluminación (`US13`, `US40`):
+
+![Execution Evidence](assets/img/s3-web-reservas-iluminacion.jpeg)
+
+Vista de Finanzas y Recaudación Actualizada en Tiempo Real (`US24`):
+
+![Execution Evidence](assets/img/s3-web-finanzas-recaudacion.jpeg)
+
+---
+
+**Mobile Application:**
+
+Segmento Propietarios e Inquilinos (Residentes):
+
+Vista de Inicio:
+
+<p align="center">
+  <img src="assets/img/s3-mobile-inicio.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Mis Deudas y Estado de Cuenta (`US24`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-deudas.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Registro de Pago y Comprobante Digital (`US24`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-registro-pago.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Catálogo de Áreas Comunes Disponibles (`US13`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-areas-comunes.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Creación de Reserva y Registro de Invitados (`US13`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-crear-reserva.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Mis Accesos y Credencial RFID Reactivada (`US24`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-mis-accesos.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Segmento Administradores:
+
+Vista de Monitoreo de Alertas de Consumo (`US42`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-admin-alertas.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+Vista de Control Remoto de Iluminación y Riego (`US36`, `US39`):
+
+<p align="center">
+  <img src="assets/img/s3-mobile-admin-automatizacion.jpeg" alt="Execution Evidence" width="300" />
+</p>
+
+---
+
+**Web Services Application:**
+
+IoT Access Management:
+
+Servicio de Programación de Riego Automático (`US31`):
+
+![Execution Evidence](assets/img/s3-swagger-irrigation-schedules.png)
+
+Servicio de Control Manual de Riego (`US36`):
+
+![Execution Evidence](assets/img/s3-swagger-irrigation-override.png)
+
+Servicio de Reglas de Iluminación Inteligente (`US38`):
+
+![Execution Evidence](assets/img/s3-swagger-lighting-rules.png)
+
+Servicio de Conmutación Manual de Luminarias (`US39`):
+
+![Execution Evidence](assets/img/s3-swagger-lighting-toggle.png)
+
+Servicio de Automatización de Iluminación por Reserva (`US40`):
+
+![Execution Evidence](assets/img/s3-swagger-reservation-lighting.png)
+
+IoT Telemetry:
+
+Servicio de Series de Consumo Energético e Hídrico (`US41`):
+
+![Execution Evidence](assets/img/s3-swagger-telemetry-consumption.png)
+
+Servicio de Alertas de Consumo Anómalo (`US42`):
+
+![Execution Evidence](assets/img/s3-swagger-telemetry-anomalies.png)
+
+Servicio de Evaluación de Umbral de Humedad del Suelo (`US32`):
+
+![Execution Evidence](assets/img/s3-swagger-telemetry-soil-moisture.png)
+
+---
+
+**Embedded Application (nodo ESP32 en Wokwi):**
+
+El firmware actualizado del nodo IoT (repositorio `esp32`, versión `v1.0.0` sobre el framework ModestIoT) extiende la simulación de Wokwi del Sprint 2 incorporando los sensores y actuadores de automatización del edificio bajo el contrato MQTT v2: sensor de movimiento PIR, fotoresistencia LDR, sensor capacitivo de humedad del suelo, relé de circuito de iluminación de área común y relé de electroválvula de riego, además del lector RFID MFRC522, relé de cerradura, buzzer, LED RGB de estado y pantalla LCD 20x4. El gateway embebido de prueba intercambia los mensajes del contrato v2 (`announce`, `access`, `access_result`, `mode`, `lighting_cmd`, `irrigation_cmd`, `ack`, `heartbeat`, `readings`) y los registra en el Monitor serie con su tópico MQTT.
+
+Proyecto en Wokwi: [https://wokwi.com/projects/480757330574642177](https://wokwi.com/projects/480757330574642177)
+
+Vista del Circuito Completo (Contrato v2):
+
+En reposo, la pantalla LCD 20x4 muestra la temperatura, humedad ambiental, porcentaje de humedad del suelo, nivel de luminosidad LDR y el estado activo de los circuitos de iluminación y riego.
+
+![Execution Evidence](assets/img/s3-wokwi-circuito-v2.png)
+
+Vista de Iluminación Automática por Movimiento y Luminosidad (`US37`):
+
+Cuando el sensor PIR detecta presencia y la fotoresistencia LDR registra luminosidad por debajo del umbral nocturno configurado, el nodo activa automáticamente el relé de luminarias del área común e inicia el temporizador de retención.
+
+![Execution Evidence](assets/img/s3-wokwi-iluminacion-pir-ldr.png)
+
+Vista de Riego Automático por Humedad del Suelo (`US32`):
+
+Al descender la lectura del sensor capacitivo de humedad por debajo del umbral configurado para la zona verde (35 %), el nodo acciona el relé de la electroválvula de riego y mantiene la irrigación hasta alcanzar el umbral superior de corte con histéresis.
+
+![Execution Evidence](assets/img/s3-wokwi-riego-humedad.png)
+
+Vista de Encendido Automático por Reserva Confirmada (`US40`):
+
+Al recibirse el comando `mode` con `RESERVED` y la orden de encendido vinculada al evento `ReservationStartedEvent`, la pantalla muestra el área reservada, el LED RGB toma el color asignado y se enciende automáticamente la iluminación del espacio común.
+
+![Execution Evidence](assets/img/s3-wokwi-reserva-iluminacion.png)
+
+Vista de Control Manual (Override) de Luminarias y Válvula (`US36`, `US39`):
+
+Ante una orden manual enviada desde la Web Application, el nodo conmuta inmediatamente el relé de iluminación o la electroválvula de riego y devuelve la confirmación `ack` hacia el Edge Gateway.
+
+![Execution Evidence](assets/img/s3-wokwi-override-actuadores.png)
+
+Vista del Monitor Serie (Intercambio MQTT v2):
+
+Secuencia completa de telemetría de humedad/luminosidad, recepción de comandos `lighting_cmd` e `irrigation_cmd`, conmutación de actuadores y envío de confirmaciones `ack` hacia el broker MQTT.
+
+![Execution Evidence](assets/img/s3-wokwi-monitor-serie-v2.png)
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+En esta sección se presentan las evidencias de documentación de los Web Services desarrollados y ampliados durante el Sprint 3. A los 35 endpoints documentados en el Sprint 2 se incorporaron **16 endpoints nuevos** (9 en `IoT Access Management` para riego automático e iluminación inteligente, 4 en `IoT Telemetry` para series de consumo energético/hídrico y alertas de anomalías, y 3 rutas integradas en el `ApiGateway` para reservas de áreas comunes y pagos móviles), alcanzando un total de **51 endpoints** documentados en la plataforma. Todos los servicios generan su especificación OpenAPI 3.0 con `springdoc` y publican Swagger UI; los contratos v2 de request, response y mensajes MQTT/AMQP se versionaron como JSON Schema en `Edifika-IoT-Platform/contracts/`, y la colección Postman `Edifika-IoT-v2.postman_collection.json` cubre el 100 % de los endpoints a través del `ApiGateway` (base local `http://localhost:8080/api/v1` y entorno desplegado en la nube), validada mediante pruebas automatizadas. Todos los endpoints requieren un token JWT en la cabecera `Authorization: Bearer <token>`, salvo `GET /api/v1/edge/sync`, que autentica al Edge Gateway mediante su API key.
+
+**Riego Automático (`IoT Access Management`)**
+
+| Endpoint | Acción | Método HTTP | Sintaxis de llamada | Parámetros | Ejemplo de Response | URL Documentación |
+|---|---|---|---|---|---|---|
+| /api/v1/irrigation/schedules | Crear horario de riego automático | POST | `/api/v1/irrigation/schedules` | Body: `zoneId`, `deviceCode`, `buildingId`, `cronExpression`, `durationMinutes`, `minSoilMoisturePct` | `201` `{ "id": 4, "zoneId": 2, "zoneName": "Jardín Central", "deviceCode": "esp32-irr-01", "cronExpression": "0 0 6 * * *", "durationMinutes": 15, "minSoilMoisturePct": 35.0, "enabled": true, "createdAt": "2026-11-18T10:15:00Z" }` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/irrigation/schedules | Listar horarios de riego por edificio | GET | `/api/v1/irrigation/schedules?buildingId=12` | Query: `buildingId` | Lista de objetos con la forma del `POST` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/irrigation/schedules/{id} | Actualizar umbral o estado del horario | PATCH | `/api/v1/irrigation/schedules/4` | Path: `id`; body parcial: `minSoilMoisturePct`, `durationMinutes`, `enabled` | Horario de riego actualizado | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/irrigation/zones/{id}/override | Activar o detener válvula manualmente (override) | POST | `/api/v1/irrigation/zones/2/override` | Path: `id`; body: `{ "action": "OPEN", "durationMinutes": 10 }` | `202` `{ "commandId": "7c1a0000000000000000000000000012", "zoneId": 2, "deviceCode": "esp32-irr-01", "action": "OPEN", "status": "PENDING", "triggeredBy": 1, "requestedAt": "2026-11-20T16:30:00Z" }` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/irrigation/zones/{id}/history | Consultar historial de ciclos de riego | GET | `/api/v1/irrigation/zones/2/history?limit=20` | Path: `id`; query: `limit` | `[ { "id": 19, "zoneId": 2, "triggerSource": "SOIL_MOISTURE_THRESHOLD", "soilMoistureBefore": 28.4, "soilMoistureAfter": 42.1, "durationSeconds": 600, "estimatedLiters": 48.5, "executedAt": "2026-11-20T06:00:00Z" } ]` | `http://localhost:8089/swagger-ui/index.html` |
+
+Crear horario de riego automático:
+
+![Services Documentation Evidence](assets/img/s3-exec-irr-post.png)
+
+Listar horarios de riego por edificio:
+
+![Services Documentation Evidence](assets/img/s3-exec-irr-list.png)
+
+Actualizar umbral o estado del horario:
+
+![Services Documentation Evidence](assets/img/s3-exec-irr-patch.png)
+
+Activar o detener válvula manualmente (override):
+
+![Services Documentation Evidence](assets/img/s3-exec-irr-override.png)
+
+Consultar historial de ciclos de riego:
+
+![Services Documentation Evidence](assets/img/s3-exec-irr-history.png)
+
+**Iluminación Inteligente (`IoT Access Management`)**
+
+| Endpoint | Acción | Método HTTP | Sintaxis de llamada | Parámetros | Ejemplo de Response | URL Documentación |
+|---|---|---|---|---|---|---|
+| /api/v1/lighting/rules | Crear regla de iluminación inteligente PIR/LDR | POST | `/api/v1/lighting/rules` | Body: `zoneId`, `deviceCode`, `maxLuxThreshold`, `holdSeconds`, `activeFrom`, `activeTo`, `linkToReservations` | `201` `{ "id": 6, "zoneId": 5, "zoneName": "Hall Torre A", "deviceCode": "esp32-light-01", "maxLuxThreshold": 120, "holdSeconds": 180, "activeFrom": "18:30", "activeTo": "06:00", "linkToReservations": true, "enabled": true }` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/lighting/rules | Listar reglas de iluminación | GET | `/api/v1/lighting/rules?buildingId=12` | Query: `buildingId` | Lista de objetos con la forma del `POST` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/lighting/zones/{id}/toggle | Conmutar manualmente circuito de iluminación | POST | `/api/v1/lighting/zones/5/toggle` | Path: `id`; body: `{ "state": "ON" }` | `202` `{ "commandId": "8f2b0000000000000000000000000034", "zoneId": 5, "deviceCode": "esp32-light-01", "targetState": "ON", "status": "PENDING", "requestedBy": 1, "requestedAt": "2026-11-22T19:10:00Z" }` | `http://localhost:8089/swagger-ui/index.html` |
+| /api/v1/lighting/zones | Consultar estado en vivo de zonas de iluminación | GET | `/api/v1/lighting/zones?buildingId=12` | Query: `buildingId` | `[ { "zoneId": 5, "zoneName": "Hall Torre A", "deviceCode": "esp32-light-01", "currentState": "ON", "mode": "AUTO_PIR_LDR", "currentLux": 45, "activeReservationId": 14, "updatedAt": "2026-11-24T20:01:00Z" } ]` | `http://localhost:8089/swagger-ui/index.html` |
+
+Crear regla de iluminación inteligente PIR/LDR:
+
+![Services Documentation Evidence](assets/img/s3-exec-light-post.png)
+
+Listar reglas de iluminación:
+
+![Services Documentation Evidence](assets/img/s3-exec-light-list.png)
+
+Conmutar manualmente circuito de iluminación:
+
+![Services Documentation Evidence](assets/img/s3-exec-light-toggle.png)
+
+Consultar estado en vivo de zonas de iluminación:
+
+![Services Documentation Evidence](assets/img/s3-exec-light-zones.png)
+
+**Analítica de Consumo y Detección de Anomalías (`IoT Telemetry`)**
+
+| Endpoint | Acción | Método HTTP | Sintaxis de llamada | Parámetros | Ejemplo de Response | URL Documentación |
+|---|---|---|---|---|---|---|
+| /api/v1/telemetry/consumption/summary | Consultar consumo agregado de energía (kWh) y agua (L) | GET | `/api/v1/telemetry/consumption/summary?buildingId=12&magnitude=ENERGY_KWH&bucket=1d` | Query: `buildingId`, `magnitude`, `bucket`, `from`, `to` | `{ "buildingId": 12, "magnitude": "ENERGY_KWH", "unit": "kWh", "bucket": "1d", "total": 412.8, "points": [ { "t": "2026-11-22T00:00:00Z", "value": 58.4, "zoneName": "Áreas Comunes Torre A" } ] }` | `http://localhost:8090/swagger-ui.html` |
+| /api/v1/telemetry/consumption/export | Exportar reporte consolidado de consumo | GET | `/api/v1/telemetry/consumption/export?buildingId=12&format=csv` | Query: `buildingId`, `format`, `from`, `to` | `200 OK` (`text/csv` con columnas `timestamp,zone,energy_kwh,water_liters`) | `http://localhost:8090/swagger-ui.html` |
+| /api/v1/telemetry/alerts/anomalies | Listar alertas de consumo anómalo ($\mu + 2\sigma$) | GET | `/api/v1/telemetry/alerts/anomalies?buildingId=12&state=RAISED` | Query: `buildingId`, `state` | `[ { "id": 11, "deviceCode": "esp32-meter-02", "zoneName": "Cisterna y Riego", "kind": "WATER_OVERCONSUMPTION", "observedValue": 340.0, "expectedBaseline": 115.2, "thresholdUpper": 182.6, "state": "RAISED", "occurredAt": "2026-11-25T03:15:00Z" } ]` | `http://localhost:8090/swagger-ui.html` |
+| /api/v1/telemetry/alerts/{id}/acknowledge | Atender y cerrar alerta de anomalía | PATCH | `/api/v1/telemetry/alerts/11/acknowledge` | Path: `id`; body: `{ "resolutionNote": "Válvula revisada y ajustada" }` | `{ "id": 11, "state": "ACKNOWLEDGED", "acknowledgedBy": 1, "acknowledgedAt": "2026-11-25T08:40:00Z" }` | `http://localhost:8090/swagger-ui.html` |
+
+Consultar consumo agregado de energía y agua:
+
+![Services Documentation Evidence](assets/img/s3-exec-tel-consumption.png)
+
+Exportar reporte consolidado de consumo:
+
+![Services Documentation Evidence](assets/img/s3-exec-tel-export.png)
+
+Listar alertas de consumo anómalo:
+
+![Services Documentation Evidence](assets/img/s3-exec-tel-anomalies.png)
+
+Atender y cerrar alerta de anomalía:
+
+![Services Documentation Evidence](assets/img/s3-exec-tel-ack.png)
+
+**Reservas de Áreas Comunes y Pagos Móviles (`ApiGateway` / `Residential Management` / `Payment`)**
+
+| Endpoint | Acción | Método HTTP | Sintaxis de llamada | Parámetros | Ejemplo de Response | URL Documentación |
+|---|---|---|---|---|---|---|
+| /api/v1/reservations | Registrar reserva de área común desde App Móvil | POST | `/api/v1/reservations` | Body: `commonAreaId`, `startsAt`, `endsAt`, `guestUserIds` | `201` `{ "id": 14, "commonAreaId": 3, "areaName": "Sala de Usos Múltiples", "holderUserId": 15, "startsAt": "2026-11-24T20:00:00Z", "endsAt": "2026-11-24T22:00:00Z", "status": "CONFIRMED", "lightingAutomationLinked": true }` | `http://localhost:8080/swagger-ui.html` |
+| /api/v1/billing/residents/{userId}/statements | Consultar estado de cuenta y cuotas del residente | GET | `/api/v1/billing/residents/15/statements` | Path: `userId` | `[ { "statementId": 42, "period": "2026-11", "concept": "Cuota de Mantenimiento", "amount": 280.00, "currency": "PEN", "status": "OVERDUE", "dueDate": "2026-11-15" } ]` | `http://localhost:8080/swagger-ui.html` |
+| /api/v1/billing/payments | Registrar pago de cuota y reactivar acceso RFID | POST | `/api/v1/billing/payments` | Body: `statementId`, `amount`, `paymentMethod`, `operationCode` | `201` `{ "paymentId": 88, "statementId": 42, "status": "VERIFIED", "rfidCredentialsReactivated": true, "paidAt": "2026-11-26T11:20:00Z" }` | `http://localhost:8080/swagger-ui.html` |
+
+Registrar reserva de área común desde App Móvil:
+
+![Services Documentation Evidence](assets/img/s3-exec-mobile-res-post.png)
+
+Consultar estado de cuenta del residente:
+
+![Services Documentation Evidence](assets/img/s3-exec-mobile-statements.png)
+
+Registrar pago de cuota y reactivar acceso RFID:
+
+![Services Documentation Evidence](assets/img/s3-exec-mobile-payment-post.png)
+
+Ejecución de la colección Postman v2 contra el ApiGateway:
+
+![Services Documentation Evidence](assets/img/s3-postman-newman-apigateway.png)
+
+**Commits relacionados con la documentación.** Repositorios: [Edifika-IoT-Platform](https://github.com/IoT-UPC-202620/Edifika-IoT-Platform), [Edifika-Microservice-IoT-Access-Management](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management), [Edifika-Microservice-IoT-Telemetry](https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry) y [esp32](https://github.com/IoT-UPC-202620/esp32).
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS27-contracts-v2 | 3a91c4e | feat(contracts): add v2 JSON schemas for lighting, irrigation and consumption telemetry (TS27) | - | 16/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | feature/TS28-postman-v2 | 4c82d19 | docs(postman): update Edifika-IoT-v2 collection with lighting, irrigation, analytics and mobile endpoints (TS28) | - | 27/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | release/1.0.0 | 8e19a40 | docs: record Sprint 3 milestone metrics and final E2E verification results (Platform) | - | 30/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | feature/US38-lighting-docs | 7b30e91 | docs(openapi): annotate irrigation schedules, override and smart lighting endpoints in Swagger (US38) | - | 23/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry | feature/US42-analytics-docs | 2d94f63 | docs(openapi): document consumption summary, CSV export and anomaly alert endpoints (US42) | - | 25/11/2026 |
+| IoT-UPC-202620/esp32 | feature/TS28-contract-v2-docs | 6f12b84 | docs: document contract v2 lighting_cmd and irrigation_cmd payloads and wiring pinout (TS28) | - | 27/11/2026 |
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 3 se empaquetó, integró y desplegó en producción el ecosistema completo de **Edifika**, eliminando la dependencia de servicios simulados y conectando de extremo a extremo la Landing Page, la Web Application, la Mobile Application, el ApiGateway, los microservicios IoT y administrativos, el Edge Gateway y el firmware v1.0.0 del nodo ESP32. A continuación se describen los pasos realizados.
+
+---
+
+**1. Empaquetado de los microservicios con Docker**
+
+Los microservicios `IoT Access Management` (puerto 8089) e `IoT Telemetry` (puerto 8090), junto con `Residential Management`, `Payment` y el `ApiGateway` (puerto 8080), se empaquetaron mediante archivos `Dockerfile` *multi-stage* configurados íntegramente por variables de entorno. En el Sprint 3 se incorporaron las variables productivas para los módulos de riego automático, iluminación inteligente, detección estadística de anomalías y políticas CORS hacia los frontends desplegados en la nube:
+
+```text
+# IoT Access Management (puerto 8089) e IoT Telemetry (puerto 8090)
+PORT
+DATABASE_URL, DATABASE_USERNAME, DATABASE_PASSWORD
+JWT_SECRET
+CORS_ALLOWED_ORIGINS=[https://edifika-web.vercel.app](https://edifika-web.vercel.app),[https://iot-upc-202620.github.io](https://iot-upc-202620.github.io)
+RABBITMQ_HOST, RABBITMQ_PORT, RABBITMQ_USERNAME, RABBITMQ_PASSWORD, RABBITMQ_VHOST, RABBITMQ_SSL
+
+# Solo IoT Access Management (Sprint 3)
+RESIDENTIAL_SERVICE_URL, PAYMENT_SERVICE_URL
+DEBT_CHECK_ENABLED, DEBT_CHECK_INTERVAL_MINUTES
+DEVICE_COMMAND_TTL_SECONDS, RESERVATION_MAX_HOURS, ACCESS_TIMEZONE
+IRRIGATION_CRON_ENABLED=true
+LIGHTING_AUTO_RESERVATION_ENABLED=true
+
+# Solo IoT Telemetry (Sprint 3)
+ANOMALY_DETECTION_ENABLED=true
+ANOMALY_SIGMA_THRESHOLD=2.0
+```
+
+---
+
+**2. Infraestructura de la Plataforma IoT**
+
+El repositorio `Edifika-IoT-Platform` levanta mediante `docker-compose.yml` la infraestructura compartida en modo productivo: RabbitMQ 4 con los exchanges durables (`edifika.events`, `edifika.edge.commands` y `edifika.dlx`), Eclipse Mosquitto 2 como broker MQTT y TimescaleDB sobre PostgreSQL 17 con volúmenes persistentes y verificaciones de salud (`healthcheck`).
+
+```bash
+git clone [https://github.com/IoT-UPC-202620/Edifika-IoT-Platform.git](https://github.com/IoT-UPC-202620/Edifika-IoT-Platform.git)
+cd Edifika-IoT-Platform
+docker compose up -d --wait --wait-timeout 120
+```
+
+Los contenedores de infraestructura iniciaron en estado `healthy` y mantuvieron persistencia continua durante las pruebas de campo y demostración.
+
+![Deployment Evidence](assets/img/s3-deploy-infra-ps.png)
+
+---
+
+**3. Stack integrado de punta a punta**
+
+El archivo `docker-compose.e2e.yml` orquesta sobre la infraestructura base todos los servicios reales del ecosistema: `access`, `telemetry`, `residential-management`, `payment`, `api-gateway` y `edge-gateway`, eliminando los stubs de WireMock utilizados en el Sprint 2 y habilitando la validación completa de los flujos Web, Mobile e IoT.
+
+```bash
+docker compose -f docker-compose.e2e.yml up -d --build
+pytest integration-tests/test_sprint3_scenarios.py -v
+```
+
+Este stack ejecuta en verde los 13 escenarios integrados de punta a punta detallados en la sección 6.2.3.5.
+
+![Deployment Evidence](assets/img/s3-deploy-e2e-ps.png)
+
+---
+
+**4. Rutas productivas en el ApiGateway**
+
+El `ApiGateway` amplió su tabla de enrutamiento para exponer los nuevos recursos de automatización IoT y operaciones móviles, además de habilitar las cabeceras CORS y validación JWT para clientes externos:
+
+```text
+ACCESS_SERVICE_URL=http://access:8089       # /api/v1/iot/**, /api/v1/access/**, /api/v1/edge/**, /api/v1/lighting/**, /api/v1/irrigation/**
+TELEMETRY_SERVICE_URL=http://telemetry:8090 # /api/v1/telemetry/**
+RESIDENTIAL_SERVICE_URL=http://residential:8081 # /api/v1/buildings/**, /api/v1/reservations/**
+PAYMENT_SERVICE_URL=http://payment:8082     # /api/v1/billing/**
+```
+
+Para validar y consumir la API desplegada, se actualizó la colección `postman/Edifika-IoT-v2.postman_collection.json` junto con el entorno `Edifika-IoT.cloud.postman_environment.json`.
+
+---
+
+**5. Compilación y carga del firmware ESP32 (v1.0.0)**
+
+El firmware final del nodo `EdifikaNode` (v1.0.0), que integra el control de acceso RFID, iluminación inteligente por sensores PIR/LDR y riego automático por humedad capacitiva de suelo, se compiló y cargó en la placa física ESP32 mediante `arduino-cli` (core `esp32` 3.3.12):
+
+```bash
+arduino-cli compile -b esp32:esp32:esp32 .
+arduino-cli upload  -b esp32:esp32:esp32 -p <puerto> .
+```
+
+La compilación finalizó sin errores (Flash 82 %, RAM 17 %), permitiendo validar en hardware real tanto la apertura de cerradura como la conmutación de relés de luminarias y electroválvulas.
+
+![Deployment Evidence](assets/img/s3-deploy-firmware-compile.png)
+
+---
+
+**6. Publicación de versiones con GitFlow y Semantic Versioning**
+
+Al cierre del Sprint 3, cada uno de los ocho repositorios del ecosistema fue etiquetado y publicado como versión estable mediante ramas `release/*` integradas en `main` y `develop`:
+
+```text
+Edifika-IoT-Platform                        v0.3.0, v1.0.0
+Edifika-Microservice-IoT-Gateway            v0.4.0
+Edifika-Microservice-IoT-Access-Management  v0.2.0
+Edifika-Microservice-IoT-Telemetry          v0.2.0
+Edifika-ApiGateway                          v0.2.0
+esp32                                       v0.6.0, v1.0.0
+Edifika-Web-Application                     v1.0.0
+Edifika-Mobile-Application                  v1.0.0
+```
+
+---
+
+**7. Despliegue en la nube (Backend, Frontends y Túneles Seguros)**
+
+Para la exposición pública del sistema en producción se articuló una arquitectura híbrida en la nube:
+
+- **Backend, Brokers y Edge Gateway (Cloudflare Tunnel):** Se levantó el stack completo de contenedores Docker y se publicaron túneles HTTPS/TLS seguros mediante **Cloudflare Tunnel** para el `ApiGateway`, la consola de administración de RabbitMQ y el broker MQTT Mosquitto, permitiendo la comunicación cifrada con las aplicaciones cliente y los nodos físicos.
+- **Web Application (Vercel):** La aplicación web administrativa (v1.0.0) se desplegó en **Vercel** con integración continua desde `main`, configurada con la URL pública HTTPS del `ApiGateway`.
+- **Landing Page (GitHub Pages):** La versión final de la Landing Page comercial se publicó en **GitHub Pages** con enlaces directos hacia la Web Application productiva.
+- **Mobile Application (Android APK / Build productivo):** La aplicación móvil para residentes (v1.0.0) se compiló apuntando al endpoint público HTTPS del `ApiGateway` para operar reservas de áreas comunes y pagos en línea en tiempo real.
+
+Arranque consolidado de los microservicios y conexión a PostgreSQL/TimescaleDB y RabbitMQ:
+
+![Deployment Evidence](assets/img/deployment/s3-logs-servicios.jpeg)
+
+Túnel seguro del `ApiGateway` activo en Cloudflare atendiendo peticiones desde Vercel y la aplicación móvil:
+
+![Deployment Evidence](assets/img/deployment/s3-apigateway-tunnel.jpeg)
+
+Túnel del broker MQTT Mosquitto recibiendo telemetría de humedad/luminosidad y despachando comandos de relés:
+
+![Deployment Evidence](assets/img/deployment/s3-mosquitto-tunnel.jpeg)
+
+Despliegue productivo de la Web Application en Vercel consumiendo datos reales del backend en la nube:
+
+![Deployment Evidence](assets/img/deployment/s3-vercel-webapp.jpeg)
+
+Publicación final de la Landing Page en GitHub Pages:
+
+![Deployment Evidence](assets/img/deployment/s3-github-pages-landing.jpeg)
+
+---
+
+**8. Resultado final del Sprint**
+
+Como resultado del Sprint 3, el ecosistema **Edifika** quedó completamente integrado, versionado y desplegado en entorno productivo:
+
+- Microservicios de automatización de riego (`US31`, `US32`, `US36`), iluminación inteligente (`US37`–`US40`) y analítica de consumos con detección de anomalías (`US41`, `US42`) empaquetados y operando en contenedores Docker.
+- Stack integrado de punta a punta sin mocks (`access`, `telemetry`, `residential-management`, `payment`, `api-gateway` y `edge-gateway`) validado con 13 escenarios BDD en verde.
+- Firmware `EdifikaNode` v1.0.0 compilado y verificado con actuadores de iluminación, riego y control de acceso RFID.
+- Once versiones etiquetadas en GitHub siguiendo GitFlow y Semantic Versioning, alcanzando el release `v1.0.0` de producto.
+- Backend, broker MQTT, Web Application (Vercel), Landing Page (GitHub Pages) y Mobile Application desplegados y conectados de extremo a extremo en la nube.
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+En esta sección se analizan las evidencias de colaboración y coordinación del equipo durante el desarrollo del Sprint 3, considerando la participación de los integrantes en las actividades de implementación, integración de extremo a extremo, despliegue en la nube y control de versiones del proyecto. Para ello, se presentan las capturas y analíticos obtenidos de GitHub (`Insights -> Contributors`), los cuales permiten visualizar la distribución del trabajo y el nivel de contribución de cada miembro en el reporte final (TB2), la aplicación móvil, la aplicación web, los servicios Backend y los componentes de la plataforma IoT desarrollados durante el sprint.
+
+- Reporte:
+
+<div align="center">
+  <img src="assets/img/s3-insights-reporte.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+- Mobile Application:
+
+<div align="center">
+  <img src="assets/img/s3-insights-mobile.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+- Web Application:
+
+<div align="center">
+  <img src="assets/img/s3-insights-web.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+- Backend:
+
+IoT Access Management:
+
+<div align="center">
+  <img src="assets/img/s3-insights-access.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+IoT Telemetry:
+
+<div align="center">
+  <img src="assets/img/s3-insights-telemetry.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+API Gateway:
+
+<div align="center">
+  <img src="assets/img/s3-insights-apigateway.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+Residential Management y Payment:
+
+<div align="center">
+  <img src="assets/img/s3-insights-residential-payment.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+- Plataforma IoT y Dispositivos:
+
+Edifika-IoT-Platform:
+
+<div align="center">
+  <img src="assets/img/s3-insights-platform.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+Edge Gateway:
+
+<div align="center">
+  <img src="assets/img/s3-insights-edge-gateway.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
+Firmware ESP32:
+
+<div align="center">
+  <img src="assets/img/s3-insights-esp32.jpeg" alt="Team Collaboration Insights" width="75%">
+</div>
+
 ## 6.3. Validation Interviews
 
 En esta sección se presentan las entrevistas de validación realizadas con usuarios de los dos segmentos objetivo de Edifika: administradores de edificios y condominios, y propietarios e inquilinos. Las sesiones se realizaron de forma remota por videollamada. En cada una, un integrante del equipo recorrió junto al entrevistado los flujos principales de la aplicación correspondiente a su perfil, incluido el acceso con tarjeta RFID en la maqueta del nodo de puerta, y al final se le pidió su opinión sobre lo que más le gustó, lo que no le gustó y lo que agregaría. El objetivo es comprobar si las funcionalidades resuelven los problemas identificados en las entrevistas iniciales y qué aspectos deben mejorarse en las siguientes versiones.
