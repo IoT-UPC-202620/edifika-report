@@ -12042,7 +12042,7 @@ Feature: Integración de la Web Application y la aplicación móvil con los micr
 
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
-En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 3, mostrando las vistas de la Landing Page, la Web Application, la aplicación móvil y los servicios web. Las capturas se tomaron con el sistema completo levantado con Docker (los diez microservicios, el ApiGateway, el Edge Gateway, el broker MQTT y un nodo ESP32 simulado), usando los datos de prueba del perfil `local` de cada microservicio, de modo que cada vista muestra datos reales devueltos por el backend.
+En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 3, mostrando las vistas de la Landing Page, la Web Application, la aplicación móvil, los servicios web y la aplicación embebida del nodo ESP32. Las capturas se tomaron con el sistema completo levantado con Docker (los diez microservicios, el ApiGateway, el Edge Gateway, el broker MQTT y un nodo ESP32 simulado), usando los datos de prueba del perfil `local` de cada microservicio, de modo que cada vista muestra datos reales devueltos por el backend.
 
 **Landing Page:**
 
@@ -12225,6 +12225,50 @@ IoT Access Management – Descubrimiento de nodos:
 IoT Access Management – Registro de tarjetas:
 
 ![Execution Evidence](assets/img/s3-swagger-access-enrollment.jpeg)
+
+---
+
+**Embedded Application (nodo ESP32 en Wokwi):**
+
+El firmware del nodo (repositorio `esp32`, versión `v0.6.0`) se ejecuta en Wokwi con los mismos componentes del nodo físico: ESP32 DevKit, lector RFID MFRC522, relé de la cerradura, buzzer, LED RGB, malla de LEDs, sensor DHT22, sensor ultrasónico HC-SR04, luces de presencia y pantalla LCD 20x4. El Edge Gateway se simula dentro del propio ESP32 (`LocalGateway`), que responde por el monitor serie a los comandos `registro`, `tarjetas`, `identificar`, `offline` y `online`.
+
+Proyecto en Wokwi: [https://wokwi.com/projects/480757330574642177](https://wokwi.com/projects/480757330574642177)
+
+Vista del Circuito:
+
+Con el nodo en acceso libre, la pantalla muestra la temperatura, la humedad, la distancia medida por el HC-SR04 y el estado de las luces de presencia, y el monitor serie muestra el heartbeat y las lecturas publicadas por MQTT.
+
+![Execution Evidence](assets/img/s3-wokwi-circuito.jpeg)
+
+Vista de Luces de Presencia Apagadas (`US37`):
+
+Sin nadie frente al sensor (400 cm), la máquina de estados `PresenceLight` deja pasar el tiempo de retención y apaga las luces: la pantalla indica `Luz: OFF` y el monitor serie registra *Sin presencia: luces apagadas*.
+
+![Execution Evidence](assets/img/s3-wokwi-presencia-apagada.jpeg)
+
+Vista de Luces de Presencia Encendidas (`US37`):
+
+Al acercarse una persona (30 cm), el nodo enciende las tres luces blancas con la transición del `DimmableLed`: la pantalla indica `Luz: ON` y el monitor serie registra *Presencia: luces encendidas*.
+
+![Execution Evidence](assets/img/s3-wokwi-presencia-encendida.jpeg)
+
+Vista de Registro de Tarjeta (`US29`):
+
+Con el lector en modo registro, la siguiente tarjeta no se usa para abrir la puerta: la pantalla muestra *Tarjeta capturada*, el nodo publica el UID en el canal `edifika/v1/nodes/esp32-acc-01/enrollment` y el gateway la da de alta.
+
+![Execution Evidence](assets/img/s3-wokwi-registro-tarjeta.jpeg)
+
+Vista de Tarjetas Registradas (`US29`):
+
+El comando `tarjetas` lista las credenciales del gateway; la tarjeta `55667788`, que antes era rechazada por no estar registrada, aparece ahora con acceso concedido.
+
+![Execution Evidence](assets/img/s3-wokwi-tarjetas-registradas.jpeg)
+
+Vista de Identificación de la Placa (`US49`):
+
+Al recibir el comando `identify`, el nodo parpadea en blanco y emite un tono durante unos segundos para que el administrador reconozca físicamente la placa antes de adoptarla, y confirma la orden con un `ack`.
+
+![Execution Evidence](assets/img/s3-wokwi-identificar-placa.jpeg)
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
