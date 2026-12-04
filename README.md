@@ -7667,6 +7667,7 @@ Los URLs de los repositorios del proyecto son los siguientes:
 URLs de despliegue vigentes:
 
 - **Landing Page (GitHub Pages):** `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- **Frontend Web Application (Render):** `https://edifika-web.onrender.com/`
 - **Frontend Web Application (Vercel):** `https://edifika-frontend.vercel.app/`
 - **Simulación del nodo ESP32 (Wokwi):** `https://wokwi.com/projects/480757330574642177`
 
@@ -12686,7 +12687,7 @@ Stack de punta a punta con los microservicios IoT, el ApiGateway, el Edge Gatewa
 
 **3. Web Application**
 
-La Web Application se encuentra desplegada en Vercel en [https://edifika-frontend.vercel.app/](https://edifika-frontend.vercel.app/) y consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponer un entorno local fuera de la red durante demostraciones o pruebas de integración con el stack Docker, la configuración `tunnel` (`npm run start:tunnel`) apunta a la URL pública del túnel (Cloudflare Tunnel / ngrok) y agrega el interceptor correspondiente:
+La Web Application se encuentra desplegada en Render en [https://edifika-web.onrender.com/](https://edifika-web.onrender.com/) y consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponer un entorno local fuera de la red durante demostraciones o pruebas de integración con el stack Docker, la configuración `tunnel` (`npm run start:tunnel`) apunta a la URL pública del túnel (Cloudflare Tunnel / ngrok) y agrega el interceptor correspondiente:
 
 ```bash
 pnpm install
@@ -12695,6 +12696,19 @@ npm run start:tunnel     # ApiGateway expuesto por túnel HTTPS
 ```
 
 Además, el repositorio `Edifika-IoT-Platform` incluye la guía `EXPOSICION-CLOUDFLARE.md` (commit `af3f028`) para exponer públicamente el `ApiGateway`, RabbitMQ y Mosquitto mediante Cloudflare Tunnel (complementando las evidencias de túneles registradas en la sección 6.2.2.8).
+
+
+Despliegue de la Web Application en Render: la pantalla de inicio de sesión carga desde `edifika-web.onrender.com/login`.
+
+![Deployment Evidence](assets/img/deploy0.jpeg)
+
+Tras iniciar sesión como administrador, se muestra el Dashboard Overview con la ocupación, los pagos pendientes, el desempeño financiero y el Community Wall.
+
+![Deployment Evidence](assets/img/deploy2.jpeg)
+
+Módulo SmartIOT desplegado: resumen del edificio con iluminaria, riego automático y control de accesos, croquis del edificio y telemetría.
+
+![Deployment Evidence](assets/img/deploy1.jpeg)
 
 ---
 
@@ -13341,6 +13355,7 @@ A continuación se presenta la relación progresiva de los videos de exposición
 
 *Despliegues*
 - Landing Page (GitHub Pages): `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- Frontend Web Application (Render): `https://edifika-web.onrender.com/`
 - Frontend Web Application (Vercel): `https://edifika-frontend.vercel.app/`
 
 *Gestión del proyecto (Trello)*
