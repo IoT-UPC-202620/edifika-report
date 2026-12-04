@@ -13262,7 +13262,7 @@ En el Video About-the-Team, cada uno de los siete integrantes de Condomia presen
 
 URL del video en Microsoft Stream/Clipchamp: [Video About-the-Team – Edifika](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf)
 
-URL del video en YouTube (para incrustar en la Landing Page): *(Pendiente de enlazar copia publicada en YouTube)*
+URL del video en YouTube (incrustado en la Landing Page): [Video About-the-Team – Edifika](https://youtu.be/n-VIc8vqkGM)
 
 Duración: 00:09:44
 
@@ -13355,3 +13355,4 @@ A continuación se presenta la relación progresiva de los videos de exposición
 - Entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
 - Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
 - Video About-the-Team (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf`
+- Video About-the-Team (YouTube): `https://youtu.be/n-VIc8vqkGM`
