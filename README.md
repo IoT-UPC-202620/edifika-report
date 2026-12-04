@@ -12463,6 +12463,14 @@ gateway         Up 19 minutes               8080->8080/tcp
 edge-gateway    Up 27 minutes (healthy)     8000->8000/tcp
 ```
 
+Infraestructura compartida de la Plataforma IoT (RabbitMQ, Mosquitto y TimescaleDB) levantada y saludable:
+
+![Deployment Evidence](assets/img/deploy-infra-ps.png)
+
+Stack de punta a punta con los microservicios IoT, el ApiGateway, el Edge Gateway y el nodo simulado:
+
+![Deployment Evidence](assets/img/deploy-e2e-ps.png)
+
 ---
 
 **3. Web Application**
@@ -12492,6 +12500,48 @@ flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8080/api/v1 --dart-define
 La Landing Page se mantiene publicada en GitHub Pages en [https://iot-upc-202620.github.io/Iot-LandingPage/](https://iot-upc-202620.github.io/Iot-LandingPage/):
 
 ![Deployment Evidence](assets/img/deployment/s3-github-pages-landing.jpeg)
+
+---
+
+**6. Firmware ESP32**
+
+El firmware del nodo se compila y se carga en la placa con `arduino-cli` (core `esp32` 3.3.12):
+
+```bash
+arduino-cli compile -b esp32:esp32:esp32 .
+arduino-cli upload  -b esp32:esp32:esp32 -p <puerto> .
+```
+
+![Deployment Evidence](assets/img/deploy-firmware-compile.png)
+
+---
+
+**7. Despliegue en la nube**
+
+El backend se publica en internet con **Cloudflare Tunnel**. Se levanta el stack completo de la plataforma con Docker Compose y se crean túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
+
+Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
+
+![Deployment Evidence](assets/img/deployment/logs1.jpeg)
+
+![Deployment Evidence](assets/img/deployment/logs2.jpeg)
+
+Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el ApiGateway arranca y Mosquitto acepta conexiones en el puerto 1883.
+
+![Deployment Evidence](assets/img/deployment/logs3.jpeg)
+
+Túnel del API Gateway: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+
+![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
+
+Túnel de la consola de RabbitMQ: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+
+![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
+
+Túnel del broker MQTT: el túnel queda registrado en Cloudflare.
+
+![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
+
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
