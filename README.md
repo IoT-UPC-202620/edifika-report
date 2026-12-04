@@ -41,7 +41,7 @@
 </table>
 <br>
 
-<h4>Octubre, 2026</h4>
+<h4>Diciembre, 2026</h4>
 
 </div>
 
@@ -142,37 +142,73 @@
         - Actualización de Student Outcome, Project Report Collaboration Insights y tabla de contenidos
       </td>
     </tr>
+    <tr>
+      <td>TB2 (Final)</td>
+      <td>04/12/2026</td>
+      <td>
+        - Acuña Corahua, Jonatan Ariel <br>
+        - Collantes Carrillo, Diego Mateo <br>
+        - Landa Ortiz, Sergio Javier <br>
+        - Ortiz Cardenas, Johanna Antuanete <br>
+        - Perez Tuesta, Gabriel <br>
+        - Lizarbe Alvarez, Ariana Nickole <br>
+        - Sarmiento Medina, Loreley
+      </td>
+      <td>
+        - Cierre y consolidación final del informe conforme al enunciado ABET (TB2): actualización de carátula a diciembre de 2026, saltos de página reglamentarios, formato introductorio oficial del Student Outcome (Anexo A) y actualización del índice <br>
+        - Ajustes finales del cierre de TB2 (Sprint 3): soporte de nodo dual (entrada y sala de recreación) y lista blanca en el firmware ESP32 y simulación en Wokwi, reserva de sala de recreación y gestión de participantes en la aplicación móvil, guía de exposición del stack completo con Cloudflare Tunnel y ajustes finales de la Landing Page <br>
+        - Actualización de Project Report Collaboration Insights (narrativa por entrega), 6.1.2 Source Code Management y 6.1.4 Software Deployment Configuration con todos los repositorios y productos vigentes <br>
+        - Completado de 6.2.3 Sprint 3 (tabla de commits de Testing en 6.2.3.5, repositorios y commits de documentación en 6.2.3.7, evidencias de despliegue en 6.2.3.8 e interpretación de analíticos en 6.2.3.9) <br>
+        - Re-priorización del Product Backlog (3.3) por valor de negocio, notas de entrega incremental y alineación cronológica de los 3 sprints y entrevistas de validación <br>
+        - Actualización de Conclusiones y Recomendaciones al cierre del proyecto, estructuración de Video About-the-Team, Anexos (Anexo A y Anexo B con tablero del Sprint 3) y corrección de términos del Anexo E y duplicación de perfil en 1.1.2
+      </td>
+    </tr>
   </tbody>
 </table>
 </div>
 
 ## **Project Report Collaboration Insights**
-Enlace del repositorio: `https://github.com/IoT-UPC-202620/edifika-report.git` 
-AV1 (20/09/2026):
-<br>
+
+El informe del proyecto se elaboró de forma colaborativa durante todo el ciclo de vida en formato Markdown dentro de la organización pública de GitHub del equipo, aplicando GitFlow y Conventional Commits para mantener la trazabilidad de cada aporte.
+
+Enlace del repositorio: `https://github.com/IoT-UPC-202620/edifika-report.git`
+
+### AV1 (20/09/2026)
+
+Durante la primera entrega, el equipo estructuró el repositorio del informe por capítulos y consolidó de manera colaborativa los Capítulos I al IV (Startup Profile, Solution Profile con Lean UX, investigación de mercado y entrevistas, Needfinding, EventStorming, requisitos y diseño estratégico/táctico DDD con arquitectura C4). Los integrantes trabajaron en ramas de funcionalidad y fusionaron sus avances mediante pull requests revisados antes de generar la exportación en PDF.
+
 <p align="center">
-  <img src="assets/img/in.jpeg" alt="logo" />
+  <img src="assets/img/in.jpeg" alt="Collaboration Insights AV1" />
 </p>
 
-TB1 (10/10/2026):
-<br>
+### TB1 (09/10/2026)
+
+Para la entrega TB1, la colaboración se concentró en levantar las observaciones de AV1, desarrollar íntegramente el Capítulo V (Style Guidelines, Information Architecture, wireframes, mock-ups, wireflows, User Flows, prototipado y diseño de dispositivos IoT) e iniciar el Capítulo VI con la gestión de configuración y el Sprint 1 (Landing Page, Web Application y Edge Gateway). Se mantuvieron commits frecuentes y revisión cruzada para asegurar coherencia entre requisitos, diseño y código.
+
 <p align="center">
-  <img src="assets/img/in2.png" alt="logo" />
+  <img src="assets/img/in2.png" alt="Collaboration Insights TB1" />
 </p>
 
-AV2 (13/11/2026):
-<br>
+### AV2 (13/11/2026)
+
+En AV2, el equipo integró la documentación completa del Sprint 2 (contratos de comunicación v1, Edge Gateway con RabbitMQ, microservicios IoT Access Management e IoT Telemetry, rutas IoT en el ApiGateway, firmware ESP32 y pruebas de punta a punta), junto con la sección de Validation Interviews, la evaluación heurística y la primera versión de los videos del producto y del equipo. Todos los frentes reportaron métricas y evidencias contrastadas directamente contra los repositorios.
+
 <p align="center">
-  <img src="assets/img/insightsav2.jpeg" alt="logo" />
+  <img src="assets/img/insightsav2.jpeg" alt="Collaboration Insights AV2" />
 </p>
 
-TB2 (03/12/2026):
-<br>
+### TB2 (03/12/2026)
+
+Para la entrega final TB2, el equipo consolidó la sección 6.2.3 correspondiente al Sprint 3 (integración de la Web Application y la aplicación móvil Flutter con los diez microservicios reales detrás del ApiGateway, registro de tarjetas RFID, descubrimiento de nodos ESP32 y luz por presencia), completó las capturas de ejecución y simulación en Wokwi, corrigió los Sprint Backlogs 1 y 2, actualizó el Student Outcome, las Conclusiones y los Anexos, y verificó el cumplimiento final del informe frente al enunciado del curso.
+
 <p align="center">
-  <img src="assets/img/insightstb2.jpeg" alt="logo" />
+  <img src="assets/img/insightstb2.jpeg" alt="Collaboration Insights TB2" />
 </p>
+
+<div style="page-break-after: always;"></div>
 
 ## **Contenido**
+- [Student Outcome](#student-outcome)
 - [CAPÍTULO I: Introducción](#capítulo-i-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
     - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
@@ -271,7 +307,7 @@ TB2 (03/12/2026):
   - [4.2.6.6. Bounded Context Software Architecture Code Level Diagrams](#4266-bounded-context-software-architecture-code-level-diagrams)
     - [4.2.6.6.1. Bounded Context Domain Layer Class Diagrams](#42661-bounded-context-domain-layer-class-diagrams)
     - [4.2.6.6.2. Bounded Context Database Design Diagram](#42662-bounded-context-database-design-diagram)
-- [4.2.7. Bounded Context: Forum](#427-bounded-context-forum)
+- [4.2.7. Bounded Context: Messaging / Forum](#427-bounded-context-messaging--forum)
   - [4.2.7.1. Domain Layer](#4271-domain-layer)
   - [4.2.7.2. Interface Layer](#4272-interface-layer)
   - [4.2.7.3. Application Layer](#4273-application-layer)
@@ -347,7 +383,7 @@ TB2 (03/12/2026):
     - [5.4.3.1 Web Application Mock-ups](#5431-web-application-mock-ups)
     - [5.4.3.2 Mobile Application Mock-ups](#5432-mobile-application-mock-ups) 
     - [5.4.4. Applications User Flow Diagrams](#544-applications-user-flow-diagrams)
-  - [5.5. Application Prototyping](#55-applications-prototyping)
+  - [5.5. Applications Prototyping](#55-applications-prototyping)
   - [5.6. IoT Device Design](#56-iot-device-design)
 - [CAPÍTULO VI: Product Implementation, Validation & Deployment](#capítulo-vi-product-implementation-validation--deployment)
   - [6.1. Software Configuration Management](#61-software-configuration-management)
@@ -391,13 +427,25 @@ TB2 (03/12/2026):
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
     - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
   - [6.4. Video About-the-Product](#64-video-about-the-product)
-- [Conclusiones y Recomendaciones](#conclusiones-y-recomendaciones)
+- [Conclusiones](#conclusiones)
+  - [Conclusiones y Recomendaciones](#conclusiones-y-recomendaciones)
   - [Video About-the-Team](#video-about-the-team)
 - [Referencias Bibliográficas](#referencias-bibliográficas)
 - [Anexos](#anexos)
+  - [Anexo A: Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+  - [Anexo B: Repositorios, Despliegues y Recursos del Proyecto](#anexo-b-repositorios-despliegues-y-recursos-del-proyecto)
+
+<div style="page-break-after: always;"></div>
 
 ## **Student Outcome**
-ABET – EAC - Student Outcome 5: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+
+### **ABET – EAC - Student Outcome 5**
+
+**Criterio:** *La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.*
+
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
 
 <table border="1">
 <thead>
@@ -441,7 +489,7 @@ TB2: Lideré el aspecto de Landing Page y presentación del Sprint 3. Mantuve pu
 
 Lizarbe Alvarez, Ariana Nickole<br><br>
 
-AV1: Participé activamente en las entrevistas realizadas a los usuarios para recopilar información sobre sus necesidades, comportamientos y problemas. Además, elaboré los User Stories, el Product Backlog y el Impact Mapping, contribuyendo a organizar los requerimientos, priorizar funcionalidades y relacionar las necesidades identificadas con los objetivos del producto. Estas actividades permitieron aportar al trabajo colaborativo y facilitar la toma de decisiones del equipo durante la definición de la solución. <br><br>
+AV1: Participé activamente en las entrevistas realizadas a los usuarios para recopilar información sobre sus necesidades, comportamientos y problemas. Además, elaboré los User Stories, el Product Backlog y el Impact Mapping, contribuyendo a organizar los requisitos, priorizar funcionalidades y relacionar las necesidades identificadas con los objetivos del producto. Estas actividades permitieron aportar al trabajo colaborativo y facilitar la toma de decisiones del equipo durante la definición de la solución. <br><br>
 
 TB1: Revisé y reestructuré el diseño de las entrevistas (2.2.1). Redacté un guion semiestructurado para cada segmento objetivo (administradores de edificios y condominios, y propietarios e inquilinos) con preguntas abiertas que cubren la gestión administrativa y financiera, las reservas, la comunicación y los temas IoT (control de accesos, iluminación y riego automático), de modo que las entrevistas aportaran información útil para validar los requisitos del producto.<br><br>
 
@@ -461,7 +509,7 @@ TB2: Lideré el aspecto de microservicios y ApiGateway del Sprint 3. Llevé la c
 
 Perez Tuesta, Gabriel<br><br>
 
-AV1: Asumí el desarrollo de los principales artefactos de investigación y análisis centrados en el usuario. Diseñé las entrevistas para la validación del segmento objetivo, elaboré el User Persona, el Customer Journey Map, el Análisis Competitivo y la User Task Matrix, contribuyendo a comprender las necesidades de los usuarios, identificar oportunidades de mejora y establecer una base sólida para la definición de requerimientos y funcionalidades del producto.<br><br>
+AV1: Asumí el desarrollo de los principales artefactos de investigación y análisis centrados en el usuario. Diseñé las entrevistas para la validación del segmento objetivo, elaboré el User Persona, el Customer Journey Map, el Análisis Competitivo y la User Task Matrix, contribuyendo a comprender las necesidades de los usuarios, identificar oportunidades de mejora y establecer una base sólida para la definición de requisitos y funcionalidades del producto.<br><br>
 
 TB1: Asumí el desarrollo principal del Capítulo V (Solution UI/UX Design). Definí las Style Guidelines generales y para Web, Mobile e IoT, y la Information Architecture (sistemas de organización, etiquetado, SEO, búsqueda y navegación). Elaboré los wireframes y mock-ups de las aplicaciones web y móvil (inicio, login, anuncios, comunidad, reservas, pagos, deudas, notificaciones, perfil, documentación, dashboard y módulos IoT como control de accesos, iluminación y riego automático), los wireflows, los User Flow Diagrams y el prototipo de la aplicación con su video explicativo.<br><br>
 
@@ -480,7 +528,7 @@ AV2: Lideré el microservicio IoT Access Management. Desarrollé con el equipo s
 TB2: Lideré el aspecto de pagos y finanzas del Sprint 3. Acompañé la integración de los pagos con Culqi, la restricción para que cada residente solo consulte y pague las deudas de su unidad y las pantallas de deudas y pagos de la aplicación móvil, y verifiqué que el reporte del microservicio Report reflejara en la página Finanzas de la web la recaudación, las deudas pendientes y la morosidad del edificio.<br><br>
 </td>
 <td>
-AV1: Durante esta entrega, el equipo desarrolló actividades de investigación y análisis orientadas a comprender el problema, identificar las necesidades de los usuarios y evaluar el contexto competitivo del producto. La elaboración del análisis competitivo, el diseño y ejecución de entrevistas, los User Personas, la User Task Matrix y el User Journey Map permitió obtener información relevante sobre los usuarios objetivo, sus necesidades, comportamientos y desafíos. Como resultado, se estableció una base sólida para la definición de requerimientos y la toma de decisiones en las siguientes etapas del proyecto, asegurando que la propuesta de solución estuviera alineada con las necesidades identificadas. Además, en el Capítulo IV el equipo pasó de la investigación al diseño de la solución: la arquitectura y los Bounded Contexts estratégicos quedaron definidos y sirvieron de base para el diseño táctico de cada contexto.<br><br>
+AV1: Durante esta entrega, el equipo desarrolló actividades de investigación y análisis orientadas a comprender el problema, identificar las necesidades de los usuarios y evaluar el contexto competitivo del producto. La elaboración del análisis competitivo, el diseño y ejecución de entrevistas, los User Personas, la User Task Matrix y el User Journey Map permitió obtener información relevante sobre los usuarios objetivo, sus necesidades, comportamientos y desafíos. Como resultado, se estableció una base sólida para la definición de requisitos y la toma de decisiones en las siguientes etapas del proyecto, asegurando que la propuesta de solución estuviera alineada con las necesidades identificadas. Además, en el Capítulo IV el equipo pasó de la investigación al diseño de la solución: la arquitectura y los Bounded Contexts estratégicos quedaron definidos y sirvieron de base para el diseño táctico de cada contexto.<br><br>
 
 TB1: Durante esta entrega, el equipo trabajó de forma conjunta en el diseño UX/UI de la solución y en el primer sprint de desarrollo. Se definieron las guías de estilo, la arquitectura de información, los wireframes, mock-ups y prototipos de la landing page y de las aplicaciones web y móvil, así como el diseño de los dispositivos IoT. En paralelo, se avanzó en la implementación de los microservicios del Sprint 1, distribuyendo las responsabilidades entre los integrantes. Este trabajo compartido permitió llevar el diseño de la solución a una primera versión funcional del producto.<br><br>
 
@@ -517,7 +565,7 @@ TB2: Organicé las reuniones de coordinación del Sprint 3 por Discord para revi
 
 Lizarbe Alvarez, Ariana Nickole<br><br>
 
-AV1: Participé en la planificación y desarrollo de las actividades de investigación y definición del producto. Colaboré en las entrevistas con usuarios y elaboré los User Stories, Product Backlog e Impact Mapping, organizando los requerimientos y funcionalidades de acuerdo con los objetivos identificados. Con estas actividades contribuí al cumplimiento de los objetivos de la etapa y a mantener una organización clara del trabajo del equipo. <br><br>
+AV1: Participé en la planificación y desarrollo de las actividades de investigación y definición del producto. Colaboré en las entrevistas con usuarios y elaboré los User Stories, Product Backlog e Impact Mapping, organizando los requisitos y funcionalidades de acuerdo con los objetivos identificados. Con estas actividades contribuí al cumplimiento de los objetivos de la etapa y a mantener una organización clara del trabajo del equipo. <br><br>
 
 TB1: Planifiqué la revisión del instrumento de entrevistas de la sección 2.2 para el Sprint, diferenciando los guiones por segmento objetivo y corrigiendo la redacción de las preguntas para que fueran claras y no condicionaran las respuestas. Entregué la revisión mediante una rama propia (feature/cap-2) integrada al repositorio por pull request, cumpliendo con la meta de dejar el Capítulo II consistente con el alcance IoT del proyecto.<br><br>
 
@@ -556,7 +604,7 @@ AV2: Planifiqué el hito de IoT Access Management en tasks pequeñas y ordenadas
 TB2: Planifiqué la revisión del flujo de pagos desde la deuda hasta el reporte: primero la consulta de deudas por unidad, luego el pago y finalmente su efecto en la recaudación y la morosidad. Con ello el equipo comprobó que los montos que el residente ve en el móvil coinciden con los que el administrador ve en Finanzas.<br><br>
 </td>
 <td>
-AV1: Durante esta entrega, el equipo organizó y ejecutó las actividades correspondientes a la fase de investigación y análisis del proyecto. La planificación de entrevistas, el análisis del mercado y la construcción de artefactos centrados en el usuario permitieron recopilar información relevante y estructurar el conocimiento obtenido. Gracias a ello, se cumplieron los objetivos planteados para la etapa de descubrimiento, generando insumos que sirvieron como base para la definición de requerimientos y el diseño de la solución propuesta. Además, trabajar sobre un único repositorio del informe, con un pipeline automatizado para generar el PDF y un registro de versiones, permitió que los integrantes avanzaran en paralelo y que cada aporte quedara trazable en los commits.<br><br>
+AV1: Durante esta entrega, el equipo organizó y ejecutó las actividades correspondientes a la fase de investigación y análisis del proyecto. La planificación de entrevistas, el análisis del mercado y la construcción de artefactos centrados en el usuario permitieron recopilar información relevante y estructurar el conocimiento obtenido. Gracias a ello, se cumplieron los objetivos planteados para la etapa de descubrimiento, generando insumos que sirvieron como base para la definición de requisitos y el diseño de la solución propuesta. Además, trabajar sobre un único repositorio del informe, con un pipeline automatizado para generar el PDF y un registro de versiones, permitió que los integrantes avanzaran en paralelo y que cada aporte quedara trazable en los commits.<br><br>
 TB1: El equipo estableció como metas de esta entrega completar el diseño UX/UI y avanzar el Sprint 1. Para ello, se planificaron y distribuyeron las tareas de diseño de interfaces e implementación de microservicios, y se realizaron correcciones en el informe para mantener la consistencia entre los requisitos, la arquitectura y el diseño. Como resultado, se cumplieron los objetivos planteados, obteniendo un diseño de interfaces validado y los primeros microservicios implementados como base para los siguientes sprints.<br><br>
 AV2: El equipo fijó un Sprint Goal medible y lo descompuso en 12 historias (65 story points) y 42 tasks, seguidas en el tablero del Sprint. Cada hito tuvo una métrica de cierre, lo que permitió verificar el avance de forma objetiva y repartir el trabajo sin bloqueos. Se cumplió el objetivo de conectar los dispositivos del edificio con la plataforma en la nube y de validar el producto con usuarios de ambos segmentos.<br><br>
 
@@ -586,7 +634,7 @@ Asimismo, Condomia busca impulsar la evolución hacia comunidades residenciales 
 | ![team member profile photo](assets/img/profiles/jonatan_acuna.jpeg) **Acuña Corahua, Jonatan Ariel (u20211b995)** | Soy estudiante del 8vo ciclo de la carrera de Ingeniería de Software en la UPC. Me gustó la carrera tras aprender desarrollo web y desde entonces, sigo aprendiendo para mejorar mis habilidades cada vez más, actualmente me enfoco en aprender tecnologías relacionadas a DevSecOps. En mi tiempo libre juego videojuegos y de vez en cuando salir en bicicleta|
 | ![team member profile photo](assets/img/profiles/diego_collantes.png) **Collantes Carrillo, Diego Mateo (u202311823)** | Mi nombre es Diego Collantes. Tengo 21 años. Soy estudiante de octavo ciclo en la Universidad Peruana de Ciencias Aplicadas (UPC). Disfruto de leer, redactar y escuchar música en mi tiempo libre. Elegí esta carrera, ya que me interesó todo el proceso que hay detrás de cada aplicación o programa que usamos en nuestro día a día. Personalmente, espero ampliar mis conocimientos en este ámbito a lo largo de este curso. Además, estoy comprometido a contribuir en todo lo que sea posible con el equipo y a desempeñarme de manera adecuada. |
 | ![team member profile photo](assets/img/profiles/antuanete_ortiz.png) **Ortiz Cardenas, Johanna Antuanete (u202310358)** | Mi nombre es Johanna Antuanete Ortiz Cardenas, tengo 20 años y actualmente curso el octavo ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me considero una persona proactiva, responsable y orientada a la calidad, con especial interés en el desarrollo frontend, área en la que disfruto crear interfaces intuitivas y visualmente atractivas. Me apasiona mantenerme actualizada sobre las últimas tendencias y avances tecnológicos, lo que me permite aportar soluciones modernas y fundamentadas a cada proyecto. En mi tiempo libre, disfruto escuchar música y leer cómics, actividades que nutren mi creatividad y perspectiva. En el marco de este proyecto grupal, me comprometo a colaborar de manera activa y responsable, aportando ideas de valor y cumpliendo con los entregables en los plazos establecidos, con el objetivo de alcanzar resultados de alta calidad. |
-| ![team member profile photo](assets/img//Sergio-Landa.jpeg) **Landa Ortiz, Sergio Javier (u202311086)** |Soy Sergio Landa Ortiz, tengo 20 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Me considero una persona responsable y activa, siempre con la actitud de ofrecer ayuda al equipo, cuento con experiencia trabajando como desarrollador frontend. Asimismo, en cuanto a habilidades extracurriculares, soy bailarín y profesor de marinera norteña, me apasionan los deportes y estar actualizado con las nuevas tecnologías que se actualizan día a día en el mundo. || ![team member profile photo](assets/img/profiles/antuanete_ortiz.png) **Ortiz Cardenas, Johanna Antuanete (u202310358)** | Mi nombre es Johanna Antuanete Ortiz Cardenas, tengo 20 años y actualmente curso el octavo ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me considero una persona proactiva, responsable y orientada a la calidad, con especial interés en el desarrollo frontend, área en la que disfruto crear interfaces intuitivas y visualmente atractivas. Me apasiona mantenerme actualizada sobre las últimas tendencias y avances tecnológicos, lo que me permite aportar soluciones modernas y fundamentadas a cada proyecto. En mi tiempo libre, disfruto escuchar música y leer cómics, actividades que nutren mi creatividad y perspectiva. En el marco de este proyecto grupal, me comprometo a colaborar de manera activa y responsable, aportando ideas de valor y cumpliendo con los entregables en los plazos establecidos, con el objetivo de alcanzar resultados de alta calidad. |
+| ![team member profile photo](assets/img//Sergio-Landa.jpeg) **Landa Ortiz, Sergio Javier (u202311086)** | Soy Sergio Landa Ortiz, tengo 20 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Me considero una persona responsable y activa, siempre con la actitud de ofrecer ayuda al equipo, cuento con experiencia trabajando como desarrollador frontend. Asimismo, en cuanto a habilidades extracurriculares, soy bailarín y profesor de marinera norteña, me apasionan los deportes y estar actualizado con las nuevas tecnologías que se actualizan día a día en el mundo. |
 | ![team member profile photo](assets/img/profiles/gabriel.png) **Perez Tuesta, Gabriel (u202321281)** | Soy Gabriel Perez Tuesta, tengo 23 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Cuento con habilidades de programación en C++ y Python, así como aptitudes para el desarrollo en UX y UI. Asimismo, en cuanto a habilidades extracurriculares, he contribuido en proyectos con edición de video y fomentando una actitud colaborativa en el equipo. |
 | ![team member profile photo](assets/img/profiles/ariana_lizarbe.jpg) **Lizarbe Alvarez, Ariana Nickole (u202311704)** | Mi nombre es Ariana Lizarbe, tengo 21 años y me encuentro cursando el octavo ciclo de Ingeniería de Software en la UPC. Me considero una persona responsable y aplicada, siempre estoy dispuesta a aprender nuevos conceptos y tecnologías. Además de ello, trabajo muy bien en equipo, logrando dividir y delegar tareas a mis compañeros de manera eficiente. |
 | ![team member profile photo](assets/img/profiles/loreley_sarmiento.jpg) **Sarmiento Medina, Loreley (u202310005)** | Mi nombre es Loreley Sarmiento, tengo 20 años y actualmente curso la carrera de Ingeniería de Software. Me considero una persona responsable, organizada y con buena disposición para el trabajo en equipo, ya que valoro la comunicación y la colaboración como elementos clave para lograr buenos resultados. Me interesa seguir aprendiendo constantemente y asumir nuevos retos que me permitan fortalecer mis habilidades.En este proyecto, busco participar de manera activa, apoyar a mis compañeros, aportar ideas que contribuyan al desarrollo del equipo y cumplir con las tareas asignadas dentro de los plazos establecidos, con el objetivo de alcanzar un resultado de calidad. |
@@ -769,8 +817,15 @@ Este segmento comprende a las personas que poseen o habitan unidades residencial
 
 # Capítulo II: Requirements Elicitation & Analysis
 
+En este capítulo se documenta el proceso de investigación de mercado, análisis de competidores, entrevistas con usuarios de ambos segmentos objetivo, síntesis mediante artefactos de Needfinding, exploración del dominio con Big Picture EventStorming y definición del Ubiquitous Language de Edifika.
+
 ## 2.1. Competidores
+
+Para comprender el entorno competitivo y las oportunidades de diferenciación de Edifika, se identificaron y evaluaron tres competidores directos consolidados en la gestión de condominios y propiedades residenciales: **Condo Control**, **Buildium** y **AppFolio**, contrastando su propuesta de valor, estrategias de marketing, modelo de producto y capacidades de integración IoT.
+
 ### 2.1.1. Análisis competitivo
+
+A continuación se presenta el Competitive Analysis Landscape elaborado por el equipo, donde se comparan los perfiles, ventajas competitivas, canales de distribución y el análisis SWOT de Edifika frente a sus tres competidores principales.
 
 
 | Categoría | Criterio | Edifika | Condo Control | Buildium | AppFolio |
@@ -843,6 +898,8 @@ Este segmento comprende a las personas que poseen o habitan unidades residencial
 
 ## 2.2. Entrevistas
 
+Con el propósito de validar la problemática identificada en el Capítulo I y recopilar información primaria sobre hábitos, frustraciones y expectativas en torno a la gestión residencial y la automatización IoT, se ejecutó un proceso de entrevistas con representantes de los dos segmentos objetivo de Edifika.
+
 ### 2.2.1. Diseño de entrevistas
 
 Para el diseño de las entrevistas se utilizó el método de entrevistas semiestructuradas, el cual combina un conjunto de preguntas guía con la flexibilidad de profundizar en las respuestas del entrevistado según la dinámica de la conversación. Este enfoque permite recopilar información cualitativa sobre experiencias, hábitos, ineficiencias operativas y expectativas de los usuarios, sin condicionar sus respuestas mediante opciones cerradas o sesgadas. 
@@ -858,7 +915,7 @@ Las preguntas fueron redactadas de manera abierta e inductiva para incentivar re
 - ¿Cuál es la tarea que más tiempo y recursos consume en la rutina de su equipo de trabajo?
 - ¿Cuáles son los motivos más comunes por los que surgen quejas o desconfianza por parte de las juntas de propietarios?
 - ¿Qué experiencia han tenido al evaluar o implementar software especializado para condominios y cuáles fueron los principales obstáculos encontrados?
-- ¿Qué criterios y requerimientos funcionales son determinantes al momento de decidir la adopción de una solución tecnológica unificada?
+- ¿Qué criterios y requisitos funcionales son determinantes al momento de decidir la adopción de una solución tecnológica unificada?
 - ¿Bajo qué modelos de tarifación o rangos de inversión operan habitualmente para la contratación de herramientas digitales?
 - ¿Cómo supervisan actualmente la seguridad en portería, el ingreso de visitantes externos y las autorizaciones para mudanzas o proveedores?
 - ¿Cómo gestionan el consumo eléctrico en zonas comunes (pasadizos, estacionamientos, escaleras) y cómo evalúan la integración de sensores de iluminación inteligentes?
@@ -968,7 +1025,7 @@ En lo relativo a la modernización de infraestructura e integración de **tecnol
 - **Sensores de iluminación:** Identifican que las luminarias encendidas de forma continua representan uno de los costos comunes más cuestionados por las juntas; valoran monitorear sensores de presencia que enciendan las luces solo ante movimiento para reducir el consumo general.
 - **Riego automatizado:** Reconocen que las quejas por deterioro de áreas verdes o exceso de gasto de agua se originan por el descuido en el riego manual. Consideran fundamental monitorear los ciclos y cronogramas de riego desde su panel administrativo.
 
-Los administradores enfatizan un requerimiento arquitectónico clave: **la administración debe retener el acceso exclusivo a los registros, alertas y configuraciones de estos dispositivos**, de modo que los residentes experimenten los beneficios (seguridad, espacios iluminados y áreas verdes en buen estado) sin tener acceso a configuraciones técnicas ni a las bitácoras privadas de acceso de todo el inmueble. Asimismo, exigen que la plataforma unificada sea limpia, intuitiva y mantenga costos acordes al mercado inmobiliario (entre 2 y 5 USD mensuales por departamento).
+Los administradores enfatizan un requisito arquitectónico clave: **la administración debe retener el acceso exclusivo a los registros, alertas y configuraciones de estos dispositivos**, de modo que los residentes experimenten los beneficios (seguridad, espacios iluminados y áreas verdes en buen estado) sin tener acceso a configuraciones técnicas ni a las bitácoras privadas de acceso de todo el inmueble. Asimismo, exigen que la plataforma unificada sea limpia, intuitiva y mantenga costos acordes al mercado inmobiliario (entre 2 y 5 USD mensuales por departamento).
 
 ##### 2. Segmento: Propietarios e inquilinos
 Las entrevistas efectuadas a **Melina López**, **Jarol Panduro** y **Marcelo Candia** confirman un malestar extendido con los procedimientos tradicionales de gestión de edificios. En el aspecto financiero, los residentes resienten la obligación de enviar capturas de transferencias por correo o WhatsApp y la ausencia de un historial digital accesible donde puedan verificar saldos históricos, lo que los obliga a archivar recibos impresos por precaución. En cuanto a la convivencia, señalan que los grupos vecinales de mensajería están saturados de reclamos informales que diluyen los avisos importantes, mientras que la reserva de áreas comunes genera fricción por la falta de calendarios en tiempo real y la engorrosa devolución de garantías.
@@ -981,7 +1038,12 @@ En lo concerniente a los **servicios e infraestructura tecnológica (IoT)**:
 
 
 ## 2.3. Needfinding
+
+A partir del análisis estadístico y cualitativo de las entrevistas registradas (sección 2.2.3) y del análisis competitivo (sección 2.1), el equipo sintetizó las necesidades reales de los usuarios objetivo en cuatro artefactos complementarios: User Personas, User Task Matrix, User Journey Maps y Empathy Maps.
+
 ### 2.3.1. User Personas
+
+Los arquetipos de User Persona presentados a continuación consolidan los patrones demográficos, hábitos tecnológicos, frustraciones y expectativas identificados en las entrevistas con administradores (gestión de múltiples edificios en Excel y WhatsApp, rechazo a software sobrecargado, demanda de control exclusivo sobre accesos y consumo común) y con residentes (dificultad para comprobar pagos, conflictos en reservas de áreas comunes y preferencia por una aplicación móvil ágil). Asimismo, incorporan las brechas detectadas frente a la competencia internacional, orientando el diseño hacia simplicidad operativa e integración IoT adaptada al mercado peruano.
 
 ### Administrador de Condominio – Ricardo Mendoza
 
@@ -996,6 +1058,8 @@ En lo concerniente a los **servicios e infraestructura tecnológica (IoT)**:
 *Figura. User persona del residente. Elaborado por el equipo utilizando UXPressia (UXPressia, s.f.).*
 
 ### 2.3.2. User Task Matrix
+
+El presente User Task Matrix sintetiza las tareas fundamentales que realizan los dos segmentos objetivo de Edifika —**Administradores de edificios y condominios** (representados por Ricardo Mendoza) y **Propietarios e Inquilinos** (representados por Andrea Villacorta)— independientemente de la existencia de la solución de software, evaluando su frecuencia, prioridad y nivel de frustración actual.
 
 ### Administrador de Condominio – Ricardo Mendoza
 
@@ -1021,7 +1085,11 @@ En lo concerniente a los **servicios e infraestructura tecnológica (IoT)**:
 | Revisar el estado de cuenta histórico | Semanal | Media | Alta |
 | Reportar una avería o incidencia | Ocasional | Alta | Alta |
 
+**Análisis de coincidencias y diferencias:** Las tareas con mayor frecuencia e importancia para el administrador son la conciliación diaria de pagos, la actualización de saldos pendientes y la generación mensual de reportes financieros (todas con prioridad Alta o Muy Alta y frustración Alta). En el segmento de residentes, las tareas más críticas coinciden en el ámbito financiero (consultar la cuota exacta del mes y enviar el comprobante de pago) y en el uso de espacios compartidos (verificar disponibilidad, reservar áreas comunes y reportar incidencias). La principal diferencia radica en la frecuencia y escala: mientras el residente ejecuta gestiones puntuales centradas en su propia unidad (mensuales u ocasionales), el administrador concentra flujos diarios y masivos sobre decenas o cientos de departamentos, lo que justifica ofrecer una Web Application orientada a gestión masiva y tablas densas para administradores y una Mobile Application ágil para residentes.
+
 ### 2.3.3. User Journey Mapping
+
+Los siguientes User Journey Maps en su versión *As-Is* ilustran el recorrido actual de extremo a extremo (*end-to-end*) que siguen tanto el administrador (Ricardo Mendoza) como el residente (Andrea Villacorta) sin contar con Edifika —desde la cobranza y verificación manual de cuotas hasta la coordinación de reservas y comunicados por canales informales—, evidenciando los puntos de fricción, las caídas de satisfacción y las oportunidades de intervención de la plataforma.
 
 Primer Segmento:
 
@@ -1033,6 +1101,8 @@ Segundo Segmento:
 <img src="assets/img/j2.png" alt="logo" /> 
 
 ### 2.3.4. Empathy Mapping
+
+Para elaborar los Empathy Maps de cada User Persona en UXPressia, el equipo situó al arquetipo en el centro y consolidó las observaciones extraídas de las entrevistas sobre lo que cada segmento piensa y siente, ve, escucha, dice y hace, identificando explícitamente sus principales frustraciones (*Pains*) y expectativas de valor (*Gains*). Este ejercicio permitió alinear las decisiones funcionales y de experiencia de usuario con la realidad cotidiana de administradores y residentes.
 
 ### Administrador de Condominio – Ricardo Mendoza
 
@@ -1114,6 +1184,8 @@ El Ubiquitous Language define un lenguaje común entre el equipo y los actores d
 
 
 # Capítulo III: Requirements Specification
+
+En este capítulo se traducen los hallazgos de la investigación de usuarios, el análisis competitivo y el Big Picture EventStorming en una especificación estructurada de los requisitos de Edifika. Para ello, se presentan las épicas, User Stories y Technical Stories con criterios de aceptación en formato Gherkin (sección 3.1), el Impact Mapping que vincula los objetivos SMART del negocio con los entregables (sección 3.2) y el Product Backlog estimado y priorizado por valor de negocio (sección 3.3).
 
 ## 3.1. User Stories
 
@@ -3030,92 +3102,92 @@ El Impact Map muestra la relación entre el objetivo de negocio de Edifika y los
 
 En esta sección se presenta el Product Backlog de Edifika como una recopilación ordenada de las historias definidas en 3.1. La estimación se realizó mediante story points basados en la escala de Fibonacci, con el fin de tener una planificación clara y una gestión eficiente del desarrollo.
 
-El backlog contiene la totalidad del alcance vigente del proyecto. El orden sigue dos criterios: primero la prioridad MoSCoW (Must Have, Should Have, Could Have) y, dentro de cada prioridad, las dependencias técnicas, de modo que la technical story de configuración base de cada microservicio precede a las user stories que se implementan sobre él.
+El backlog contiene la totalidad del alcance vigente del proyecto (82 ítems: 50 User Stories y 32 Technical Stories, 397 story points). El orden sigue dos criterios alineados con Scrum: primero la prioridad MoSCoW (`Must Have`, `Should Have`, `Could Have`) y, dentro de cada prioridad, el **valor entregado al negocio y a los usuarios** —ubicando desde el inicio las historias de la Landing Page requeridas en el Sprint 1 y los flujos core del condominio (gestión residencial, pagos, reservas, comunicados y control de accesos IoT)—, seguidos por las Technical Stories habilitadoras y de seguridad/infraestructura.
 
 | Orden | User Story ID | Título | Descripción | Epic ID | Story Points | MoSCoW |
 |-------|--------------|--------|-------------|---------|--------------|--------|
-| 1 | TS01 | Configuración de autenticación y autorización con JWT | Como desarrollador, quiero implementar autenticación y autorización basada en JWT en el microservicio IAM, para que solo los usuarios autorizados (administradores y residentes) accedan a los endpoints protegidos según su rol. | EP05 | 5 | Must Have |
-| 2 | TS02 | Implementación de endpoints de registro e inicio de sesión con validaciones | Como desarrollador, quiero implementar los endpoints de registro e inicio de sesión del microservicio IAM con validaciones estrictas de datos, para garantizar que solo administradores con información válida puedan autorregistrarse. | EP05 | 5 | Must Have |
-| 3 | TS03 | Implementación de endpoints de gestión de usuarios | Como desarrollador, quiero implementar los endpoints CRUD de gestión de usuarios y consulta de roles en el microservicio IAM, para que los administradores puedan consultar, actualizar y desactivar usuarios del sistema. | EP05 | 8 | Must Have |
-| 4 | TS04 | Configuración del API Gateway como punto de entrada centralizado | Como desarrollador, quiero configurar un API Gateway que centralice todas las solicitudes de la Web Application y la Mobile Application hacia los microservicios de Edifika, para gestionar el enrutamiento, la validación de tokens JWT y las políticas de seguridad en un único punto de acceso. | EP05 | 5 | Must Have |
-| 5 | TS05 | Configuración de base de datos independiente por microservicio | Como desarrollador, quiero que cada microservicio de Edifika tenga su propia base de datos, implementada como un schema y una credencial exclusivos dentro de la instancia PostgreSQL, para garantizar el aislamiento de datos y la autonomía de cada dominio. | EP05 | 8 | Must Have |
-| 6 | TS15 | Configuración de CORS en el API Gateway | Como desarrollador, quiero configurar las políticas de CORS en el API Gateway para que la Web Application y la Mobile Application se comuniquen con el backend en desarrollo y producción. | EP05 | 3 | Must Have |
-| 7 | TS13 | Comunicación entre microservicios mediante REST con manejo de fallos | Como desarrollador, quiero implementar la comunicación síncrona entre microservicios mediante REST con manejo controlado de errores, para los casos en que el servicio que llama necesita la respuesta para continuar. | EP05 | 5 | Must Have |
-| 8 | TS06 | Configuración base del microservicio Residential Management | Como desarrollador, quiero crear el microservicio de gestión residencial para administrar edificios, unidades y la vinculación de residentes con sus unidades, de forma independiente del microservicio IAM. | EP05 | 5 | Must Have |
-| 9 | US02 | Inicio de sesión | Como usuario, quiero iniciar sesión para acceder a mi información. | EP01 | 2 | Must Have |
-| 10 | US04 | Registrar edificio y unidades | Como administrador, quiero configurar la estructura del edificio (torres/unidades). | EP01 | 8 | Must Have |
-| 11 | US01 | Registrar residente y vincularlo a su unidad | Como administrador, quiero registrar a un residente y vincularlo a su unidad para que pueda acceder a la aplicación móvil de su edificio. | EP01 | 5 | Must Have |
-| 12 | US03 | Actualizar información de usuarios | Como administrador, quiero editar datos de usuarios para corregir errores. | EP01 | 2 | Must Have |
-| 13 | US05 | Activar/Desactivar cuentas | Como administrador, quiero controlar quién tiene acceso a la app. | EP01 | 3 | Must Have |
-| 14 | TS07 | Configuración base del microservicio Payment con integración Culqi | Como desarrollador, quiero crear el microservicio de pagos para gestionar deudas y pagos del condominio integrándose con Culqi mediante un Saga, garantizando que una deuda nunca se cobre dos veces ni quede en un estado inconsistente. | EP05 | 8 | Must Have |
-| 15 | US18 | Ver deuda actual | Como residente, quiero saber cuánto debo pagar de mantenimiento. | EP04 | 3 | Must Have |
-| 16 | US24 | Pagar deuda en línea | Como residente, quiero pagar mi deuda con tarjeta de crédito, débito o Yape desde la app. | EP04 | 8 | Must Have |
-| 17 | US19 | Registrar pago con comprobante | Como residente, quiero subir la foto de mi voucher para validar un pago realizado fuera de línea. | EP04 | 5 | Must Have |
-| 18 | US20 | Registrar pagos en el sistema | Como administrador, quiero registrar manualmente los pagos de los residentes para mantener el sistema actualizado. | EP04 | 3 | Must Have |
-| 19 | US21 | Visualizar residentes morosos | Como administrador, quiero ver la lista de deudores. | EP04 | 5 | Must Have |
-| 20 | US25 | Resolver pago en verificación | Como administrador, quiero confirmar o rechazar un pago que quedó en verificación para evitar dobles cobros y liberar la deuda cuando corresponda. | EP04 | 3 | Must Have |
-| 21 | TS08 | Configuración base del microservicio Reservation | Como desarrollador, quiero crear el microservicio de reservas para gestionar la disponibilidad y el uso de las áreas comunes, garantizando que no existan reservas duplicadas. | EP05 | 5 | Must Have |
-| 22 | US12 | Ver disponibilidad de áreas comunes | Como residente o administrador, quiero ver qué áreas están libres. | EP03 | 5 | Must Have |
-| 23 | US13 | Reservar área común | Como residente, quiero separar un espacio para uso personal sin cruces de horario. | EP03 | 8 | Must Have |
-| 24 | US14 | Aprobar o rechazar reservas | Como administrador, quiero aprobar o rechazar reservas de áreas comunes para mantener el control sobre su uso. | EP03 | 3 | Must Have |
-| 25 | US16 | Configurar reglas y estado de área común | Como administrador, quiero definir las reglas, horarios y estado de cada área común para regular su uso correctamente. | EP03 | 8 | Must Have |
-| 26 | TS09 | Configuración base del microservicio Communication | Como desarrollador, quiero crear el microservicio de comunicados para que los administradores publiquen avisos oficiales con trazabilidad de lectura. | EP05 | 5 | Must Have |
-| 27 | TS10 | Configuración base del microservicio Notification con Firebase | Como desarrollador, quiero crear el microservicio de notificaciones integrado con Firebase Cloud Messaging para enviar alertas push ante eventos relevantes del sistema. | EP05 | 5 | Must Have |
-| 28 | US07 | Publicar comunicados oficiales | Como administrador, quiero difundir noticias a la comunidad. | EP02 | 3 | Must Have |
-| 29 | US06 | Recibir y consultar comunicados | Como residente, quiero recibir y consultar la información oficial del condominio. | EP02 | 3 | Must Have |
-| 30 | US26 | Visualizar hero y navegar en la Landing Page | Como visitante, quiero ver la propuesta de valor de Edifika y navegar entre secciones para entender rápidamente de qué trata el producto. | EP06 | 2 | Must Have |
-| 31 | US28 | Acceder a la aplicación desde la Landing Page | Como usuario, quiero acceder a la aplicación que corresponde a mi rol directamente desde la landing page. | EP06 | 1 | Must Have |
-| 32 | TS22 | Publicación y consumo de eventos de dominio mediante el broker | Como desarrollador, quiero implementar la mensajería de eventos de dominio mediante el broker AMQP/MQTT con consumo idempotente, para integrar los contextos sin acoplarlos. | EP05 | 5 | Must Have |
+| 1 | US26 | Visualizar hero y navegar en la Landing Page | Como visitante, quiero ver la propuesta de valor de Edifika y navegar entre secciones para entender rápidamente de qué trata el producto. | EP06 | 2 | Must Have |
+| 2 | US28 | Acceder a la aplicación desde la Landing Page | Como usuario, quiero acceder a la aplicación que corresponde a mi rol directamente desde la landing page. | EP06 | 1 | Must Have |
+| 3 | US04 | Registrar edificio y unidades | Como administrador, quiero configurar la estructura del edificio (torres/unidades). | EP01 | 8 | Must Have |
+| 4 | US01 | Registrar residente y vincularlo a su unidad | Como administrador, quiero registrar a un residente y vincularlo a su unidad para que pueda acceder a la aplicación móvil de su edificio. | EP01 | 5 | Must Have |
+| 5 | US18 | Ver deuda actual | Como residente, quiero saber cuánto debo pagar de mantenimiento. | EP04 | 3 | Must Have |
+| 6 | US24 | Pagar deuda en línea | Como residente, quiero pagar mi deuda con tarjeta de crédito, débito o Yape desde la app. | EP04 | 8 | Must Have |
+| 7 | US19 | Registrar pago con comprobante | Como residente, quiero subir la foto de mi voucher para validar un pago realizado fuera de línea. | EP04 | 5 | Must Have |
+| 8 | US20 | Registrar pagos en el sistema | Como administrador, quiero registrar manualmente los pagos de los residentes para mantener el sistema actualizado. | EP04 | 3 | Must Have |
+| 9 | US21 | Visualizar residentes morosos | Como administrador, quiero ver la lista de deudores. | EP04 | 5 | Must Have |
+| 10 | US25 | Resolver pago en verificación | Como administrador, quiero confirmar o rechazar un pago que quedó en verificación para evitar dobles cobros y liberar la deuda cuando corresponda. | EP04 | 3 | Must Have |
+| 11 | US12 | Ver disponibilidad de áreas comunes | Como residente o administrador, quiero ver qué áreas están libres. | EP03 | 5 | Must Have |
+| 12 | US13 | Reservar área común | Como residente, quiero separar un espacio para uso personal sin cruces de horario. | EP03 | 8 | Must Have |
+| 13 | US14 | Aprobar o rechazar reservas | Como administrador, quiero aprobar o rechazar reservas de áreas comunes para mantener el control sobre su uso. | EP03 | 3 | Must Have |
+| 14 | US16 | Configurar reglas y estado de área común | Como administrador, quiero definir las reglas, horarios y estado de cada área común para regular su uso correctamente. | EP03 | 8 | Must Have |
+| 15 | US07 | Publicar comunicados oficiales | Como administrador, quiero difundir noticias a la comunidad. | EP02 | 3 | Must Have |
+| 16 | US06 | Recibir y consultar comunicados | Como residente, quiero recibir y consultar la información oficial del condominio. | EP02 | 3 | Must Have |
+| 17 | US29 | Registrar tarjeta RFID de acceso a áreas comunes | Como administrador, quiero asignar una tarjeta RFID a cada residente para controlar el ingreso a las áreas comunes del edificio. | EP07 | 5 | Must Have |
+| 18 | US30 | Desactivar acceso a áreas comunes por morosidad | Como sistema, quiero desactivar automáticamente el acceso de un residente moroso a las áreas comunes para asegurar el cumplimiento de pagos, permitiendo que el administrador lo revierta en casos de emergencia. | EP07 | 5 | Must Have |
+| 19 | US33 | Otorgar acceso temporal por reserva aprobada | Como residente, quiero que mi reserva aprobada me habilite automáticamente el ingreso al área común solo durante mi horario, para no depender del administrador para entrar. | EP07 | 5 | Must Have |
+| 20 | US45 | Leer tarjeta RFID y resolver el acceso | Como residente, quiero acercar mi tarjeta RFID al lector de la puerta para ingresar a un área común sin depender de otra persona. | EP10 | 5 | Must Have |
+| 21 | US46 | Abrir la cerradura eléctrica y re-bloquearla automáticamente | Como sistema, quiero energizar la cerradura eléctrica solo el tiempo necesario cuando se concede un acceso, para que la puerta no quede abierta. | EP10 | 5 | Must Have |
+| 22 | US49 | Registrar y autenticar nodos ESP32 | Como administrador, quiero registrar cada ESP32 en el Edge Gateway con sus sensores y actuadores, para que solo los dispositivos autorizados puedan operar. | EP10 | 5 | Must Have |
+| 23 | US48 | Registrar y sincronizar datos generados sin conexión | Como administrador, quiero que los accesos y la telemetría registrados sin internet se sincronicen luego con la nube, para no perder la auditoría ni los datos de consumo. | EP10 | 8 | Must Have |
+| 24 | US50 | Sincronizar credenciales, reservas, reglas y blacklist desde la nube | Como sistema, quiero que el Edge Gateway mantenga una copia local de credenciales, reservas vigentes, blacklist y reglas de iluminación y riego, para operar sin depender de internet. | EP10 | 5 | Must Have |
+| 25 | US03 | Actualizar información de usuarios | Como administrador, quiero editar datos de usuarios para corregir errores. | EP01 | 2 | Must Have |
+| 26 | US05 | Activar/Desactivar cuentas | Como administrador, quiero controlar quién tiene acceso a la app. | EP01 | 3 | Must Have |
+| 27 | US02 | Inicio de sesión | Como usuario, quiero iniciar sesión para acceder a mi información. | EP01 | 2 | Must Have |
+| 28 | TS06 | Configuración base del microservicio Residential Management | Como desarrollador, quiero crear el microservicio de gestión residencial para administrar edificios, unidades y la vinculación de residentes con sus unidades, de forma independiente del microservicio IAM. | EP05 | 5 | Must Have |
+| 29 | TS07 | Configuración base del microservicio Payment con integración Culqi | Como desarrollador, quiero crear el microservicio de pagos para gestionar deudas y pagos del condominio integrándose con Culqi mediante un Saga, garantizando que una deuda nunca se cobre dos veces ni quede en un estado inconsistente. | EP05 | 8 | Must Have |
+| 30 | TS08 | Configuración base del microservicio Reservation | Como desarrollador, quiero crear el microservicio de reservas para gestionar la disponibilidad y el uso de las áreas comunes, garantizando que no existan reservas duplicadas. | EP05 | 5 | Must Have |
+| 31 | TS09 | Configuración base del microservicio Communication | Como desarrollador, quiero crear el microservicio de comunicados para que los administradores publiquen avisos oficiales con trazabilidad de lectura. | EP05 | 5 | Must Have |
+| 32 | TS10 | Configuración base del microservicio Notification con Firebase | Como desarrollador, quiero crear el microservicio de notificaciones integrado con Firebase Cloud Messaging para enviar alertas push ante eventos relevantes del sistema. | EP05 | 5 | Must Have |
 | 33 | TS16 | Configuración base del microservicio IoT Access Management | Como desarrollador, quiero crear el microservicio IoT Access Management para gestionar tarjetas RFID, permisos de acceso por área común, restricciones por morosidad y la auditoría de accesos. | EP05 | 5 | Must Have |
-| 34 | US29 | Registrar tarjeta RFID de acceso a áreas comunes | Como administrador, quiero asignar una tarjeta RFID a cada residente para controlar el ingreso a las áreas comunes del edificio. | EP07 | 5 | Must Have |
-| 35 | US30 | Desactivar acceso a áreas comunes por morosidad | Como sistema, quiero desactivar automáticamente el acceso de un residente moroso a las áreas comunes para asegurar el cumplimiento de pagos, permitiendo que el administrador lo revierta en casos de emergencia. | EP07 | 5 | Must Have |
-| 36 | US33 | Otorgar acceso temporal por reserva aprobada | Como residente, quiero que mi reserva aprobada me habilite automáticamente el ingreso al área común solo durante mi horario, para no depender del administrador para entrar. | EP07 | 5 | Must Have |
-| 37 | TS23 | Configuración base del Edge Gateway con Python, Flask, Peewee ORM y SQLite | Como desarrollador, quiero crear el servicio Edge Gateway con Python, Flask, Peewee ORM y SQLite con configuración por variables de entorno y endpoint de salud, para tener una base ejecutable en el equipo del edificio. | EP05 | 5 | Must Have |
-| 38 | TS24 | Contrato de mensajes MQTT entre el Edge Gateway y los ESP32 | Como desarrollador, quiero definir y validar el contrato de tópicos y mensajes JSON entre el Edge Gateway y los nodos ESP32, para que firmware y servicio evolucionen sin romperse. | EP05 | 5 | Must Have |
-| 39 | TS25 | Persistencia local con SQLite y cola de salida | Como desarrollador, quiero almacenar localmente credenciales, reglas, lecturas y eventos pendientes en SQLite, para garantizar la operación offline y la entrega confiable a la nube. | EP05 | 5 | Must Have |
-| 40 | TS26 | Firmware base del ESP32 con lectura de sensores y reconexión | Como desarrollador, quiero implementar el firmware base del ESP32 que lea los sensores (RFID, PIR, LDR, ACS712, humedad y flujo), controle los actuadores (cerradura, buzzer, OLED, luminaria y válvula) y mantenga la conexión Wi-Fi y MQTT. | EP05 | 8 | Must Have |
-| 41 | TS31 | Contrato de integración entre el Edge Gateway y el backend | Como desarrollador, quiero un contrato de integración entre el Edge Gateway y el backend con entrega por lotes e idempotencia, para transportar la información de los nodos sin pérdidas ni duplicados. | EP05 | 5 | Must Have |
-| 42 | TS17 | Comunicación con dispositivos ESP32 a través del Edge Gateway | Como desarrollador, quiero que los microservicios IoT se comuniquen con las placas ESP32 a través del Edge Gateway y el broker MQTT, para recibir lecturas de sensores y enviar comandos de actuación (abrir acceso, encender luces, abrir o cerrar válvulas) de forma confiable. | EP05 | 8 | Must Have |
-| 43 | TS21 | Implementación del Edge Gateway con operación sin conexión y sincronización | Como desarrollador, quiero implementar el Edge Gateway que se comunica por MQTT local con los nodos ESP32 y se sincroniza con la nube, para que el condominio siga operando aun sin conexión a internet. | EP05 | 8 | Must Have |
-| 44 | US49 | Registrar y autenticar nodos ESP32 | Como administrador, quiero registrar cada ESP32 en el Edge Gateway con sus sensores y actuadores, para que solo los dispositivos autorizados puedan operar. | EP10 | 5 | Must Have |
-| 45 | US45 | Leer tarjeta RFID y resolver el acceso | Como residente, quiero acercar mi tarjeta RFID al lector de la puerta para ingresar a un área común sin depender de otra persona. | EP10 | 5 | Must Have |
-| 46 | US46 | Abrir la cerradura eléctrica y re-bloquearla automáticamente | Como sistema, quiero energizar la cerradura eléctrica solo el tiempo necesario cuando se concede un acceso, para que la puerta no quede abierta. | EP10 | 5 | Must Have |
-| 47 | US48 | Registrar y sincronizar datos generados sin conexión | Como administrador, quiero que los accesos y la telemetría registrados sin internet se sincronicen luego con la nube, para no perder la auditoría ni los datos de consumo. | EP10 | 8 | Must Have |
-| 48 | US50 | Sincronizar credenciales, reservas, reglas y blacklist desde la nube | Como sistema, quiero que el Edge Gateway mantenga una copia local de credenciales, reservas vigentes, blacklist y reglas de iluminación y riego, para operar sin depender de internet. | EP10 | 5 | Must Have |
-| 49 | US17 | Recordatorios de pago | Como residente, quiero recibir alertas de mis deudas próximas a vencer. | EP04 | 3 | Should Have |
-| 50 | US23 | Consultar pagos pasados | Como residente, quiero ver mi historial de transacciones. | EP04 | 2 | Should Have |
-| 51 | US15 | Cancelar reserva | Como residente o administrador, quiero cancelar una reserva para liberar el espacio. | EP03 | 3 | Should Have |
-| 52 | US11 | Notificaciones de reservas | Como residente o administrador, quiero recibir avisos sobre las reservas de áreas comunes. | EP03 | 3 | Should Have |
-| 53 | US08 | Seguimiento de visualización de comunicados | Como administrador, quiero saber quién ha visto los comunicados para asegurar su alcance. | EP02 | 5 | Should Have |
-| 54 | TS11 | Configuración base del microservicio Report | Como desarrollador, quiero crear el microservicio de reportes para que los administradores generen y exporten reportes financieros y de consumo del condominio. | EP05 | 8 | Should Have |
+| 34 | TS23 | Configuración base del Edge Gateway con Python, Flask, Peewee ORM y SQLite | Como desarrollador, quiero crear el servicio Edge Gateway con Python, Flask, Peewee ORM y SQLite con configuración por variables de entorno y endpoint de salud, para tener una base ejecutable en el equipo del edificio. | EP05 | 5 | Must Have |
+| 35 | TS24 | Contrato de mensajes MQTT entre el Edge Gateway y los ESP32 | Como desarrollador, quiero definir y validar el contrato de tópicos y mensajes JSON entre el Edge Gateway y los nodos ESP32, para que firmware y servicio evolucionen sin romperse. | EP05 | 5 | Must Have |
+| 36 | TS25 | Persistencia local con SQLite y cola de salida | Como desarrollador, quiero almacenar localmente credenciales, reglas, lecturas y eventos pendientes en SQLite, para garantizar la operación offline y la entrega confiable a la nube. | EP05 | 5 | Must Have |
+| 37 | TS26 | Firmware base del ESP32 con lectura de sensores y reconexión | Como desarrollador, quiero implementar el firmware base del ESP32 que lea los sensores (RFID, PIR, LDR, ACS712, humedad y flujo), controle los actuadores (cerradura, buzzer, OLED, luminaria y válvula) y mantenga la conexión Wi-Fi y MQTT. | EP05 | 8 | Must Have |
+| 38 | TS31 | Contrato de integración entre el Edge Gateway y el backend | Como desarrollador, quiero un contrato de integración entre el Edge Gateway y el backend con entrega por lotes e idempotencia, para transportar la información de los nodos sin pérdidas ni duplicados. | EP05 | 5 | Must Have |
+| 39 | TS17 | Comunicación con dispositivos ESP32 a través del Edge Gateway | Como desarrollador, quiero que los microservicios IoT se comuniquen con las placas ESP32 a través del Edge Gateway y el broker MQTT, para recibir lecturas de sensores y enviar comandos de actuación (abrir acceso, encender luces, abrir o cerrar válvulas) de forma confiable. | EP05 | 8 | Must Have |
+| 40 | TS21 | Implementación del Edge Gateway con operación sin conexión y sincronización | Como desarrollador, quiero implementar el Edge Gateway que se comunica por MQTT local con los nodos ESP32 y se sincroniza con la nube, para que el condominio siga operando aun sin conexión a internet. | EP05 | 8 | Must Have |
+| 41 | TS22 | Publicación y consumo de eventos de dominio mediante el broker | Como desarrollador, quiero implementar la mensajería de eventos de dominio mediante el broker AMQP/MQTT con consumo idempotente, para integrar los contextos sin acoplarlos. | EP05 | 5 | Must Have |
+| 42 | TS13 | Comunicación entre microservicios mediante REST con manejo de fallos | Como desarrollador, quiero implementar la comunicación síncrona entre microservicios mediante REST con manejo controlado de errores, para los casos en que el servicio que llama necesita la respuesta para continuar. | EP05 | 5 | Must Have |
+| 43 | TS04 | Configuración del API Gateway como punto de entrada centralizado | Como desarrollador, quiero configurar un API Gateway que centralice todas las solicitudes de la Web Application y la Mobile Application hacia los microservicios de Edifika, para gestionar el enrutamiento, la validación de tokens JWT y las políticas de seguridad en un único punto de acceso. | EP05 | 5 | Must Have |
+| 44 | TS05 | Configuración de base de datos independiente por microservicio | Como desarrollador, quiero que cada microservicio de Edifika tenga su propia base de datos, implementada como un schema y una credencial exclusivos dentro de la instancia PostgreSQL, para garantizar el aislamiento de datos y la autonomía de cada dominio. | EP05 | 8 | Must Have |
+| 45 | TS15 | Configuración de CORS en el API Gateway | Como desarrollador, quiero configurar las políticas de CORS en el API Gateway para que la Web Application y la Mobile Application se comuniquen con el backend en desarrollo y producción. | EP05 | 3 | Must Have |
+| 46 | TS01 | Configuración de autenticación y autorización con JWT | Como desarrollador, quiero implementar autenticación y autorización basada en JWT en el microservicio IAM, para que solo los usuarios autorizados (administradores y residentes) accedan a los endpoints protegidos según su rol. | EP05 | 5 | Must Have |
+| 47 | TS02 | Implementación de endpoints de registro e inicio de sesión con validaciones | Como desarrollador, quiero implementar los endpoints de registro e inicio de sesión del microservicio IAM con validaciones estrictas de datos, para garantizar que solo administradores con información válida puedan autorregistrarse. | EP05 | 5 | Must Have |
+| 48 | TS03 | Implementación de endpoints de gestión de usuarios | Como desarrollador, quiero implementar los endpoints CRUD de gestión de usuarios y consulta de roles en el microservicio IAM, para que los administradores puedan consultar, actualizar y desactivar usuarios del sistema. | EP05 | 8 | Must Have |
+| 49 | US27 | Visualizar sección de funcionalidades | Como visitante, quiero ver las funcionalidades principales de Edifika para evaluar si la plataforma se adapta a mis necesidades. | EP06 | 2 | Should Have |
+| 50 | US17 | Recordatorios de pago | Como residente, quiero recibir alertas de mis deudas próximas a vencer. | EP04 | 3 | Should Have |
+| 51 | US23 | Consultar pagos pasados | Como residente, quiero ver mi historial de transacciones. | EP04 | 2 | Should Have |
+| 52 | US15 | Cancelar reserva | Como residente o administrador, quiero cancelar una reserva para liberar el espacio. | EP03 | 3 | Should Have |
+| 53 | US11 | Notificaciones de reservas | Como residente o administrador, quiero recibir avisos sobre las reservas de áreas comunes. | EP03 | 3 | Should Have |
+| 54 | US08 | Seguimiento de visualización de comunicados | Como administrador, quiero saber quién ha visto los comunicados para asegurar su alcance. | EP02 | 5 | Should Have |
 | 55 | US22 | Generar y exportar reportes financieros | Como administrador, quiero generar y descargar el reporte de ingresos, deudas pendientes y morosidad del edificio. | EP04 | 8 | Should Have |
-| 56 | US27 | Visualizar sección de funcionalidades | Como visitante, quiero ver las funcionalidades principales de Edifika para evaluar si la plataforma se adapta a mis necesidades. | EP06 | 2 | Should Have |
-| 57 | TS14 | Documentación de API con Swagger y autenticación JWT | Como desarrollador, quiero integrar Swagger con soporte de autenticación JWT en cada microservicio, para que los endpoints estén documentados y puedan probarse desde una interfaz gráfica. | EP05 | 3 | Should Have |
-| 58 | TS27 | Seguridad de la comunicación del Edge Gateway | Como desarrollador, quiero asegurar la comunicación entre los ESP32, el Edge Gateway y la nube, para evitar accesos o comandos no autorizados. | EP05 | 5 | Should Have |
-| 59 | TS28 | Estandarización de marcas de tiempo y sincronización de reloj | Como desarrollador, quiero que todos los componentes registren las marcas de tiempo en UTC (ISO 8601), las muestren en America/Lima y mantengan el reloj sincronizado, para que los permisos por horario y los eventos sean confiables. | EP05 | 5 | Should Have |
-| 60 | US34 | Consultar bitácora de accesos | Como administrador, quiero consultar la bitácora de intentos de acceso a las áreas comunes para auditar quién ingresó y detectar accesos no autorizados. | EP07 | 3 | Should Have |
-| 61 | US47 | Mostrar el resultado del acceso en el punto de acceso | Como residente, quiero ver en la pantalla OLED y escuchar una señal sonora con el resultado de mi acceso, para saber si puedo pasar y por qué. | EP10 | 3 | Should Have |
-| 62 | TS18 | Configuración base del microservicio Smart Lighting & Automation | Como desarrollador, quiero crear el microservicio Smart Lighting & Automation para gestionar luminarias, reglas de automatización y comandos de override de forma independiente de los demás microservicios. | EP05 | 5 | Should Have |
-| 63 | US37 | Encendido automático de luces por movimiento | Como sistema, quiero encender automáticamente las luces de áreas comunes al detectar movimiento para mejorar la seguridad y el ahorro energético del edificio. | EP08 | 3 | Should Have |
-| 64 | US38 | Configurar reglas de automatización de iluminación | Como administrador, quiero configurar reglas de iluminación por área común (presencia, umbral de lux, franja horaria, tiempo de apagado y prioridad) para automatizar el uso eficiente de la energía. | EP08 | 5 | Should Have |
-| 65 | US40 | Encender área al iniciar una reserva | Como sistema, quiero encender automáticamente las luces del área reservada al iniciar la reserva, para que el residente encuentre el espacio listo para su uso. | EP08 | 3 | Should Have |
-| 66 | TS19 | Configuración base del microservicio IoT Telemetry & Analytics con TimescaleDB | Como desarrollador, quiero crear el microservicio de telemetría con almacenamiento en TimescaleDB para ingerir lecturas de sensores y resolver consultas analíticas con baja latencia. | EP05 | 8 | Should Have |
-| 67 | US44 | Monitorear estado de conexión de dispositivos | Como administrador, quiero ver el estado de conexión de todos los dispositivos IoT del edificio, para saber cuáles requieren atención. | EP09 | 5 | Should Have |
-| 68 | US41 | Visualizar consumo de energía y agua | Como administrador, quiero visualizar el consumo de energía (kWh) y agua (litros) por área común y periodo, para identificar dónde se puede reducir el gasto. | EP09 | 8 | Should Have |
+| 56 | US34 | Consultar bitácora de accesos | Como administrador, quiero consultar la bitácora de intentos de acceso a las áreas comunes para auditar quién ingresó y detectar accesos no autorizados. | EP07 | 3 | Should Have |
+| 57 | US47 | Mostrar el resultado del acceso en el punto de acceso | Como residente, quiero ver en la pantalla OLED y escuchar una señal sonora con el resultado de mi acceso, para saber si puedo pasar y por qué. | EP10 | 3 | Should Have |
+| 58 | US37 | Encendido automático de luces por movimiento | Como sistema, quiero encender automáticamente las luces de áreas comunes al detectar movimiento para mejorar la seguridad y el ahorro energético del edificio. | EP08 | 3 | Should Have |
+| 59 | US38 | Configurar reglas de automatización de iluminación | Como administrador, quiero configurar reglas de iluminación por área común (presencia, umbral de lux, franja horaria, tiempo de apagado y prioridad) para automatizar el uso eficiente de la energía. | EP08 | 5 | Should Have |
+| 60 | US40 | Encender área al iniciar una reserva | Como sistema, quiero encender automáticamente las luces del área reservada al iniciar la reserva, para que el residente encuentre el espacio listo para su uso. | EP08 | 3 | Should Have |
+| 61 | US44 | Monitorear estado de conexión de dispositivos | Como administrador, quiero ver el estado de conexión de todos los dispositivos IoT del edificio, para saber cuáles requieren atención. | EP09 | 5 | Should Have |
+| 62 | US41 | Visualizar consumo de energía y agua | Como administrador, quiero visualizar el consumo de energía (kWh) y agua (litros) por área común y periodo, para identificar dónde se puede reducir el gasto. | EP09 | 8 | Should Have |
+| 63 | US31 | Configurar horarios de riego automático | Como administrador, quiero configurar los horarios y la duración del riego de cada zona verde para optimizar el mantenimiento del edificio. | EP07 | 3 | Should Have |
+| 64 | US32 | Riego automático según humedad del suelo | Como sistema, quiero activar el riego según la humedad del suelo para evitar el desperdicio de agua en las áreas verdes. | EP07 | 5 | Should Have |
+| 65 | TS11 | Configuración base del microservicio Report | Como desarrollador, quiero crear el microservicio de reportes para que los administradores generen y exporten reportes financieros y de consumo del condominio. | EP05 | 8 | Should Have |
+| 66 | TS14 | Documentación de API con Swagger y autenticación JWT | Como desarrollador, quiero integrar Swagger con soporte de autenticación JWT en cada microservicio, para que los endpoints estén documentados y puedan probarse desde una interfaz gráfica. | EP05 | 3 | Should Have |
+| 67 | TS18 | Configuración base del microservicio Smart Lighting & Automation | Como desarrollador, quiero crear el microservicio Smart Lighting & Automation para gestionar luminarias, reglas de automatización y comandos de override de forma independiente de los demás microservicios. | EP05 | 5 | Should Have |
+| 68 | TS19 | Configuración base del microservicio IoT Telemetry & Analytics con TimescaleDB | Como desarrollador, quiero crear el microservicio de telemetría con almacenamiento en TimescaleDB para ingerir lecturas de sensores y resolver consultas analíticas con baja latencia. | EP05 | 8 | Should Have |
 | 69 | TS20 | Configuración base del microservicio Smart Irrigation | Como desarrollador, quiero crear el microservicio Smart Irrigation para gestionar zonas de riego, programaciones, umbrales de humedad y overrides manuales de forma independiente de los demás microservicios. | EP05 | 5 | Should Have |
-| 70 | US31 | Configurar horarios de riego automático | Como administrador, quiero configurar los horarios y la duración del riego de cada zona verde para optimizar el mantenimiento del edificio. | EP07 | 3 | Should Have |
-| 71 | US32 | Riego automático según humedad del suelo | Como sistema, quiero activar el riego según la humedad del suelo para evitar el desperdicio de agua en las áreas verdes. | EP07 | 5 | Should Have |
+| 70 | TS27 | Seguridad de la comunicación del Edge Gateway | Como desarrollador, quiero asegurar la comunicación entre los ESP32, el Edge Gateway y la nube, para evitar accesos o comandos no autorizados. | EP05 | 5 | Should Have |
+| 71 | TS28 | Estandarización de marcas de tiempo y sincronización de reloj | Como desarrollador, quiero que todos los componentes registren las marcas de tiempo en UTC (ISO 8601), las muestren en America/Lima y mantengan el reloj sincronizado, para que los permisos por horario y los eventos sean confiables. | EP05 | 5 | Should Have |
 | 72 | TS29 | Despliegue del Edge Gateway con Docker Compose | Como desarrollador, quiero desplegar el Edge Gateway, el broker MQTT y un backend simulado con Docker Compose, para ejecutar y demostrar la solución con un solo comando. | EP05 | 5 | Should Have |
 | 73 | TS30 | Simulador de nodos ESP32 para pruebas sin hardware | Como desarrollador, quiero un simulador de nodos ESP32 que respete el contrato MQTT, para probar el Edge Gateway sin depender del hardware físico. | EP05 | 3 | Should Have |
 | 74 | TS32 | Pruebas automatizadas del Edge Gateway | Como desarrollador, quiero una suite de pruebas automatizadas del Edge Gateway que no dependa del broker ni de la red, para detectar regresiones antes de cada integración. | EP05 | 5 | Should Have |
-| 75 | TS12 | Configuración base del microservicio Messaging / Forum | Como desarrollador, quiero crear el microservicio de foro para que los residentes publiquen mensajes en el foro de su edificio con un límite de una publicación diaria. | EP05 | 5 | Could Have |
-| 76 | US09 | Publicar mensaje en la comunidad | Como residente, quiero escribir en el foro de mi edificio. | EP02 | 3 | Could Have |
-| 77 | US10 | Moderar publicaciones del foro | Como administrador, quiero ocultar publicaciones inapropiadas del foro para mantener un ambiente respetuoso. | EP02 | 3 | Could Have |
-| 78 | US35 | Apertura remota de acceso | Como administrador, quiero abrir remotamente un acceso desde la aplicación web para atender situaciones excepcionales sin desplazarme al lector. | EP07 | 5 | Could Have |
-| 79 | US36 | Controlar manualmente el riego | Como administrador, quiero activar o detener manualmente el riego de una zona para atender situaciones que la programación no contempla. | EP07 | 3 | Could Have |
-| 80 | US39 | Encender o apagar luces manualmente (override) | Como residente con una reserva vigente o como administrador, quiero encender o apagar manualmente las luces de un área por un tiempo determinado, para cubrir situaciones que la automatización no contempla. | EP08 | 5 | Could Have |
-| 81 | US42 | Alertar consumo anómalo | Como administrador, quiero recibir una alerta cuando el consumo de un área se desvíe de su comportamiento habitual, para investigar posibles fallas o usos indebidos. | EP09 | 8 | Could Have |
-| 82 | US43 | Detectar falla de dispositivo | Como administrador, quiero ser notificado cuando un dispositivo no funcione pese a haber recibido una orden, para repararlo oportunamente. | EP09 | 5 | Could Have |
+| 75 | US09 | Publicar mensaje en la comunidad | Como residente, quiero escribir en el foro de mi edificio. | EP02 | 3 | Could Have |
+| 76 | US10 | Moderar publicaciones del foro | Como administrador, quiero ocultar publicaciones inapropiadas del foro para mantener un ambiente respetuoso. | EP02 | 3 | Could Have |
+| 77 | US35 | Apertura remota de acceso | Como administrador, quiero abrir remotamente un acceso desde la aplicación web para atender situaciones excepcionales sin desplazarme al lector. | EP07 | 5 | Could Have |
+| 78 | US36 | Controlar manualmente el riego | Como administrador, quiero activar o detener manualmente el riego de una zona para atender situaciones que la programación no contempla. | EP07 | 3 | Could Have |
+| 79 | US39 | Encender o apagar luces manualmente (override) | Como residente con una reserva vigente o como administrador, quiero encender o apagar manualmente las luces de un área por un tiempo determinado, para cubrir situaciones que la automatización no contempla. | EP08 | 5 | Could Have |
+| 80 | US42 | Alertar consumo anómalo | Como administrador, quiero recibir una alerta cuando el consumo de un área se desvíe de su comportamiento habitual, para investigar posibles fallas o usos indebidos. | EP09 | 8 | Could Have |
+| 81 | US43 | Detectar falla de dispositivo | Como administrador, quiero ser notificado cuando un dispositivo no funcione pese a haber recibido una orden, para repararlo oportunamente. | EP09 | 5 | Could Have |
+| 82 | TS12 | Configuración base del microservicio Messaging / Forum | Como desarrollador, quiero crear el microservicio de foro para que los residentes publiquen mensajes en el foro de su edificio con un límite de una publicación diaria. | EP05 | 5 | Could Have |
 
 **Resumen del Product Backlog**
 
@@ -3183,7 +3255,11 @@ El tamaño mínimo se calcula con la parte fija del CAPEX (S/ 2,253, que no depe
 
 # Capítulo IV: Solution Software Design
 
+En este capítulo se presenta el diseño de la arquitectura y del dominio de Edifika bajo el enfoque de Domain-Driven Design (DDD), dividido en diseño estratégico (sección 4.1) —mediante Design-Level EventStorming, descubrimiento de Bounded Contexts, Domain Storytelling, Bounded Context Canvases, Context Mapping y arquitectura C4— y diseño táctico detallado por cada uno de los doce Bounded Contexts (sección 4.2).
+
 ## 4.1. Strategic-Level Domain-Driven Design
+
+El diseño estratégico descompone el dominio de administración residencial e IoT de Edifika en subconjuntos con límites claros y baja dependencia, asegurando que cada microservicio encapsule sus propias reglas de negocio y se integre con los demás mediante contratos y eventos de dominio bien definidos.
 
 ### 4.1.1. Design-Level EventStorming
 
@@ -3924,6 +4000,8 @@ El **Condominium Site** se instala una vez por edificio y hace viable la resilie
 La infraestructura responde al perfil de carga de cada pieza: los servicios de Render son *stateless* y escalan horizontalmente sin coordinación; la persistencia transaccional se aísla por schema dentro de Supabase; la telemetría se separa en TimescaleDB porque su perfil (escritura de alta frecuencia y consulta por series temporales) no es compatible con el transaccional; el broker se contrata gestionado para no asumir la operación de su alta disponibilidad; y el sitio del condominio es la única infraestructura que el equipo instala y mantiene físicamente.
 
 ## 4.2. Tactical-Level Domain-Driven Design
+
+En esta sección se detalla el diseño táctico de los doce Bounded Contexts de Edifika, especificando para cada uno sus cuatro capas arquitectónicas (*Domain*, *Interface*, *Application* e *Infrastructure*), su diagrama de componentes C4, sus diagramas de clases UML de la capa de dominio y el diseño relacional o de series de tiempo para su persistencia.
 
 ### 4.2.1. Bounded Context: IAM / Auth
 
@@ -5596,7 +5674,11 @@ La Irrigation Database está compuesta por las tablas **Irrigation_zones**, **Ir
 
 # Capítulo V: Solution UI/UX Design
 
+En este capítulo se define la propuesta integral de diseño de experiencia e interfaz de usuario (UX/UI) de Edifika sobre todos los productos digitales del alcance: guías de estilo (5.1), arquitectura de información (5.2), diseño de la Landing Page (5.3), diseño UX/UI de las aplicaciones web y móvil (5.4), prototipado interactivo (5.5) y diseño físico y de circuitos de los dispositivos IoT (5.6).
+
 ## 5.1. Style Guidelines
+
+Las guías de estilo establecen un sistema visual y de interacción común para todo el equipo, consolidando marca, tipografía, paleta cromática, espaciados, tono de comunicación y estándares específicos para interfaces web, móviles e IoT.
 
 ### 5.1.1. General Style Guidelines
 
@@ -5972,9 +6054,9 @@ La organización por audiencia es el eje transversal más importante de Edifika,
 
 **e) El condominio como unidad de aislamiento.** Cuando una administración opera varios condominios, la audiencia se refina por condominio: el sidebar añade un selector que filtra el contenido completo (unidades, saldos, comunicados, reservas) sin duplicar la aplicación. La etiqueta del selector es el nombre del condominio y todo el contenido ajeno se retira de la vista en lugar de mostrarse atenuado, para que un administrador que trabaja entre dos edificios nunca arrastre datos de uno al contexto del otro.
 
-### 5.2.2. Labelling Systems
+### 5.2.2. Labeling Systems
 
-El sistema de etiquetado de Edifika persigue un objetivo único: que **cada conjunto de información tenga una sola etiqueta y que esa etiqueta baste para encontrarlo**. La regla que gobierna todo el sistema es una restricción de longitud: **ninguna etiqueta de interfaz supera las tres palabras**, porque por debajo de dos palabras la etiqueta es ambigua y por encima de tres ya no cabe en la barra lateral ni en una píldora de estado. Toda decisión de este apartado se evalúa contra ese criterio y contra la pregunta de si el usuario novato entiende la palabra sin ayuda.
+El sistema de etiquetado de Edifika persigue un objetivo único: que **cada conjunto de información tenga una sola etiqueta y que esa etiqueta baste para encontrarlo**. La regla que gobierna todo el sistema es una restricción de longitud: **ninguna etiqueta de interfaz supera las tres palabras**, porque por debajo de dos palabras la etiqueta es ambigua y por encima de tres ya no cabe en la barra lateral ni en una píldora de estado. Toda decisión de esta sección se evalúa contra ese criterio y contra la pregunta de si el usuario novato entiende la palabra sin ayuda.
 
 **Acciones con verbos descriptivos:** <br>
 
@@ -6201,7 +6283,11 @@ La navegación del sitio público se apoya en una barra superior fija con enlace
 
 ## 5.3. Landing Page UI Design
 
+En esta sección se traduce la arquitectura de información (sección 5.2) y las guías de estilo (sección 5.1) al diseño visual del sitio web estático (Landing Page) de Edifika. La página organiza su recorrido de forma secuencial —propuesta de valor en la primera vista, funcionalidades clave, segmentación por audiencia, planes, equipo y solicitud de demo— con llamados a la acción claros que conectan al visitante con la aplicación según su perfil.
+
 ### 5.3.1. Landing Page Wireframe
+
+Los siguientes wireframes de baja fidelidad definen la jerarquía visual, la distribución espacial y el flujo de lectura de cada sección de la Landing Page, priorizando la claridad del mensaje, el contraste estructural y el diseño inclusivo antes de aplicar el sistema visual definitivo.
 
 **Primera vista**
 <p align="center">
@@ -6241,6 +6327,8 @@ La navegación del sitio público se apoya en una barra superior fija con enlace
 
 ### 5.3.2. Landing Page Mock-Up
 
+Los mock-ups de alta fidelidad aplican el Design System de Edifika (paleta violeta de marca `#8C088F`, tipografía legible, espaciados consistentes y componentes con contraste accesible) sobre la estructura validada en los wireframes, asegurando coherencia visual entre la Landing Page y las aplicaciones del ecosistema.
+
 **Primera vista**
 <p align="center">
   <img src="assets/img/L1eraview.png" alt="L1eraview" width="400" />
@@ -6278,6 +6366,7 @@ La navegación del sitio público se apoya en una barra superior fija con enlace
 
 ### 5.4. Applications UX/UI Design
 
+En esta sección se presenta la propuesta visual y de interacción para las dos aplicaciones cliente de Edifika —la **Web Application** orientada a administradores de edificios y la **Mobile Application** orientada a residentes y gestión rápida en campo—, abarcando wireframes, wireflows, mock-ups de alta fidelidad y User Flow Diagrams.
 
 ### 5.4.1. Applications Wireframes
 A continuación se presentan los wireframes de nuestra aplicación, tanto en su versión móvil como en la web.
@@ -6403,6 +6492,9 @@ Link del Figma: https://www.figma.com/design/ty6TOS7jOtA6f0111hRNGo/Edifika---Lo
 Link del Figma: https://www.figma.com/design/1ksaEJeKckW1WPlgeNyTbH/Untitled?node-id=0-1&p=f&t=tIjJgbZzzg9sNfAf-0
 
 ### 5.4.2. Applications Wireflow Diagrams
+
+Los siguientes Wireflow Diagrams combinan las vistas en wireframe con las decisiones e interacciones paso a paso para cada *User Goal* prioritario, mostrando cómo cambia la pantalla ante cada acción del usuario y ante estados alternativos.
+
 **1. Wireflow 1: Registro e inicio de sesión del administrador**
 
 User Persona: Administrador
@@ -6445,6 +6537,9 @@ User goal: El administrador quiere revisar los ingresos y las deudas del edifici
 Este flujo parte del dashboard hacia la sección Finance, donde se revisan los indicadores y la lista de residentes con saldos pendientes. Desde ahí el administrador envía un aviso de cobro.
 
 ### 5.4.3. Applications Mock-ups
+
+Los mock-ups de alta fidelidad de la Web Application y de la Mobile Application materializan las guías de estilo (5.1), el sistema de etiquetado y navegación (5.2) y los criterios de diseño inclusivo definidos por el equipo, manteniendo una jerarquía visual uniforme, contraste AA y separación clara de tareas según el rol del usuario.
+
 #### 5.4.3.1 Web Application Mock-ups
 **Login:**
 
@@ -6842,10 +6937,12 @@ En esta sección se presentan los User Flow Diagrams de Edifika. Cada diagrama p
   <img src="assets/img/userflow6-completo.png" alt="User Flow 6: acceso a un área común con tarjeta RFID (caminos alternativos)" width="450" />
 </p>
 
-## 5.5. Application Prototyping
+## 5.5. Applications Prototyping
+
+Los prototipos interactivos de Edifika fueron construidos en Figma tomando como referencia directa los mock-ups (5.4.3), los User Flow Diagrams (5.4.4) y las decisiones de arquitectura de información (5.2). Los principales criterios de interacción aplicados son: navegación persistente y predecible (barra lateral fija en escritorio para el administrador y barra inferior de 5 pestañas en móvil para el residente), separación estricta de vistas por rol, retroalimentación inmediata en formularios y acciones destructivas mediante diálogos de confirmación, y minimización de pasos (máximo tres acciones para reservar un área común o consultar y pagar una deuda). A continuación se presenta una captura del prototipo interactivo junto con el enlace al video explicativo de los flujos implementados.
 
 <p align="center">
-  <img src="assets/img/prototipo.png" alt="Community" width="800" />
+  <img src="assets/img/prototipo.png" alt="Prototipo interactivo de Edifika en Figma" width="800" />
 </p>
 
 Link del video de explicación: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBwU3GkseDaQ5ubFJ-E_1L0AUdz8f3R_OVEOXefxDbmJvE?e=Ue3wVO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
@@ -7155,7 +7252,11 @@ El diseño de los dispositivos no introduce funcionalidades nuevas: materializa 
 
 # Capítulo VI: Product Implementation, Validation & Deployment
 
+En este capítulo se documentan la gestión de configuración de software (6.1), la implementación iterativa de todos los productos digitales de Edifika a lo largo de los **tres Sprints** del proyecto (6.2), el proceso de entrevistas de validación y evaluación heurística (6.3) y el Video About-the-Product (6.4).
+
 ## 6.1. Software Configuration Management
+
+En esta sección se establecen las herramientas del entorno de desarrollo, la gestión de código fuente en GitHub (GitFlow, Conventional Commits y Semantic Versioning), las convenciones de codificación por lenguaje y la configuración de despliegue reproducible para todos los productos digitales de Edifika.
 
 ### 6.1.1. Software Development Environment Configuration
 
@@ -7533,35 +7634,43 @@ En esta sección, nuestro equipo establece los medios y el esquema de organizaci
 
 ### Plataforma de control de versiones
 
-El equipo utiliza GitHub para almacenar los productos digitales de Edifika. Los repositorios se organizan según el tipo de producto desarrollado:
+El equipo utiliza GitHub bajo la organización pública `IoT-UPC-202620` para almacenar todos los productos digitales de Edifika. Los repositorios se organizan según el tipo de producto desarrollado:
 
-- **Landing Page:** contiene el sitio web informativo de Edifika desplegado mediante GitHub Pages.
-- **Frontend Web Application:** contiene la aplicación web desarrollada con Angular.
-- **Backend Web Services:** contiene los microservicios backend, incluyendo el microservicio IAM desarrollado con Java, Spring Boot y Maven.
-- **Edge Gateway:** contiene el servicio Edge del proyecto IoT, desarrollado con Python, Flask, Peewee ORM y SQLite, junto con el simulador de nodos ESP32 y el backend simulado.
+- **Landing Page:** sitio web informativo de Edifika desplegado mediante GitHub Pages.
+- **Frontend Web Application:** aplicación web del administrador desarrollada con Angular, TypeScript, Tailwind CSS v4 y componentes Zard.
+- **Mobile Application:** aplicación móvil multiplataforma desarrollada con Flutter y Dart para residentes (propietarios e inquilinos) y administradores.
+- **Backend Web Services y API Gateway:** diez microservicios desarrollados con Java, Spring Boot y Maven (`IAM`, `Residential Management`, `Reservation`, `Payment`, `Communications`, `Forum`, `Notification`, `Report`, `IoT Access Management` e `IoT Telemetry`) detrás del `ApiGateway` de Spring Cloud Gateway.
+- **Edge Gateway y Plataforma IoT:** servicio Edge on-premise desarrollado con Python, Flask, Peewee ORM y SQLite, junto con el repositorio de contratos v1, infraestructura Docker Compose y pruebas de punta a punta (`Edifika-IoT-Platform`).
+- **Embedded Application (Firmware ESP32):** firmware en C++ para el nodo físico ESP32 y su simulación en Wokwi.
 
-Los URLs de los repositorios son los siguientes:
+Los URLs de los repositorios del proyecto son los siguientes:
 
-- **Landing Page:**  
-  `https://github.com/Condomia/Edifika-LandingPage`
+- **Project Report:** `https://github.com/IoT-UPC-202620/edifika-report`
+- **Landing Page:** `https://github.com/IoT-UPC-202620/Iot-LandingPage`
+- **Frontend Web Application:** `https://github.com/IoT-UPC-202620/FrontEnd`
+- **Mobile Application:** `https://github.com/IoT-UPC-202620/Edifika-MobileApp`
+- **API Gateway:** `https://github.com/IoT-UPC-202620/Edifika-ApiGateway`
+- **Backend Web Services – IAM:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IAM`
+- **Backend Web Services – Residential Management:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Residential-Managemen`
+- **Backend Web Services – Reservation:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Reservation`
+- **Backend Web Services – Payment:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Payment`
+- **Backend Web Services – Communications:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Communications`
+- **Backend Web Services – Forum:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Forum`
+- **Backend Web Services – Notification:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Notification`
+- **Backend Web Services – Report:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Report`
+- **Backend Web Services – IoT Access Management:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management`
+- **Backend Web Services – IoT Telemetry:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry`
+- **Edge Gateway (servicio Edge):** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway`
+- **IoT Platform (contratos v1, Docker Compose y pruebas E2E):** `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform`
+- **Embedded Application (Firmware ESP32):** `https://github.com/IoT-UPC-202620/esp32`
 
+URLs de despliegue vigentes:
 
-- **Backend Web Services - IAM Microservice:**  
-  `https://github.com/Condomia/Edifika-Microservice-IAM`
+- **Landing Page (GitHub Pages):** `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- **Frontend Web Application (Vercel):** `https://edifika-frontend.vercel.app/`
+- **Simulación del nodo ESP32 (Wokwi):** `https://wokwi.com/projects/480757330574642177`
 
-
-- **Edge Gateway (servicio Edge):**  
-  `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway`
-
-URLs de despliegue actualmente disponibles:
-
-- **Landing Page:**  
-  `https://condomia.github.io/Edifika-LandingPage/#cta`
-
-- **IAM Microservice - Swagger UI:**  
-  `https://edifika-microservice-iam.onrender.com/swagger-ui/index.html#/`
-
-En el caso de **Web Services**, el repositorio incluye el proyecto backend del microservicio IAM, su configuración Maven mediante el archivo `pom.xml`, el código fuente en la carpeta `src`, los archivos de pruebas y, cuando corresponda, los archivos `.feature` para escenarios definidos con Gherkin.
+En el caso de **Web Services**, cada repositorio incluye su proyecto Spring Boot configurado con Maven (`pom.xml`), su `Dockerfile`, el código fuente en `src/main`, las pruebas automatizadas en `src/test` y la especificación OpenAPI generada con springdoc. En el caso de `Edifika-IoT-Platform`, el repositorio agrupa los contratos JSON Schema v1, la orquestación Docker Compose y las pruebas de punta a punta con escenarios Gherkin.
 
 
 
@@ -8162,9 +8271,7 @@ edge_gateway/
 
 ### 6.1.4. Software Deployment Configuration
 
-Esta sección describe la configuración y los pasos necesarios para realizar el despliegue exitoso de los productos digitales desarrollados en Edifika. Actualmente, la solución cuenta con la **Landing Page desplegada en GitHub Pages**, el **microservicio IAM desplegado en Render** y el **Edge Gateway desplegado on-premise con Docker Compose**.
-
-A continuación, se especifican los pasos para desplegar la Landing Page en GitHub Pages, los Web Services Backend en Render y el Edge Gateway en el servidor del condominio.
+Esta sección describe la configuración y los pasos necesarios para realizar el despliegue exitoso de todos los productos digitales desarrollados en Edifika: la **Landing Page** en GitHub Pages, la **Web Application** en Vercel, el **ecosistema de microservicios y API Gateway** mediante contenedores Docker Compose (expuestos públicamente mediante Cloudflare Tunnel / Render), el **Edge Gateway** on-premise con Docker Compose, la **Mobile Application** en Flutter (distribución de pruebas mediante Firebase App Distribution) y el **Firmware del nodo ESP32** (PlatformIO y simulación en Wokwi).
 
 
 
@@ -8181,7 +8288,7 @@ A continuación, se especifican los pasos para desplegar la Landing Page en GitH
 ## URL desplegada
 
 ```text
-https://condomia.github.io/Edifika-LandingPage/#cta
+https://iot-upc-202620.github.io/Iot-LandingPage/
 ```
 
 ## Pasos de despliegue
@@ -8474,7 +8581,50 @@ c. Revisar los logs del contenedor `edge-gateway` para confirmar la conexión al
 - El contenedor se ejecuta con un usuario sin privilegios y define su propio `HEALTHCHECK` sobre `/health`.
 - La topología desplegada se representa en el Deployment Diagram de la sección 4.1.3.4.
 
+## Despliegue de la Web Application (Vercel), Stack Completo de Microservicios, Mobile Application y Firmware ESP32
+
+Para el cierre de la solución en TB2, la configuración de despliegue abarca además los siguientes productos digitales:
+
+### 1. Frontend Web Application (Vercel)
+
+- **Repositorio:** `https://github.com/IoT-UPC-202620/FrontEnd`
+- **URL desplegada:** `https://edifika-frontend.vercel.app/`
+- **Pasos de despliegue:**
+  1. Conectar el repositorio `IoT-UPC-202620/FrontEnd` a un proyecto en Vercel seleccionando la rama `main`.
+  2. Configurar el comando de compilación (`pnpm run build` / `ng build --configuration production`) y el directorio de salida `dist/`.
+  3. Definir la URL base del `ApiGateway` en `environment.ts` (o el perfil `tunnel` con `npm run start:tunnel` para pruebas remotas a través de túnel HTTPS).
+  4. Verificar la carga de la aplicación y la comunicación con el `ApiGateway` sin errores de CORS.
+
+### 2. Stack completo de Microservicios y API Gateway (Docker Compose + Cloudflare Tunnel)
+
+- **Repositorio orquestador:** `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform`
+- **Pasos de despliegue:**
+  1. Configurar las variables de entorno comunes (`PORT`, `DATABASE_URL`, `DATABASE_USERNAME`, `DATABASE_PASSWORD`, `JWT_SECRET`, `JWT_EXPIRATION_DAYS`, `APP_INTERNAL_TOKEN`, `CULQI_SECRET_KEY`, `FIREBASE_CREDENTIALS`) sin versionar secretos en los repositorios.
+  2. Ejecutar `docker compose -f docker-compose.full.yml up --build -d` para levantar PostgreSQL/TimescaleDB (con una base independiente por microservicio), RabbitMQ, Mosquitto, los diez microservicios, el `ApiGateway` (puerto `8080`) y el `Edge Gateway` (puerto `8000`).
+  3. Exponer los puertos del `ApiGateway`, RabbitMQ y Mosquitto mediante **Cloudflare Tunnel** (documentado en `EXPOSICION-CLOUDFLARE.md` del repositorio `Edifika-IoT-Platform`) para que la Web Application, la Mobile Application y los nodos remotos se conecten sobre HTTPS/TLS.
+
+### 3. Mobile Application (Flutter + Firebase App Distribution)
+
+- **Repositorio:** `https://github.com/IoT-UPC-202620/Edifika-MobileApp`
+- **Pasos de compilación y distribución:**
+  1. Configurar la URL del `ApiGateway` y la llave pública de Culqi en tiempo de compilación mediante `--dart-define`:
+     ```bash
+     flutter build apk --release --dart-define=API_BASE_URL=<URL_APIGATEWAY>/api/v1 --dart-define=CULQI_PUBLIC_KEY=<LLAVE_PUBLICA>
+     ```
+  2. Subir el artefacto APK generado a **Firebase App Distribution** dentro del proyecto Firebase de Edifika y distribuirlo al grupo de testers del equipo para su validación en dispositivos físicos Android.
+
+### 4. Embedded Application – Firmware ESP32 (PlatformIO / Wokwi)
+
+- **Repositorio:** `https://github.com/IoT-UPC-202620/esp32`
+- **Simulación pública:** `https://wokwi.com/projects/480757330574642177`
+- **Pasos de despliegue:**
+  1. Ejecutar las pruebas unitarias en el host (`bash test/run_tests.sh`) antes de compilar el binario.
+  2. Configurar SSID Wi-Fi, host del broker MQTT y credenciales en la configuración local del firmware.
+  3. Compilar y cargar el firmware en la placa física ESP32 DevKit mediante PlatformIO (`pio run -t upload`), o ejecutar el sketch equivalente en el proyecto público de Wokwi para validación remota.
+
 ## 6.2. Landing Page, Services & Applications Implementation
+
+En esta sección se evidencia la implementación, pruebas, documentación de servicios, despliegue y colaboración del equipo durante los tres Sprints del proyecto: **Sprint 1** (Landing Page, primeras vistas Web y Edge Gateway local), **Sprint 2** (plataforma IoT en la nube, microservicios `IoT Access Management` e `IoT Telemetry`, rutas del `ApiGateway` y firmware ESP32) y **Sprint 3** (integración real de la Web Application y la Mobile Application en Flutter con los diez microservicios detrás del `ApiGateway`, registro de tarjetas RFID, descubrimiento de nodos ESP32 y luz por presencia).
 
 ### 6.2.1. Sprint 1
 
@@ -8502,7 +8652,7 @@ El alcance comprometido se concentró en tres productos digitales: la **Landing 
 | Sprint 0 Retrospective Summary | No aplica por ser Sprint 1 |
 | Sprint 1 Goal | *Our focus is on* publicar la primera versión de la Landing Page de Edifika con el modelo de negocio y el propósito de la plataforma; entregar las primeras pantallas operativas de la Web Application para administradores y residentes —inicio de sesión, gestión de datos de usuarios, activación y desactivación de cuentas, y consulta de la deuda actual—; y entregar el Edge Gateway que resuelve el acceso con tarjeta RFID a las áreas comunes del edificio y mantiene en la nube las credenciales, reservas y reglas de acceso sincronizadas. *We believe it delivers* a los visitantes información clara para decidir si usan Edifika y un acceso directo a la aplicación según su rol; a los administradores y residentes una experiencia de uso inicial de la plataforma en lugar de depender de hojas de cálculo y aplicaciones de mensajería; y al edificio un control de acceso a las áreas comunes que sigue operando aunque se pierda la conexión a internet, sin necesitar que el administrador se desplace al punto de acceso. *This will be confirmed when* la Landing Page y la Web Application estén publicadas en sus URLs públicas y sean navegables; un visitante, un administrador y un residente puedan completar su flujo correspondiente sin intervención de soporte; y en una demostración en vivo un nodo ESP32 lea una tarjeta RFID, conceda el acceso, registre el evento localmente y ese evento llegue al backend una vez restablecida la conexión. |
 | Sprint 1 Velocity | 178 story points. Al ser el primer sprint del proyecto no existía velocidad histórica, por lo que el equipo fijó su capacidad antes de arrancar y la cifra cierra como línea base de la velocidad del Scrum Team. |
-| Sum of Story Points | 178 story points (38 historias: 3 de la Landing Page, 14 de la Web Application y 21 del Edge Gateway) |
+| Sum of Story Points | 178 story points (38 historias: 3 de la Landing Page, 14 de la Web Application sobre fake API y 21 del Edge Gateway frente a `mock-cloud`). **Nota sobre entrega incremental:** las historias de Web Application y Edge Gateway de este sprint corresponden a su primer incremento vertical (interfaz web sobre datos simulados y lógica local en el Edge); su integración con la plataforma IoT en la nube y con los diez microservicios reales se retoma de forma incremental en los Sprints 2 y 3. |
 
 **Definición del Sprint Goal según la Scrum Guide.** La Scrum Guide define el Sprint Goal en los siguientes términos (Schwaber y Sutherland, 2020):
 
@@ -9923,12 +10073,12 @@ Por esa razón, el Sprint 2 se planificó alrededor de un objetivo concreto: **c
 | Location | Servidor del equipo en Discord |
 | Prepared By | Perez Tuesta, Gabriel |
 | Attendees | Acuña Corahua, Jonatan Ariel / Collantes Carrillo, Diego Mateo / Landa Ortiz, Sergio Javier / Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel / Sarmiento Medina, Loreley |
-| Sprint Period | 2026-10-10 – 2026-10-24 (2 semanas) |
+| Sprint Period | 2026-10-10 – 2026-10-24 (2 semanas de desarrollo técnico del frente IoT; consolidación de evidencias, auditoría heurística del 12/11 y entrega de AV2 el 13/11/2026) |
 | Sprint 2 – 1 Review | En la Review del Sprint 1 se presentaron la primera versión de la Landing Page, publicada en GitHub Pages, y de la Web Application, publicada en Vercel, junto con el Edge Gateway funcionando de extremo a extremo con broker MQTT real, nodos ESP32 virtuales y 188 pruebas automatizadas. Se completaron 38 historias (178 story points). A partir de esa revisión, el Product Owner priorizó para el Sprint 2 los microservicios IoT en la nube que se integran con el Edge Gateway. |
 | Sprint 2 – 1 Retrospective | **Start**: acordar los contratos de comunicación antes de programar, para que cada línea de trabajo avance en paralelo sin bloquearse. <br> Cerrar cada hito con una métrica medida y registrada. <br> **Stop**: dejar las capturas y evidencias para el final del Sprint. <br> Depender del backend simulado para validar las historias del edificio. <br> **Continue**: trabajar con GitFlow, Conventional Commits y versionado semántico. <br> Desarrollar con pruebas automatizadas y revisar los avances en reuniones cortas por Discord. |
 | Sprint 2 Goal | *Nuestro enfoque está en* conectar los dispositivos del edificio con la plataforma en la nube. *Creemos que esto brinda* control centralizado del acceso a áreas comunes a los administradores, acceso y reservas sin trámites a los residentes al día, y endpoints documentados a los desarrolladores web y móvil. *Esto se confirmará cuando* los 7 escenarios de punta a punta pasen a través del ApiGateway contra el stack completo. |
 | Sprint 2 Velocity | 65 |
-| Sum of Story Points | 65 |
+| Sum of Story Points | 65 (12 historias. **Nota sobre refinamiento incremental:** `US29`, `US30`, `US33`, `US43` y `US44` ya tuvieron un primer incremento local en el Edge Gateway durante el Sprint 1 contra `mock-cloud`; en el Sprint 2 se implementan en su capa cloud real sobre `IoT Access Management`, `IoT Telemetry`, `ApiGateway` y el firmware ESP32, por lo que los 65 SP representan el esfuerzo de este incremento y no un conteo duplicado del Product Backlog). |
 
 El Sprint Goal se redactó en conjunto con la plantilla de Scrum.org. Su versión completa es la siguiente:
 
@@ -11232,6 +11382,8 @@ esp32                                       v0.3.0, v0.4.0, v0.5.0
 
 El backend se publicó en internet con **Cloudflare Tunnel**. Se levantó el stack completo de la plataforma con Docker Compose y se crearon túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
 
+Los túneles se crearon como *quick tunnels* de Cloudflare (`cloudflared tunnel --url <servicio local>`), que no requieren un dominio propio. Por una limitación técnica de este modo, Cloudflare asigna un subdominio aleatorio de `trycloudflare.com` cada vez que se inicia el túnel, por lo que las URLs públicas varían en cada despliegue: al volver a levantar el stack, se generan direcciones nuevas y se actualizan en la configuración de la Web Application (`serverBaseUrl`) y de la aplicación móvil (`API_BASE_URL`). Las direcciones que se muestran a continuación corresponden a la sesión de despliegue del 15/11/2026; mantener una URL fija requeriría un túnel con nombre asociado a un dominio administrado en Cloudflare.
+
 Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
 
 ![Deployment Evidence](assets/img/deployment/logs1.jpeg)
@@ -11242,15 +11394,15 @@ Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el Ap
 
 ![Deployment Evidence](assets/img/deployment/logs3.jpeg)
 
-Túnel del API Gateway: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel del API Gateway: el túnel apunta a `http://localhost:8080`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
 
-Túnel de la consola de RabbitMQ: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel de la consola de RabbitMQ: el túnel apunta a `http://localhost:15672`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
 
-Túnel del broker MQTT: se muestra la URL pública generada por Cloudflare y el túnel queda registrado.
+Túnel del broker MQTT: Cloudflare genera la URL pública `https://stage-phil-divorce-pittsburgh.trycloudflare.com`, que expone el puerto 1883 de Mosquitto, y el túnel queda registrado.
 
 ![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
 
@@ -11332,12 +11484,12 @@ Por esa razón, el Sprint 3 se planificó alrededor de un objetivo concreto: **c
 | Location | Servidor del equipo en Discord |
 | Prepared By | Perez Tuesta, Gabriel |
 | Attendees | Acuña Corahua, Jonatan Ariel / Collantes Carrillo, Diego Mateo / Landa Ortiz, Sergio Javier / Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete / Perez Tuesta, Gabriel / Sarmiento Medina, Loreley |
-| Sprint Period | 2026-10-25 – 2026-11-13 (3 semanas) |
+| Sprint Period | 2026-10-25 – 2026-12-03 (fase principal de desarrollo: 25/10 – 13/11; entrevistas de validación con usuarios el 14/11, estabilización, despliegue con Cloudflare Tunnel y cierre final TB2 hasta el 03/12/2026) |
 | Sprint 3 – 2 Review | En la Review del Sprint 2 se presentaron el Edge Gateway integrado con los microservicios IoT Access Management e IoT Telemetry, sus rutas en el `ApiGateway`, el firmware ESP32 con el contrato v1 y los 7 escenarios de punta a punta en verde, con 65 story points completados. A partir de esa revisión, el Product Owner priorizó para el Sprint 3 conectar la Web Application y la aplicación móvil con los microservicios reales, y llevar a esas aplicaciones el registro de tarjetas y de nodos ESP32. |
 | Sprint 3 – 2 Retrospective | **Start**: dar a cada microservicio su propia base PostgreSQL y un perfil `local` con datos de prueba, para que cualquier integrante levante el sistema completo. <br> Probar cada historia contra el ApiGateway y no contra servicios aislados. <br> **Stop**: depender de la fake API (`json-server`) en la Web Application. <br> Duplicar la configuración de rutas y de CORS entre el ApiGateway y los servicios. <br> **Continue**: trabajar con GitFlow, Conventional Commits y versionado semántico. <br> Desarrollar con pruebas automatizadas y revisar los avances en reuniones cortas por Discord. |
 | Sprint 3 Goal | *Nuestro enfoque está en* conectar la Web Application y la aplicación móvil con los microservicios reales a través del ApiGateway. *Creemos que esto brinda* a los administradores la gestión de residentes, tarjetas RFID y nodos ESP32 desde la web y el celular, y a los residentes sus deudas, pagos, reservas y accesos en la aplicación móvil. *Esto se confirmará cuando* un residente registrado desde la Web Application inicie sesión en la aplicación móvil, vea su deuda, sus reservas y sus accesos, y su tarjeta quede reflejada en la bitácora de la web. |
 | Sprint 3 Velocity | 82 |
-| Sum of Story Points | 82 |
+| Sum of Story Points | 82 (18 historias. **Nota sobre cierre de integración incremental:** las historias `US01`, `US02`, `US04`, `US09`, `US13`, `US15`, `US18`, `US29`, `US34`, `US44` y `US49` habían tenido incrementos parciales previos en frontend con `json-server` o en la capa IoT/Edge; en el Sprint 3 se cierran de punta a punta conectando la Web Application y la Mobile Application en Flutter con los diez microservicios reales detrás del `ApiGateway`, midiendo con 82 SP la capacidad comprometida de esta iteración). |
 
 El Sprint Goal se redactó en conjunto con la plantilla de Scrum.org. Su versión completa es la siguiente:
 
@@ -11778,7 +11930,7 @@ Enlace público del Board en Trello: [https://trello.com/b/E4Qydiov/sprint-3](ht
 
 #### 6.2.3.4. Development Evidence for Sprint Review
 
-En esta sección se presentan las evidencias de desarrollo del Sprint 3. El equipo registró 173 commits en 15 repositorios entre el 25 de octubre y el 13 de noviembre de 2026, trabajando con GitFlow y Conventional Commits. Cada task se desarrolló en una rama `feature/*` o `fix/*`, por lo que la columna *Branch* indica la rama en la que se realizó cada commit; cuando la rama ya se integró y eliminó, se indica la rama de destino.
+En esta sección se presentan las evidencias de desarrollo del Sprint 3. El equipo registró 173 commits en 15 repositorios durante la fase principal de implementación (25 de octubre al 13 de noviembre de 2026), complementados con commits finales de integración, pruebas, exposición con Cloudflare Tunnel y simulación dual-node en Wokwi hasta el 3 de diciembre de 2026 (cierre TB2), trabajando con GitFlow y Conventional Commits. Cada task se desarrolló en una rama `feature/*` o `fix/*`, por lo que la columna *Branch* indica la rama en la que se realizó cada commit; cuando la rama ya se integró y eliminó, se indica la rama de destino.
 
 - **Microservicios y ApiGateway.** Cada microservicio de negocio apunta a su propia base PostgreSQL, lee su configuración de variables de entorno y tiene un perfil `local` con datos de prueba. El ApiGateway corrigió la cabecera CORS duplicada y quedó con una sola fuente de rutas.
 - **Registro de residentes.** IAM crea el usuario y envía sus credenciales al vincularlo a una unidad; Residential Management registra al residente con titular único por unidad, permite asignar residentes e inquilinos y expone `/residents/me`.
@@ -12106,9 +12258,39 @@ Feature: Integración de la Web Application y la aplicación móvil con los micr
     And SmartIOT muestra el nodo en línea con su última lectura
 ```
 
+**Repositorios de Testing del Sprint 3:**
+
+- **IoT Platform (pruebas de punta a punta y stubs WireMock):** `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform`
+- **Edge Gateway (`pytest`):** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway`
+- **IoT Access Management (JUnit 5):** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management`
+- **IAM (JUnit 5):** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IAM`
+- **Firmware ESP32 (arnés C++ en host):** `https://github.com/IoT-UPC-202620/esp32`
+- **Mobile Application (`flutter_test`):** `https://github.com/IoT-UPC-202620/Edifika-MobileApp`
+
+**Tabla de commits relacionados con Testing (Sprint 3):**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-MobileApp | main | cbd7187 | test: cover api client, auth and resident repositories with fake API payloads | Pruebas unitarias de `ApiClient`, `AuthRepository`, JWT y repositorios del residente con respuestas simuladas de la API. | 30/10/2026 |
+| IoT-UPC-202620/Edifika-MobileApp | main | 20cfd2a | test: cover cubits, debts screen and full-app navigation | Pruebas de cubits (`login`, `home`, `reservations`), pantalla de deudas y navegación completa de la aplicación. | 30/10/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IAM | feat/us01-registrar-residente | e85559e | test(seed): cover the default users seeder | Creates both users with their roles, skips existing emails and taken document numbers, can be disabled and survives a password that breaks the policy. | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | main | d6dd932 | test(enrollment): cover the enrollment channel and enroll orders | Contract subscription and parsing, CardEnrolled forwarding without an access attempt, and validation of enroll orders. | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | main | ec3940e | test(discovery): cover announce, the pending state and identify | Contract subscription and validation, pending storage and reporting, inert pending node, adoption mode and identify validation. | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | fdc9b3d | test(enrollment): cover the enrollment session lifecycle | Starting a 60 s session, restarting on the same reader, refusing an offline reader, capturing a card inside the window, expiring and cancelling. | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | dfd3bde | test(discovery): cover discovery, identify and adoption | New and repeated discoveries, ignored ones for registered devices and unknown gateways, identify guards, adoption and pending listing. | 03/11/2026 |
+| IoT-UPC-202620/esp32 | master | afbd698 | test(enrollment): cover the enroll command and the enrollment phase | Host tests for parsing (defaults, clamping, missing params) and for the presentation: cyan LED, capture without opening the lock and expiry. | 03/11/2026 |
+| IoT-UPC-202620/esp32 | master | 45974a1 | test(discovery): cover the identity, the unadopted state and identify | Device id and MAC formatting, override, stable pairing code, identify parsing, cards refused before adoption and identify blink. | 03/11/2026 |
+| IoT-UPC-202620/esp32 | master | 7537f27 | test(presence): cover hits, hold time and sensor noise | Host tests covering consecutive presence hits, hold time, out-of-range noise filtering and switch-off without readings. | 11/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | 5b0a23c | test(e2e): add wiremock stubs for buildings and unit 44 and a resident in unit 44 | Stubs de WireMock para edificios, unidad 44 y residente asignado utilizados por la suite E2E. | 11/11/2026 |
+| IoT-UPC-202620/Edifika-MobileApp | feature/room-reservation-participants | 33d1d57 | test(home): stub reservations whatever getReservations' signature | Compatibiliza los stubs de pruebas del inicio con la firma filtrada por `residentId` de `getReservations`. | 03/12/2026 |
+| IoT-UPC-202620/FrontEnd | feat/app-shell-zard | 3a45ebe | test(frontend): repair specs to run headless | Agrega los providers faltantes y corrige los imports para que la suite de specs compile y se ejecute en modo headless | 10/11/2026 |
+| IoT-UPC-202620/FrontEnd | refactor/units-add-forms-table | c901ff3 | test(unit-form): fix stale patchValue types in spec | - | 13/11/2026 |
+
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 3, mostrando las vistas de la Landing Page, la Web Application, la aplicación móvil, los servicios web y la aplicación embebida del nodo ESP32. Las capturas se tomaron con el sistema completo levantado con Docker (los diez microservicios, el ApiGateway, el Edge Gateway, el broker MQTT y un nodo ESP32 simulado), usando los datos de prueba del perfil `local` de cada microservicio, de modo que cada vista muestra datos reales devueltos por el backend.
+
+**Video de demostración y navegación del Sprint 3:** La demostración de los flujos implementados en la Web Application, la Mobile Application y el control de accesos RFID se muestra en el video del producto ([Edifika – About the Product](https://youtu.be/CJinGEn0ado)) y en el video de la exposición final TB2 enlazado en el [Anexo A: Videos de Exposiciones](#anexo-a-videos-de-exposiciones).
 
 **Landing Page:**
 
@@ -12413,6 +12595,35 @@ En esta sección se presentan las evidencias de documentación de los Web Servic
 
 ![Services Documentation Evidence](assets/img/s3-exec-access-discovered.jpeg)
 
+**Repositorios de Web Services y commits relacionados con Documentación (Sprint 3):**
+
+- **IoT Platform (contratos OpenAPI/JSON Schema y guías de despliegue):** `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform`
+- **IAM:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IAM`
+- **Residential Management:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Residential-Managemen`
+- **Payment:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Payment`
+- **Reservation:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Reservation`
+- **Communications:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Communications`
+- **Forum:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-Forum`
+- **IoT Access Management:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management`
+- **Edge Gateway:** `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway`
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|---|---|---|---|---|
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | 229a023 | docs(contracts): document card enrollment end to end | 03/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | 4ef4c05 | docs(changelog): note the card enrollment contracts | 03/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | 199caf0 | docs(contracts): document device discovery and adoption | 03/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | 00f9ab5 | docs(changelog): note the device discovery contracts | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | main | 37319a7 | docs(changelog): note card enrollment support | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Gateway | main | a50f948 | docs(changelog): note device discovery | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IAM | feature/iam-resident-roles | e2fbfd1 | docs(iam): add US01 ADR and glossary | 10/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-Residential-Managemen | feat/us01-registrar-residente | 289d9e9 | docs(residential): add US01 ADR and glossary | 10/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | develop | c248b4d | docs: se agrega guía de despliegue | 12/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IAM | feature/iam-resident-roles | c02b94f | docs(readme): document configuration, local profile, demo users and resident endpoints | 13/11/2026 |
+| IoT-UPC-202620/Edifika-IoT-Platform | main | af3f028 | docs: guía para exponer el stack con Cloudflare Tunnel | 03/12/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | d097dbd | feat(enrollment): expose card enrollment for admins | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | cc16bb1 | feat(discovery): expose discovered devices to admins | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IAM | feature/iam-resident-roles | 80d5d39 | feat(users): admin endpoints to create and search residents | 13/11/2026 |
+
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 3 se dejó listo el despliegue reproducible del sistema completo. Cada microservicio de negocio se empaqueta con su propio `Dockerfile`, lee su configuración de variables de entorno y apunta a su propia base PostgreSQL, de modo que la misma imagen sirve para el entorno local y para la nube. Con el perfil `local`, cada servicio carga además sus datos de prueba, lo que permite que cualquier integrante levante el sistema con información con la que trabajar desde el primer arranque.
@@ -12475,22 +12686,25 @@ Stack de punta a punta con los microservicios IoT, el ApiGateway, el Edge Gatewa
 
 **3. Web Application**
 
-La Web Application consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponerla fuera de la red local, la configuración `tunnel` (`npm run start:tunnel`) reemplaza esa URL por la del túnel de ngrok y agrega el interceptor `ngrok-skip-browser-warning`:
+La Web Application se encuentra desplegada en Vercel en [https://edifika-frontend.vercel.app/](https://edifika-frontend.vercel.app/) y consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponer un entorno local fuera de la red durante demostraciones o pruebas de integración con el stack Docker, la configuración `tunnel` (`npm run start:tunnel`) apunta a la URL pública del túnel (Cloudflare Tunnel / ngrok) y agrega el interceptor correspondiente:
 
 ```bash
 pnpm install
 npm start                # http://localhost:4200 -> ApiGateway http://localhost:8080/api/v1
-npm run start:tunnel     # ApiGateway expuesto por ngrok
+npm run start:tunnel     # ApiGateway expuesto por túnel HTTPS
 ```
+
+Además, el repositorio `Edifika-IoT-Platform` incluye la guía `EXPOSICION-CLOUDFLARE.md` (commit `af3f028`) para exponer públicamente el `ApiGateway`, RabbitMQ y Mosquitto mediante Cloudflare Tunnel (complementando las evidencias de túneles registradas en la sección 6.2.2.8).
 
 ---
 
 **4. Mobile Application**
 
-La aplicación móvil recibe la URL del ApiGateway y la llave pública de Culqi como variables de compilación, de modo que el mismo código apunta al entorno local, al túnel o a la nube sin cambios en los repositorios:
+La aplicación móvil recibe la URL del ApiGateway y la llave pública de Culqi como variables de compilación (`--dart-define`), de modo que el mismo código apunta al entorno local, al túnel o a la nube sin cambios en los repositorios, y permite generar el APK de distribución para pruebas en dispositivos físicos mediante Firebase App Distribution:
 
 ```bash
 flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8080/api/v1 --dart-define=CULQI_PUBLIC_KEY=<llave-publica>
+flutter build apk --release --dart-define=API_BASE_URL=<url-apigateway>/api/v1 --dart-define=CULQI_PUBLIC_KEY=<llave-publica>
 ```
 
 ---
@@ -12520,6 +12734,8 @@ arduino-cli upload  -b esp32:esp32:esp32 -p <puerto> .
 
 El backend se publica en internet con **Cloudflare Tunnel**. Se levanta el stack completo de la plataforma con Docker Compose y se crean túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
 
+Los túneles se crearon como *quick tunnels* de Cloudflare (`cloudflared tunnel --url <servicio local>`), que no requieren un dominio propio. Por una limitación técnica de este modo, Cloudflare asigna un subdominio aleatorio de `trycloudflare.com` cada vez que se inicia el túnel, por lo que las URLs públicas varían en cada despliegue: al volver a levantar el stack, se generan direcciones nuevas y se actualizan en la configuración de la Web Application (`serverBaseUrl`) y de la aplicación móvil (`API_BASE_URL`). Las direcciones que se muestran a continuación corresponden a la sesión de despliegue del 15/11/2026; mantener una URL fija requeriría un túnel con nombre asociado a un dominio administrado en Cloudflare.
+
 Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
 
 ![Deployment Evidence](assets/img/deployment/logs1.jpeg)
@@ -12530,22 +12746,22 @@ Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el Ap
 
 ![Deployment Evidence](assets/img/deployment/logs3.jpeg)
 
-Túnel del API Gateway: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel del API Gateway: el túnel apunta a `http://localhost:8080`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
 
-Túnel de la consola de RabbitMQ: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel de la consola de RabbitMQ: el túnel apunta a `http://localhost:15672`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
 
-Túnel del broker MQTT: el túnel queda registrado en Cloudflare.
+Túnel del broker MQTT: Cloudflare genera la URL pública `https://stage-phil-divorce-pittsburgh.trycloudflare.com`, que expone el puerto 1883 de Mosquitto, y el túnel queda registrado.
 
 ![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
 
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
-En esta sección se analizan las evidencias de colaboración y coordinación del equipo durante el desarrollo del Sprint 3, considerando la participación de los integrantes en las actividades de implementación y control de versiones del proyecto. Para ello, se presentan los analíticos de contribuciones de GitHub de los repositorios con más actividad entre el 25 de octubre y el 13 de noviembre de 2026.
+En esta sección se analizan las evidencias de colaboración y coordinación del equipo durante el desarrollo del Sprint 3, considerando la participación de los integrantes en las actividades de implementación y control de versiones del proyecto. Para ello, se presentan los analíticos de contribuciones de GitHub de los repositorios con mayor actividad durante la fase principal del Sprint 3 (25 de octubre al 13 de noviembre de 2026), complementados con los commits de estabilización y despliegue hasta el cierre de TB2 (3 de diciembre de 2026).
 
 - Web Application:
 
@@ -12583,9 +12799,18 @@ En esta sección se analizan las evidencias de colaboración y coordinación del
   <img src="assets/img/s3-insights-esp32.jpeg" alt="Team Collaboration Insights" width="75%">
 </div>
 
+**Interpretación de los analíticos de colaboración del Sprint 3:**
+
+Los analíticos de GitHub muestran que la actividad del Sprint 3 se concentró en los seis repositorios críticos para integrar el flujo completo de punta a punta entre los clientes y la plataforma backend/IoT, reflejando directamente la matriz de líderes y colaboradores (sección 6.2.3.2):
+
+- **Web Application (`FrontEnd`):** concentra una carga sostenida de commits liderada por el frente web (migración a Tailwind v4 y componentes Zard, dashboard de telemetría y gestión RFID), acompañada de aportes de integración para roles de acceso, moneda en soles y telemetría real en SmartIOT.
+- **Mobile Application (`Edifika-MobileApp`):** evidencia la construcción iterativa desde cero de la aplicación en Flutter, combinando la base de navegación y pantallas del residente con contribuciones paralelas de pagos mediante Culqi, bitácora de accesos y gestión IoT para administradores.
+- **Microservicios core (`IAM` y `Residential Management`):** reflejan el trabajo coordinado entre varios integrantes para unificar la configuración por variables de entorno, habilitar el perfil `local` con datos de prueba y cerrar el flujo de registro y asignación de residentes por unidad (`US01`).
+- **Frente IoT (`IoT Access Management` y `Firmware ESP32`):** muestran commits ordenados en paralelo por funcionalidad (modo registro de tarjetas, descubrimiento y adopción de nodos, y luz por presencia), manteniendo la misma disciplina de ramas, pruebas unitarias antes de integrar y contratos versionados que permitió cerrar el sprint sin bloqueos entre frentes.
+
 ## 6.3. Validation Interviews
 
-En esta sección se presentan las entrevistas de validación realizadas con usuarios de los dos segmentos objetivo de Edifika: administradores de edificios y condominios, y propietarios e inquilinos. Las sesiones se realizaron de forma remota por videollamada. En cada una, un integrante del equipo recorrió junto al entrevistado los flujos principales de la aplicación correspondiente a su perfil, incluido el acceso con tarjeta RFID en la maqueta del nodo de puerta, y al final se le pidió su opinión sobre lo que más le gustó, lo que no le gustó y lo que agregaría. El objetivo es comprobar si las funcionalidades resuelven los problemas identificados en las entrevistas iniciales y qué aspectos deben mejorarse en las siguientes versiones.
+En esta sección se presentan las actividades de validación de Edifika con usuarios de los dos segmentos objetivo: administradores de edificios y condominios, y propietarios e inquilinos. Cronológicamente, la auditoría heurística asignada por el curso (sección 6.3.3) se ejecutó el **12 de noviembre de 2026** previo a AV2, y las entrevistas de validación remotas sobre el producto integrado (sección 6.3.2) se realizaron el **14 de noviembre de 2026**, al cierre de la fase principal del Sprint 3, integrando sus hallazgos en la entrega final TB2 (`03/12/2026`). En cada sesión por videollamada, un integrante del equipo recorrió junto al entrevistado los flujos principales de la aplicación correspondiente a su perfil, incluido el acceso con tarjeta RFID en la maqueta del nodo de puerta, y al final se le pidió su opinión sobre lo que más le gustó, lo que no le gustó y lo que agregaría. El objetivo es comprobar si las funcionalidades resuelven los problemas identificados en las entrevistas iniciales y qué aspectos deben mejorarse en las siguientes versiones.
 
 ### 6.3.1. Diseño de Entrevistas
 
@@ -12669,7 +12894,7 @@ En esta sección se presentan las entrevistas de validación realizadas con usua
 | **Duración** | 00:07:52 |
 | **Link del video** | [Ver video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SRJkk2) |
 | **Foto entrevista** | <img src="assets/img/validacion-residente.png" alt="Alejandra Pollack" /> |
-| **Resumen** | Alejandra, propietaria y residente de la Residencial Oceánica, recorrió la vista del residente en la Mobile Application: el inicio con su deuda total y su próxima reserva, el detalle de deudas e historial de pagos, la creación de una reserva de área común, la sección de comunidad y el acceso con tarjeta. Consultó la función de la sección de comunidades y quiénes pueden ver las publicaciones, y le quedó claro que reemplaza los grupos de WhatsApp para comunicar temas del edificio como ruidos o personas sospechosas, con un historial que todos los residentes y el administrador pueden consultar. Destacó la importancia de pagar desde el aplicativo con Culqi, QR o tarjetas de crédito, porque hoy debe hacer transferencias interbancarias o acercarse al banco cuando su cuenta es de un banco distinto al de la junta. Como mejora, sugirió enviar recordatorios automáticos por correo cuando una deuda tiene pocos días de vencida, ya que no todos los propietarios ingresan a la plataforma con frecuencia. Concluyó que es un buen aplicativo y que está completo, porque reúne reservas, deudas, anuncios y pagos. |
+| **Resumen** | Alejandra, propietaria y residente de la Residencial Oceánica, recorrió la vista del residente en la Mobile Application: el inicio con su deuda total y su próxima reserva, el detalle de deudas e historial de pagos, la creación de una reserva de área común, la sección de comunidad y el acceso con tarjeta. Consultó la función de la sección de comunidades y quiénes pueden ver las publicaciones, y le quedó claro que reemplaza los grupos de WhatsApp para comunicar temas del edificio como ruidos o personas sospechosas, con un historial que todos los residentes y el administrador pueden consultar. Destacó la importancia de pagar desde la aplicación con Culqi, QR o tarjetas de crédito, porque hoy debe hacer transferencias interbancarias o acercarse al banco cuando su cuenta es de un banco distinto al de la junta. Como mejora, sugirió enviar recordatorios automáticos por correo cuando una deuda tiene pocos días de vencida, ya que no todos los propietarios ingresan a la plataforma con frecuencia. Concluyó que es una buena aplicación y que está completa, porque reúne reservas, deudas, anuncios y pagos. |
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -12988,7 +13213,9 @@ El video parte de una escena cotidiana: el grupo de WhatsApp del edificio a las 
   <img src="assets/img/video-about-the-product.png" alt="Captura del Video About-the-Product de Edifika" width="800" />
 </p>
 
-URL del video en YouTube (usado en la Landing Page): [Edifika - About the Product](https://youtu.be/CJinGEn0ado)
+URL del video en YouTube (incrustado en la Landing Page): [Edifika - About the Product](https://youtu.be/CJinGEn0ado)
+
+URL del video en Microsoft Stream/Clipchamp: [Edifika - About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Duración: 00:01:45
 
@@ -12996,46 +13223,54 @@ Duración: 00:01:45
 
 > "La demo está bien estructurada. Para un administrador siempre es muy bueno tener este beneficio de la tecnología, y mucho más el manejo de tarjetas." — César Villalobos, administrador de edificios
 
-> "Me parece un buen aplicativo. Veo que tienen todo lo que se necesita: reservas, deudas, anuncios, pagos." — Alejandra Pollack, residente y propietaria
+> "Me parece una buena aplicación. Veo que tienen todo lo que se necesita: reservas, deudas, anuncios, pagos." — Alejandra Pollack, residente y propietaria
 
 
-# Conclusiones y Recomendaciones
+# Conclusiones
+
+## Conclusiones y Recomendaciones
 
 **Conclusiones**
 
-- **Problema y segmentos.** Las seis entrevistas realizadas (tres administradores y tres propietarios o inquilinos de Lima) respaldan el problema planteado en los Lean UX Problem Statements: la gestión depende de hojas de cálculo, mensajería instantánea y registros en papel, lo que retrasa la conciliación de cuotas, dispersa los avisos y genera conflictos en las reservas. Los administradores rechazan además las soluciones existentes por estar sobrecargadas de módulos, lo que respalda el supuesto UA04 sobre la resistencia a herramientas complicadas y justifica una interfaz con pocas acciones por pantalla.
-- **Supuestos e hipótesis.** Los seis entrevistados valoraron el control de accesos con cerraduras inteligentes, la iluminación por sensores de presencia y el riego automático, y los tres administradores indicaron que los registros y la configuración de los dispositivos deben quedar bajo su control. Esto respalda los supuestos UA03, UOB04 y UOB05 y la necesidad detrás de las hipótesis HS04, HS05 y HS06. Las dificultades en pagos, reservas y comunicados que describieron respaldan la necesidad detrás de HS01, HS02 y HS03. Los administradores consideraron aceptable una tarifa de 2 a 5 USD mensuales por departamento, dato inicial a favor de BA02.
-- **Alcance definido.** El trabajo de requisitos dejó un alcance organizado en diez épicas, que combinan la gestión administrativa (autenticación, comunicados, áreas comunes, finanzas y reportes) con la capa IoT (accesos y riego, iluminación, telemetría y Edge Gateway). El diseño de la solución se cubrió con 12 bounded contexts, con una trazabilidad entre las historias de usuario, los bounded contexts y la arquitectura.
-- **Diseño UX/UI.** Se definieron guías de estilo, arquitectura de información, wireframes y mock-ups de la Landing Page y de las aplicaciones web y móvil, wireflows, User Flow Diagrams, un prototipo y el diseño de cuatro dispositivos IoT (control de accesos, iluminación y sensado, detección de fugas y medición de consumo). Con ello, el equipo cuenta con una referencia visual común para implementar el producto.
-- **Edge Gateway.** En el Sprint 1 se implementó con ramas de GitFlow y se verificó con 188 pruebas automatizadas, incluida la comprobación de su eficacia mediante tres fallos introducidos a propósito, y se ejecutó de extremo a extremo con un backend simulado. En el Sprint 2 se reemplazó ese backend por la plataforma real: publica sus eventos en RabbitMQ con confirmaciones, sincroniza credenciales, nodos y reservas desde la nube y ejecuta las órdenes remotas. Su suite creció a 251 pruebas, un evento de acceso llega a la nube en ~0.5 s (meta: 6 s o menos) y 20 accesos registrados durante una caída se recuperan sin duplicados.
-- **Plataforma IoT en la nube.** El Sprint 2 conectó el Edge Gateway con la plataforma en la nube. IoT Access Management gestiona las credenciales RFID, las suspende automáticamente cuando Payment reporta morosidad y administra las reservas de puerta con invitados y los comandos al LED del nodo; IoT Telemetry almacena las lecturas en TimescaleDB, genera alertas y expone series agregadas. Fijar primero un documento único de contratos v1, validado con JSON Schema, permitió que siete líneas de trabajo avanzaran en paralelo y que los 7 escenarios de punta a punta pasaran a través del ApiGateway contra el stack completo.
-- **Validación con usuarios.** En el Sprint 2 se realizaron entrevistas de validación con usuarios de los dos segmentos objetivo, quienes recorrieron la Landing Page y los flujos principales de la solución. Las sesiones se registraron en video y se evaluaron con heurísticas de usabilidad, arquitectura de información e inclusive design (sección 6.3), y sus hallazgos orientan las mejoras de los siguientes sprints. Los testimonios obtenidos se incorporaron al Video About-the-Product y a la Landing Page.
-- **Diseño del dispositivo.** El nodo ESP32 cuenta con un firmware de referencia que habla el contrato v1, con 28 pruebas ejecutadas en el host y compilado para la placa (Flash 78 %, RAM 15 %). La prueba de aceptación con el hardware real (T-42) cierra la historia US47 y confirma el comportamiento del montaje físico frente a la simulación en Wokwi.
-- **Despliegue.** Los microservicios IoT, la infraestructura de mensajería y el stack de punta a punta se levantan de forma reproducible con Docker Compose y se configuran por variables de entorno, y se etiquetaron nueve versiones con Semantic Versioning. La Landing Page se publicó en una nueva versión en GitHub Pages, con el video del producto, testimonios, información de contacto y enlaces a redes sociales.
-- **Documentación de la API.** Los 35 endpoints IoT quedaron documentados con OpenAPI y en una colección Postman que cubre el 100 % de los endpoints del contrato, lo que permite a la Web Application y a la aplicación móvil construir sus vistas IoT sin depender del equipo de backend.
-- El diseño por bounded context aísla reglas de negocio distintas (facturación, reservas, IoT) sin que un cambio en un contexto obligue a tocar otro; la comunicación entre Reservation, Smart Lighting y IoT Access Management ocurre solo por eventos, no por acoplamiento directo.
-- Separar PostgreSQL (datos transaccionales) de TimescaleDB (series de tiempo) resuelve el problema de escala de las lecturas de sensores, que crecen de forma continua y degradarían los dashboards de consumo si se consultaran contra un modelo relacional normal.
-- La regla de morosidad (`ResidentMarkedDelinquent`) es un acoplamiento intencional bien resuelto: Payment decide quién es moroso y IoT Access Management actúa sobre esa decisión suspendiendo credenciales, sin que ninguno duplique la lógica del otro.
-- **Trabajo en equipo.** Los siete integrantes aportaron al informe y al código mediante ramas por funcionalidad, pull requests, GitFlow, Conventional Commits y versionado semántico. En el Sprint 2, la matriz de líderes y colaboradores asignó un líder a cada aspecto y las 42 tasks se siguieron en el tablero del Sprint.
+- **Problema, segmentos y contraste con Lean UX.** Las entrevistas iniciales (tres administradores y tres propietarios o inquilinos de Lima) y las sesiones de validación con el producto funcionando respaldan el problema planteado en los Lean UX Problem Statements: la administración tradicional depende de hojas de cálculo, grupos de WhatsApp y registros manuales, lo que genera demoras en cobranzas, dispersión de avisos y conflictos en reservas. Los administradores confirmaron el supuesto `UA04` (rechazo a interfaces sobrecargadas) y valoraron la claridad del panel web y móvil. Asimismo, los entrevistados respaldaron `UA03`, `UOB04` y `UOB05` (control exclusivo del administrador sobre accesos RFID, iluminación por presencia y monitoreo de dispositivos) y la tarifa referencial de 2 a 5 USD por departamento (`BA02`), validando la dirección de las hipótesis `HS01` a `HS06`.
+- **Alcance, arquitectura y diseño táctico.** El producto quedó estructurado en 12 Bounded Contexts con trazabilidad directa desde las historias de usuario hasta los microservicios. Aislar cada contexto en su propia base de datos PostgreSQL (para datos transaccionales) y TimescaleDB (para series de tiempo de telemetría) evita degradación en dashboards y mantiene desacopladas las reglas de negocio entre facturación, reservas y control de accesos. La comunicación basada en eventos entre `Payment`, `Reservation` e `IoT Access Management` (por ejemplo, la suspensión automática por morosidad mediante `ResidentMarkedDelinquent`) resolvió las dependencias sin duplicar lógica.
+- **Plataforma IoT, Edge Gateway y Firmware ESP32.** A lo largo de los Sprints 1, 2 y 3, el frente IoT evolucionó de un prototipo con backend simulado (188 pruebas) a una plataforma integrada de punta a punta: el Edge Gateway creció a 276 pruebas automatizadas, sincroniza credenciales, nodos y reservas con RabbitMQ y Mosquitto, entrega eventos de acceso a la nube en ~0.5 s (meta: 6 s o menos) y recupera accesos offline sin duplicados. En el Sprint 3 y el cierre final se incorporaron el modo registro de tarjetas RFID desde lector físico, el descubrimiento y adopción de nodos nuevos mediante identidad MAC, la luz por presencia con sensor HC-SR04 y `DimmableLed` (52 pruebas en el host para el firmware ESP32, Flash 78 %, RAM 15 %) y el soporte de doble nodo (entrada y sala de recreación) en la simulación de Wokwi.
+- **Integración completa de Web Application y Mobile Application (Sprint 3).** Se eliminó la dependencia de la fake API y se conectaron tanto la Web Application (migrada a Tailwind CSS v4 y componentes Zard, restringida a administradores, con telemetría real en SmartIOT y gestión de tarjetas RFID) como la nueva aplicación móvil en Flutter (119 pruebas automatizadas en verde, navegación por rol para propietarios, inquilinos y administradores, consulta y pago de deudas con Culqi por unidad, reservas, comunicados, foro, bitácora de accesos y adopción de nodos IoT) contra los diez microservicios reales detrás del `ApiGateway`.
+- **Validación, pruebas y despliegue reproducible.** Las suites automatizadas cerraron en verde en los frentes clave (91 pruebas en `IoT Access Management`, 276 en `Edge Gateway`, 52 en `Firmware ESP32`, 119 en `Mobile Application` y 7 escenarios E2E a través del `ApiGateway`). El stack completo (PostgreSQL/TimescaleDB, RabbitMQ, Mosquitto, 10 microservicios, `ApiGateway` y `Edge Gateway`) se levanta de forma reproducible con Docker Compose y perfil `local`, con exposición remota documentada mediante Cloudflare Tunnel, la Landing Page publicada en GitHub Pages con el Video About-the-Product y la Web Application desplegada en Vercel.
+- **Trabajo en equipo y cumplimiento del Student Outcome.** Los siete integrantes colaboraron de manera sostenida en los 17 repositorios del proyecto mediante GitFlow, Conventional Commits, Semantic Versioning y matrices de líderes y colaboradores (LACX). En el Sprint 3 se planificaron y completaron 18 historias (82 story points) descompuestas en 43 tasks de 4 a 8 horas (264 horas estimadas) con trazabilidad completa en Trello y GitHub.
 
 **Recomendaciones**
 
-- Definir un límite explícito de tiempo para la operación sin conexión del Edge Gateway: si pierde la conexión con la nube, conviene declarar cuánto tiempo es aceptable decidir accesos con la última lista de credenciales sincronizada.
-- Mantener el versionado del contrato v1 (campo `"v"` en cada mensaje y esquemas JSON Schema) como regla para todos los contextos que consuman los eventos de Reservation y Payment, y extender las pruebas de contrato a los demás microservicios a medida que se integren con el broker.
-- **Validar las hipótesis con el producto.** Medir antes de implementar más funcionalidades: levantar una línea base del tiempo de conciliación de pagos, de las reservas superpuestas y de las horas de luminarias encendidas sin necesidad en un edificio piloto, y compararla luego con el uso del producto.
-- **Ampliar las pruebas con hardware real.** Extender las pruebas con la placa física a los nodos de iluminación, riego y consumo, verificando en cada caso las diferencias respecto de la simulación (cerradura de 12 V, sensor de humedad de suelo, lector RC522 y reloj RTC).
-- **Reforzar la seguridad del Edge.** Exigir autenticación y TLS en el broker MQTT en todos los entornos, rotar las API keys de los Edge Gateways y hacer cumplir en IAM que solo el administrador acceda a las bitácoras y a la configuración de los dispositivos, tal como lo pidieron los entrevistados.
-- **Roadmap para los siguientes sprints.** Incorporar la iluminación inteligente, el riego automático y la medición de consumo de energía y agua sobre la misma plataforma IoT, priorizando según el valor que confirmen las validaciones con usuarios.
+- **Medición cuantitativa en un edificio piloto.** Levantar una línea base real (tiempo de conciliación mensual de pagos, índice de morosidad, conflictos en reservas y horas de iluminación innecesaria) durante un piloto controlado de 3 meses para validar cuantitativamente los criterios de éxito de los `Lean UX Hypothesis Statements`.
+- **Ampliación del hardware físico y cobertura IoT.** Extender el montaje físico más allá del nodo de acceso y presencia hacia los nodos de riego automático y medición de consumo eléctrico/hidráulico diseñados en la sección 5.6, incorporando además la sugerencia de las entrevistas de validación (códigos QR en cuartos de máquinas y bombas de agua para historial de mantenimiento).
+- **Endurecimiento de seguridad y operación offline.** Habilitar TLS y autenticación obligatoria en el broker MQTT en producción, rotar periódicamente las credenciales de los Edge Gateways y definir explícitamente una ventana máxima de operación sin conexión (TTL de caché local) para decisiones de acceso autónomas.
+- **Recordatorios automáticos y distribución móvil continua.** Incorporar alertas automáticas por correo y notificaciones push para deudas próximas a vencer (sugerencia recogida en las validaciones con residentes) y automatizar la publicación de nuevas versiones de la aplicación móvil mediante pipelines CI/CD hacia Firebase App Distribution y las tiendas oficiales.
+- **Mantenimiento de contratos versionados.** Conservar los contratos v1 validados por JSON Schema como fuente única de verdad para cualquier nueva integración entre microservicios y extender las pruebas de contrato a todos los contextos de negocio.
 
 ## Video About-the-Team
 
-En el Video About-the-Team, cada uno de los siete integrantes de Condomia presenta ante cámara su aporte al desarrollo de Edifika y su apreciación sobre el trabajo en equipo. Se abordan la Landing Page y el informe, la Web Application, la aplicación móvil, la integración de los microservicios, el dispositivo IoT con el ESP32, el diseño de wireframes y mockups, y la organización de los sprints con la matriz de líderes y colaboradores. Los integrantes coinciden en que la comunicación, el apoyo entre compañeros y la responsabilidad permitieron cumplir los objetivos del proyecto en los plazos acordados.
+En el Video About-the-Team, cada uno de los siete integrantes de Condomia presenta ante cámara su aporte al desarrollo de Edifika, el proceso colaborativo seguido durante los sprints y las competencias y logros alcanzados respecto al **ABET – EAC - Student Outcome 5**. Se abordan la Landing Page y la documentación del informe, la Web Application, la aplicación móvil en Flutter, la integración de los diez microservicios y el ApiGateway, el Edge Gateway y el dispositivo IoT con ESP32, el diseño UX/UI y la gestión ágil mediante matrices de líderes y colaboradores.
+
+**Pauta de secuencias de contenido:**
+
+| Secuencia | Sección / Contenido | Timing de inicio (`hh:mm:ss`) |
+|---|---|---|
+| 1 | Portada: Edifika, startup Condomia, docente e integrantes | `00:00:00` |
+| 2 | Testimonio de Perez Tuesta, Gabriel: elaboración del informe, Landing Page y apoyo en la Web Application y los servicios de los sprints | `00:00:06` |
+| 3 | Testimonio de Acuña Corahua, Jonatan Ariel: integración del dispositivo IoT con ESP32, los servicios y la Web Application, y la maqueta del nodo | `00:01:08` |
+| 4 | Testimonio de Landa Ortiz, Sergio Javier: Landing Page, documento del informe y presentaciones | `00:02:18` |
+| 5 | Testimonio de Collantes Carrillo, Diego Mateo: Sprint Planning, Sprint Goal y reparto de tasks según líderes y colaboradores de cada aspecto | `00:03:46` |
+| 6 | Testimonio de Ortiz Cardenas, Johanna Antuanete: integración del backend con la Web Application y la aplicación móvil, telemetría, roles y pagos con Culqi | `00:05:52` |
+| 7 | Testimonio de Sarmiento Medina, Loreley: aplicación móvil, microservicio financiero y pruebas con el prototipo IoT | `00:07:59` |
+| 8 | Testimonio de Lizarbe Alvarez, Ariana Nickole: wireframes, mock-ups y wireflows en Figma, y elaboración del informe | `00:09:02` |
 
 <p align="center">
   <img src="assets/img/video-about-the-team.png" alt="Portada del Video About-the-Team de Edifika" width="800" />
 </p>
 
-URL del video en Microsoft Stream: [Video About-the-Team – Edifika](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf)
+URL del video en Microsoft Stream/Clipchamp: [Video About-the-Team – Edifika](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf)
+
+URL del video en YouTube (incrustado en la Landing Page): [Video About-the-Team – Edifika](https://youtu.be/n-VIc8vqkGM)
 
 Duración: 00:09:44
 
@@ -13065,54 +13300,68 @@ Duración: 00:09:44
 - Verastegui Leon, P. A., Mendoza Castañeda, J. L. D. C., Zapata Becerra, M. L., Capristan Leon, K. E., & Ravines Garcia, M. A. (2025). Propuesta de un plan estratégico para mejora de la gestión en edificios multifamiliares en Lima Moderna: Caso de estudio: MONARCH MANAGERS EIRL. Universidad Peruana de Ciencias Aplicadas. https://repositorioacademico.upc.edu.pe/handle/10757/686137
 - Yin, P., Luo, Z., & Pouramini, S. (2024). Case study on multi-objective Modified Supply-Demand-based Optimization Algorithm for energy-efficient building retrofitting. Sustainable Cities and Society, 114, 105734. https://doi.org/10.1016/j.scs.2024.105734
 
+<div style="page-break-after: always;"></div>
+
 # Anexos
 
-Enlace de EventStorming: `https://miro.com/app/board/uXjVHpqw3HE=/?share_link_id=398813526730`
-Enlace de diagrama de base de datos : `https://lucid.app/lucidchart/ef3938cf-6749-4f9f-87eb-2e84ed2fe7da/edit?invitationId=inv_d3a9c70d-2d50-4650-87a6-0b6fbec001bb&page=0_0#`
-Enlace de repositorio de Landing page: `https://github.com/IoT-UPC-202620/Iot-LandingPage.git`
-Enlace de repositorio de Frontend: `https://github.com/IoT-UPC-202620/FrontEnd.git` 
-Enlace de repositorio de IoT Gateway: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway.git` 
-Enlace de repositorio de Residential Management microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Residential-Managemen.git`
-Enlace de repositorio de Reservation microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Reservation.git` 
-Enlace de repositorio de Report microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Report.git`
-Enlace de repositorio de IAM microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IAM.git` 
-Enlace de repositorio de Forum microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Forum.git` 
-Enlace de repositorio de Notification microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Notification.git` 
-Enlace de repositorio de Communications microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Communications.git` 
-Enlace de repositorio de ApiGateway: `https://github.com/IoT-UPC-202620/Edifika-ApiGateway.git`
-Enlace de repositorio de Payment microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Payment.git`
-Enlace de repositorio de esp32: `https://github.com/IoT-UPC-202620/esp32.git` 
-Enlace de repositorio de IoT Access Management microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management.git`
-Enlace de repositorio de IoT Telemetry microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry.git`
-Enlace de repositorio de IoT Platform (contratos, infraestructura y pruebas de punta a punta): `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform.git`
-Enlace de repositorio de Mobile Application: `https://github.com/IoT-UPC-202620/Edifika-MobileApp.git`
-
-*Despliegues*
-Enlace de despliegue de Landing Page:`https://iot-upc-202620.github.io/Iot-LandingPage/`
-Enlace de despliegue de frontend:`https://edifika-frontend.vercel.app/`
-
-*Gestión del proyecto*
-Enlace del tablero del Sprint 1 en Trello: `https://trello.com/b/5AcYs0X0/sprint-1`
-Enlace del tablero del Sprint 2 en Trello: `https://trello.com/b/N0u8fyeR/sprint-2`
-
-*Diseño*
-Enlace de Figma de Web Application Wireframes: `https://www.figma.com/design/ty6TOS7jOtA6f0111hRNGo/Edifika---Login-Mockup?node-id=19-339&t=GfR39Vruiix1XYFB-0`
-Enlace de Figma de Mobile Application Wireframes: `https://www.figma.com/design/1ksaEJeKckW1WPlgeNyTbH/Untitled?node-id=0-1&p=f&t=tIjJgbZzzg9sNfAf-0`
-Enlace de Figma de Web Application Mock-ups: `https://www.figma.com/design/ty6TOS7jOtA6f0111hRNGo/Edifika---Login-Mockup?node-id=0-1&p=f&t=GfR39Vruiix1XYFB-0`
-
-*Simulación IoT*
-Enlace de simulación del nodo ESP32 en Wokwi: `https://wokwi.com/projects/480757330574642177`
-
-*Videos*
-Enlace del video de la entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
-Enlace del video de la entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
-Enlace del Video About-the-Product: `https://youtu.be/CJinGEn0ado`
-Enlace del Video About-the-Team: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf`
-
 ## Anexo A: Videos de Exposiciones
+
+A continuación se presenta la relación progresiva de los videos de exposición de Edifika publicados en Microsoft Stream/Clipchamp correspondientes a cada hito del curso.
 
 | Entrega | Título | Enlace (Microsoft Stream/Clipchamp) |
 |---|---|---|
 | AV1 | Exposición AV1 – Edifika | [Ver video de la exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBHHj3H8TDCQpLVtAo_Flu6AVjs78yLC6ugw3EqQVYJUKo?e=UGnZPV&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | TB1 | Exposición TB1 – Edifika | [Ver video de la exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQC0njbQIY10SIn0E9zrjsQsATjded8zOAnY-KvbKcK9de8?e=VIJPSK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | AV2 | Exposición AV2 – Edifika | [Ver video de la exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQDghobUwUFSRYHhXgJ_Vb3LAbJP7SWSs9YmZCSUPQZRmIs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zxd9gp) |
+| TB2 | Exposición TB2 – Edifika | [Ver video de la exposición TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQCNBGwJV2_HTLpyCPnCFGH3ATAhEP2eVmIFW3sNTSvN16s?e=DIBpxU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+<div style="page-break-after: always;"></div>
+
+## Anexo B: Repositorios, Despliegues y Recursos del Proyecto
+
+*Repositorios de GitHub (`IoT-UPC-202620`)*
+- Informe del proyecto (`edifika-report`): `https://github.com/IoT-UPC-202620/edifika-report.git`
+- Landing Page: `https://github.com/IoT-UPC-202620/Iot-LandingPage.git`
+- Frontend Web Application: `https://github.com/IoT-UPC-202620/FrontEnd.git`
+- Mobile Application: `https://github.com/IoT-UPC-202620/Edifika-MobileApp.git`
+- ApiGateway: `https://github.com/IoT-UPC-202620/Edifika-ApiGateway.git`
+- IAM microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IAM.git`
+- Residential Management microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Residential-Managemen.git`
+- Reservation microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Reservation.git`
+- Payment microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Payment.git`
+- Communications microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Communications.git`
+- Forum microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Forum.git`
+- Notification microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Notification.git`
+- Report microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-Report.git`
+- IoT Access Management microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management.git`
+- IoT Telemetry microservice: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry.git`
+- Edge Gateway: `https://github.com/IoT-UPC-202620/Edifika-Microservice-IoT-Gateway.git`
+- IoT Platform (contratos, infraestructura y pruebas de punta a punta): `https://github.com/IoT-UPC-202620/Edifika-IoT-Platform.git`
+- Firmware ESP32: `https://github.com/IoT-UPC-202620/esp32.git`
+
+*Despliegues*
+- Landing Page (GitHub Pages): `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- Frontend Web Application (Vercel): `https://edifika-frontend.vercel.app/`
+
+*Gestión del proyecto (Trello)*
+- Tablero del Sprint 1: `https://trello.com/b/5AcYs0X0/sprint-1`
+- Tablero del Sprint 2: `https://trello.com/b/N0u8fyeR/sprint-2`
+- Tablero del Sprint 3: `https://trello.com/b/E4Qydiov/sprint-3`
+
+*Diseño y Modelado*
+- EventStorming (Miro): `https://miro.com/app/board/uXjVHpqw3HE=/?share_link_id=398813526730`
+- Diagrama de base de datos (Lucidchart): `https://lucid.app/lucidchart/ef3938cf-6749-4f9f-87eb-2e84ed2fe7da/edit?invitationId=inv_d3a9c70d-2d50-4650-87a6-0b6fbec001bb&page=0_0#`
+- Figma – Web Application Wireframes: `https://www.figma.com/design/ty6TOS7jOtA6f0111hRNGo/Edifika---Login-Mockup?node-id=19-339&t=GfR39Vruiix1XYFB-0`
+- Figma – Mobile Application Wireframes: `https://www.figma.com/design/1ksaEJeKckW1WPlgeNyTbH/Untitled?node-id=0-1&p=f&t=tIjJgbZzzg9sNfAf-0`
+- Figma – Web Application Mock-ups: `https://www.figma.com/design/ty6TOS7jOtA6f0111hRNGo/Edifika---Login-Mockup?node-id=0-1&p=f&t=GfR39Vruiix1XYFB-0`
+
+*Simulación IoT*
+- Simulación del nodo ESP32 en Wokwi: `https://wokwi.com/projects/480757330574642177`
+
+*Videos*
+- Entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
+- Entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
+- Video About-the-Product (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74`
+- Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
+- Video About-the-Team (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf`
+- Video About-the-Team (YouTube): `https://youtu.be/n-VIc8vqkGM`
