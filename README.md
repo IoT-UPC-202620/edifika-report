@@ -12281,6 +12281,8 @@ Feature: Integración de la Web Application y la aplicación móvil con los micr
 | IoT-UPC-202620/esp32 | master | 7537f27 | test(presence): cover hits, hold time and sensor noise | Host tests covering consecutive presence hits, hold time, out-of-range noise filtering and switch-off without readings. | 11/11/2026 |
 | IoT-UPC-202620/Edifika-IoT-Platform | develop | 5b0a23c | test(e2e): add wiremock stubs for buildings and unit 44 and a resident in unit 44 | Stubs de WireMock para edificios, unidad 44 y residente asignado utilizados por la suite E2E. | 11/11/2026 |
 | IoT-UPC-202620/Edifika-MobileApp | feature/room-reservation-participants | 33d1d57 | test(home): stub reservations whatever getReservations' signature | Compatibiliza los stubs de pruebas del inicio con la firma filtrada por `residentId` de `getReservations`. | 03/12/2026 |
+| IoT-UPC-202620/FrontEnd | feat/app-shell-zard | 3a45ebe | test(frontend): repair specs to run headless | Agrega los providers faltantes y corrige los imports para que la suite de specs compile y se ejecute en modo headless | 10/11/2026 |
+| IoT-UPC-202620/FrontEnd | refactor/units-add-forms-table | c901ff3 | test(unit-form): fix stale patchValue types in spec | - | 13/11/2026 |
 
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
@@ -12616,6 +12618,9 @@ En esta sección se presentan las evidencias de documentación de los Web Servic
 | IoT-UPC-202620/Edifika-IoT-Platform | develop | c248b4d | docs: se agrega guía de despliegue | 12/11/2026 |
 | IoT-UPC-202620/Edifika-Microservice-IAM | feature/iam-resident-roles | c02b94f | docs(readme): document configuration, local profile, demo users and resident endpoints | 13/11/2026 |
 | IoT-UPC-202620/Edifika-IoT-Platform | main | af3f028 | docs: guía para exponer el stack con Cloudflare Tunnel | 03/12/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | d097dbd | feat(enrollment): expose card enrollment for admins | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management | main | cc16bb1 | feat(discovery): expose discovered devices to admins | 03/11/2026 |
+| IoT-UPC-202620/Edifika-Microservice-IAM | feature/iam-resident-roles | 80d5d39 | feat(users): admin endpoints to create and search residents | 13/11/2026 |
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
