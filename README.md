@@ -13211,7 +13211,7 @@ El video parte de una escena cotidiana: el grupo de WhatsApp del edificio a las 
 
 URL del video en YouTube (incrustado en la Landing Page): [Edifika - About the Product](https://youtu.be/CJinGEn0ado)
 
-URL del video en Microsoft Stream/Clipchamp: *(Pendiente de enlazar copia publicada en Microsoft Stream/Clipchamp)*
+URL del video en Microsoft Stream/Clipchamp: [Edifika - About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Duración: 00:01:45
 
@@ -13353,6 +13353,7 @@ A continuación se presenta la relación progresiva de los videos de exposición
 *Videos*
 - Entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
 - Entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
+- Video About-the-Product (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74`
 - Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
 - Video About-the-Team (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf`
 - Video About-the-Team (YouTube): `https://youtu.be/n-VIc8vqkGM`
