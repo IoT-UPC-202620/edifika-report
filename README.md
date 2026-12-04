@@ -11382,6 +11382,8 @@ esp32                                       v0.3.0, v0.4.0, v0.5.0
 
 El backend se publicó en internet con **Cloudflare Tunnel**. Se levantó el stack completo de la plataforma con Docker Compose y se crearon túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
 
+Los túneles se crearon como *quick tunnels* de Cloudflare (`cloudflared tunnel --url <servicio local>`), que no requieren un dominio propio. Por una limitación técnica de este modo, Cloudflare asigna un subdominio aleatorio de `trycloudflare.com` cada vez que se inicia el túnel, por lo que las URLs públicas varían en cada despliegue: al volver a levantar el stack, se generan direcciones nuevas y se actualizan en la configuración de la Web Application (`serverBaseUrl`) y de la aplicación móvil (`API_BASE_URL`). Las direcciones que se muestran a continuación corresponden a la sesión de despliegue del 15/11/2026; mantener una URL fija requeriría un túnel con nombre asociado a un dominio administrado en Cloudflare.
+
 Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
 
 ![Deployment Evidence](assets/img/deployment/logs1.jpeg)
@@ -11392,15 +11394,15 @@ Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el Ap
 
 ![Deployment Evidence](assets/img/deployment/logs3.jpeg)
 
-Túnel del API Gateway: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel del API Gateway: el túnel apunta a `http://localhost:8080`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
 
-Túnel de la consola de RabbitMQ: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel de la consola de RabbitMQ: el túnel apunta a `http://localhost:15672`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
 
-Túnel del broker MQTT: se muestra la URL pública generada por Cloudflare y el túnel queda registrado.
+Túnel del broker MQTT: Cloudflare genera la URL pública `https://stage-phil-divorce-pittsburgh.trycloudflare.com`, que expone el puerto 1883 de Mosquitto, y el túnel queda registrado.
 
 ![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
 
@@ -12732,6 +12734,8 @@ arduino-cli upload  -b esp32:esp32:esp32 -p <puerto> .
 
 El backend se publica en internet con **Cloudflare Tunnel**. Se levanta el stack completo de la plataforma con Docker Compose y se crean túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
 
+Los túneles se crearon como *quick tunnels* de Cloudflare (`cloudflared tunnel --url <servicio local>`), que no requieren un dominio propio. Por una limitación técnica de este modo, Cloudflare asigna un subdominio aleatorio de `trycloudflare.com` cada vez que se inicia el túnel, por lo que las URLs públicas varían en cada despliegue: al volver a levantar el stack, se generan direcciones nuevas y se actualizan en la configuración de la Web Application (`serverBaseUrl`) y de la aplicación móvil (`API_BASE_URL`). Las direcciones que se muestran a continuación corresponden a la sesión de despliegue del 15/11/2026; mantener una URL fija requeriría un túnel con nombre asociado a un dominio administrado en Cloudflare.
+
 Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
 
 ![Deployment Evidence](assets/img/deployment/logs1.jpeg)
@@ -12742,15 +12746,15 @@ Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el Ap
 
 ![Deployment Evidence](assets/img/deployment/logs3.jpeg)
 
-Túnel del API Gateway: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel del API Gateway: el túnel apunta a `http://localhost:8080`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
 
-Túnel de la consola de RabbitMQ: las verificaciones de conectividad pasan y el túnel queda registrado en Cloudflare.
+Túnel de la consola de RabbitMQ: el túnel apunta a `http://localhost:15672`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
 
 ![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
 
-Túnel del broker MQTT: el túnel queda registrado en Cloudflare.
+Túnel del broker MQTT: Cloudflare genera la URL pública `https://stage-phil-divorce-pittsburgh.trycloudflare.com`, que expone el puerto 1883 de Mosquitto, y el túnel queda registrado.
 
 ![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
 
