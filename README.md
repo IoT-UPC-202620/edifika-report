@@ -120,6 +120,28 @@
         - Corrección del enlace de despliegue de la Web Application en 6.2.1.8
       </td>
     </tr>
+    <tr>
+      <td>TB2</td>
+      <td>03/12/2026</td>
+      <td>
+        - Acuña Corahua, Jonatan Ariel <br>
+        - Collantes Carrillo, Diego Mateo <br>
+        - Landa Ortiz, Sergio Javier <br>
+        - Ortiz Cardenas, Johanna Antuanete <br>
+        - Perez Tuesta, Gabriel <br>
+        - Lizarbe Alvarez, Ariana Nickole <br>
+        - Sarmiento Medina, Loreley
+      </td>
+      <td>
+        - Capítulo VI: 6.2.3 Sprint 3 (Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog con 43 tasks y tablero en Trello, evidencias de desarrollo con los commits de 15 repositorios, testing, ejecución de la Landing Page, la Web Application, la aplicación móvil, los servicios web y el nodo ESP32 en Wokwi, documentación de servicios, despliegue y Team Collaboration Insights) <br>
+        - 6.2.2.8: despliegue del backend en la nube con Cloudflare Tunnel <br>
+        - Correcciones de los Sprint Backlogs 1 y 2: tasks estimadas entre 4 y 8 horas, numeración T-01 en adelante e incorporación de US21 y US22 al Sprint 1 <br>
+        - 6.4 Video About-the-Product y Video About-the-Team con sus capturas; video del producto integrado en la Landing Page <br>
+        - 6.1.1: logos de las herramientas del Edge Gateway <br>
+        - Anexos: repositorio de la aplicación móvil, tableros de Trello, diseños en Figma, simulación en Wokwi y videos; video de la exposición AV2 en el Anexo A <br>
+        - Actualización de Student Outcome, Project Report Collaboration Insights y tabla de contenidos
+      </td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -142,6 +164,12 @@ AV2 (13/11/2026):
 <br>
 <p align="center">
   <img src="assets/img/insightsav2.jpeg" alt="logo" />
+</p>
+
+TB2 (03/12/2026):
+<br>
+<p align="center">
+  <img src="assets/img/insightstb2.jpeg" alt="logo" />
 </p>
 
 ## **Contenido**
@@ -388,6 +416,8 @@ AV1: Asumí el desarrollo de los principales artefactos de diseño de la soluci�
 TB1: Asumí el liderazgo técnico de la parte IoT y Edge de la solución. Definí la épica EP11 (Edge Gateway e integración con dispositivos ESP32) con sus 23 historias de usuario (US71–US93) y diseñé el nodo ESP32 en Wokwi (lector RFID RC522, cerradura con relé, buzzer, pantalla OLED, sensor de humedad y sensor ultrasónico), documentando su mapa de pines y las decisiones de cableado, y desarrollé el firmware de prueba del nodo. También documenté las herramientas del Edge Gateway (Python, Flask, Peewee, SQLite, MQTT con Mosquitto y Docker). Finalmente, completé los 12 Bounded Context Canvases y corregí los diagramas de Domain Message Flow Modeling, manteniendo alineados el diseño estratégico y los requisitos.<br><br>
 AV2: Lideré el frente IoT del Sprint 2, cuyo objetivo fue conectar los dispositivos del edificio con la plataforma en la nube. Fijé un documento único de contratos de comunicación v1 (MQTT, AMQP, sincronización y REST) para que las líneas de trabajo avanzaran en paralelo sin bloquearse, e implementé sobre él el Edge Gateway integrado con RabbitMQ, los microservicios IoT Access Management e IoT Telemetry, las rutas IoT del ApiGateway y el firmware de referencia del nodo ESP32. Cerré cada hito con una métrica medida y lo validé con 7 escenarios de punta a punta a través del ApiGateway, dejando documentados los 35 endpoints IoT para que los frentes web y móvil puedan construir sus vistas sin depender del backend.<br><br>
 
+TB2: Lideré el aspecto de tarjetas, nodos ESP32 y firmware del Sprint 3. Extendí los contratos de la Plataforma IoT con el modo registro de tarjetas y el descubrimiento de nodos, e implementé ambos flujos de punta a punta en IoT Access Management, el Edge Gateway, el firmware ESP32 y la gestión IoT de la aplicación móvil, de modo que el administrador pueda registrar una tarjeta acercándola a un lector y adoptar una placa nueva desde el celular. Además, desarrollé la luz por presencia del nodo con el sensor HC-SR04 y un LED regulable, y dejé documentada la guía de despliegue de la plataforma.<br><br>
+
 Collantes Carrillo, Diego Mateo<br><br>
 
 AV1: Desarrollé liderazgo compartido al coordinar colaborativamente la sección de Strategic-Level Domain-Driven Design. Guié al equipo en el Design-Level EventStorming (Candidate Context Discovery, Domain Message Flows Modeling y Bounded Context Canvases) y en el desarrollo del Context Mapping, facilitando la alineación y estructuración estratégica del dominio del sistema. <br><br>
@@ -395,6 +425,8 @@ AV1: Desarrollé liderazgo compartido al coordinar colaborativamente la sección
 TB1: Coordiné la documentación de las secciones de diseño y entorno de desarrollo del informe. Completé la Information Architecture (5.2) con los mock-ups de login, registro, muro comunitario, áreas comunes, formulario de reserva, finanzas y unidades/residentes, y documenté el diseño de los dispositivos IoT (5.6). En el Capítulo VI documenté las herramientas y entornos de desarrollo (Trello, Discord, Figma, GitHub con GitFlow, Conventional Commits y Semantic Versioning, IntelliJ IDEA, VS Code, Angular, Spring Boot, Postman, Swagger, GitHub Pages y Render), las herramientas y el despliegue con Docker Compose del Edge Gateway, la matriz de líderes y colaboradores (LACX) y la evidencia de desarrollo, testing y ejecución del Sprint Review (6.2.1.4, 6.2.1.5 y 6.2.1.6).<br><br>
 
 AV2: Lideré las pruebas de punta a punta del Sprint 2. Armé el stack completo con Docker Compose (RabbitMQ, Mosquitto, TimescaleDB, WireMock, los microservicios IoT, el ApiGateway y el Edge Gateway) y los fixtures del suite (generador de JWT, cliente REST, nodo MQTT virtual y espía AMQP), y coordiné con el equipo los 7 escenarios de negocio que confirman el Sprint Goal. También apoyé la integración real del Edge Gateway con RabbitMQ y Mosquitto y la prueba de latencia del cierre de IoT Access Management.<br><br>
+
+TB2: Lideré la Web Application del Sprint 3. Migré la aplicación a Tailwind v4 con los componentes Zard, reconstruí las páginas de unidades y residentes y de áreas comunes, construí el dashboard de telemetría del administrador y la gestión de tarjetas RFID, y conecté el registro de residentes al ApiGateway junto con su aprovisionamiento en IAM y Residential Management. También alineé los puertos y las bases PostgreSQL de los microservicios para que el sistema completo pudiera levantarse con Docker.<br><br>
 
 
 Landa Ortiz, Sergio Javier<br><br>
@@ -405,6 +437,8 @@ TB1: Asumí el diseño de la Landing Page de la solución. Elaboré los wirefram
 
 AV2: Lideré el firmware del nodo ESP32. Organicé su repositorio con GitFlow y un arnés de tests ejecutable en el host, conecté <code>EdifikaNode</code> al contrato v1 (heartbeats, lecturas de temperatura y humedad, acuses de comandos y reconexión), implementé la máquina de estados <code>DoorPresentation</code> y publiqué los releases v0.3.0 a v0.5.0. Además, coordiné con el frente del Edge Gateway el dialecto del firmware, la interpretación de los 9 comandos MQTT y la reconciliación del modo de puerta.<br>
 
+TB2: Lideré el aspecto de Landing Page y presentación del Sprint 3. Mantuve publicada la Landing Page en GitHub Pages, coordiné las reuniones del equipo para seguir el avance de cada aspecto y preparé la presentación de la entrega final. Como colaborador del frente de firmware, apoyé las pruebas del modo registro de tarjetas, la identificación de nodos y la luz por presencia en la simulación de Wokwi.<br><br>
+
 Lizarbe Alvarez, Ariana Nickole<br><br>
 
 AV1: Participé activamente en las entrevistas realizadas a los usuarios para recopilar información sobre sus necesidades, comportamientos y problemas. Además, elaboré los User Stories, el Product Backlog y el Impact Mapping, contribuyendo a organizar los requerimientos, priorizar funcionalidades y relacionar las necesidades identificadas con los objetivos del producto. Estas actividades permitieron aportar al trabajo colaborativo y facilitar la toma de decisiones del equipo durante la definición de la solución. <br><br>
@@ -412,6 +446,8 @@ AV1: Participé activamente en las entrevistas realizadas a los usuarios para re
 TB1: Revisé y reestructuré el diseño de las entrevistas (2.2.1). Redacté un guion semiestructurado para cada segmento objetivo (administradores de edificios y condominios, y propietarios e inquilinos) con preguntas abiertas que cubren la gestión administrativa y financiera, las reservas, la comunicación y los temas IoT (control de accesos, iluminación y riego automático), de modo que las entrevistas aportaran información útil para validar los requisitos del producto.<br><br>
 
 AV2: Lideré el microservicio IoT Telemetry. Definí su estructura en Spring Boot, el modelo de datos con una hypertable de TimescaleDB, los consumidores idempotentes de lecturas y alertas, la detección de temperaturas fuera de rango y la API REST de telemetría con series agregadas, y cerré el hito con sus métricas, su documentación y el release 0.1.0. También apoyé al Edge Gateway en la detección de fallas de los nodos.<br><br>
+
+TB2: Lideré la aplicación móvil del Sprint 3. Creé el proyecto en Flutter con bloc, dio y go_router, definí los tokens de diseño a partir de Figma y desarrollé las pantallas del residente: inicio, deudas y pagos, reservas con su detalle y cancelación, anuncios, notificaciones y foro de la comunidad. Dejé cubiertas la capa de datos y la navegación con pruebas automatizadas, base sobre la cual el equipo integró los pagos con Culqi y la gestión IoT del administrador.<br><br>
 
 Ortiz Cardenas, Johanna Antuanete<br><br>
 
@@ -421,6 +457,8 @@ TB1: Avancé en el desarrollo de los microservicios IAM, Residential Management 
 
 AV2: Participé como colaboradora en todos los aspectos del Sprint 2, apoyando a cada líder donde hacía falta. Levanté la infraestructura local con Docker Compose (RabbitMQ, Mosquitto y TimescaleDB), cableé los eventos y la sincronización del Edge Gateway, construí el simulador del nodo de puerta, el consumidor de eventos del edge y las vistas del residente y de auditoría de IoT Access Management, y participé en la prueba de aceptación con la placa física.<br><br>
 
+TB2: Lideré el aspecto de microservicios y ApiGateway del Sprint 3. Llevé la configuración de IAM, Residential Management, Payment, Reservation, Communications, Forum, Notification y Report a variables de entorno con un perfil local y datos de prueba, corregí la política CORS del ApiGateway y agregué la gestión de residentes e inquilinos por unidad. En la aplicación móvil integré la sesión por rol, los pagos con Culqi solo para propietarios y la pantalla de accesos, y en la web restringí el ingreso a administradores y mostré la telemetría real en SmartIOT.<br><br>
+
 Perez Tuesta, Gabriel<br><br>
 
 AV1: Asumí el desarrollo de los principales artefactos de investigación y análisis centrados en el usuario. Diseñé las entrevistas para la validación del segmento objetivo, elaboré el User Persona, el Customer Journey Map, el Análisis Competitivo y la User Task Matrix, contribuyendo a comprender las necesidades de los usuarios, identificar oportunidades de mejora y establecer una base sólida para la definición de requerimientos y funcionalidades del producto.<br><br>
@@ -429,13 +467,17 @@ TB1: Asumí el desarrollo principal del Capítulo V (Solution UI/UX Design). Def
 
 AV2: Preparé y dirigí el Sprint Planning 2 y lideré las rutas IoT y la documentación de la API. Configuré en el ApiGateway las rutas <code>/api/v1/iot/**</code>, <code>/api/v1/access/**</code> y de telemetría, preparé la colección Postman con su entorno local para la aplicación móvil y documenté los 35 endpoints IoT en la sección 6.2.2.7. También colaboré en la definición de los contratos v1 como JSON Schema.<br><br>
 
+TB2: Lideré la documentación y la entrega del Sprint 3. Consolidé el Capítulo VI con el Sprint 3 completo a partir de los commits de los 15 repositorios del proyecto: Sprint Planning, matriz de aspectos, Sprint Backlog con 43 tasks y su tablero en Trello, y evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue e insights. Además, corregí los Sprint Backlogs 1 y 2 para que todas las tasks quedaran entre 4 y 8 horas, e incorporé los videos About-the-Product y About-the-Team y los anexos del informe.<br><br>
+
 Sarmiento Medina, Loreley<br><br>
 
 AV1: Participé en el Design-Level EventStorming, en la identificación de los Bounded Contexts y en la definición de sus capas Domain, Application, Interface e Infrastructure. Además, apoyé en la elaboración de User Stories y en correcciones generales del informe.<br><br>
 
 TB1: Amplié el diseño táctico del Capítulo IV con el Bounded Context Smart Irrigation (4.2.12), documentando los aggregates IrrigationZone e IrrigationRun, los value objects, enumeraciones, domain services, command handler, event handlers y repositorios. Actualicé el diagrama entidad-relación (ERD) y las referencias, corregí la sección de Interface Layer y actualicé el Capítulo I (antecedentes y problemática, Lean UX Problem Statements, Assumptions y Hypothesis Statements, Lean UX Canvas, segmentos objetivo y análisis de competidores).<br><br>
 
-AV2: Lideré el microservicio IoT Access Management. Desarrollé con el equipo su estructura en Spring Boot, el registro de Edge Gateways y dispositivos, las credenciales RFID con envío al edge, la suspensión automática por morosidad consultando Residential Management y Payment, las reservas de puerta con invitados, la decisión por rol de puerta y los comandos al LED RGB del nodo. También apoyé al Edge Gateway en la sincronización de los nodos y las reservas desde la nube.
+AV2: Lideré el microservicio IoT Access Management. Desarrollé con el equipo su estructura en Spring Boot, el registro de Edge Gateways y dispositivos, las credenciales RFID con envío al edge, la suspensión automática por morosidad consultando Residential Management y Payment, las reservas de puerta con invitados, la decisión por rol de puerta y los comandos al LED RGB del nodo. También apoyé al Edge Gateway en la sincronización de los nodos y las reservas desde la nube.<br><br>
+
+TB2: Lideré el aspecto de pagos y finanzas del Sprint 3. Acompañé la integración de los pagos con Culqi, la restricción para que cada residente solo consulte y pague las deudas de su unidad y las pantallas de deudas y pagos de la aplicación móvil, y verifiqué que el reporte del microservicio Report reflejara en la página Finanzas de la web la recaudación, las deudas pendientes y la morosidad del edificio.<br><br>
 </td>
 <td>
 AV1: Durante esta entrega, el equipo desarrolló actividades de investigación y análisis orientadas a comprender el problema, identificar las necesidades de los usuarios y evaluar el contexto competitivo del producto. La elaboración del análisis competitivo, el diseño y ejecución de entrevistas, los User Personas, la User Task Matrix y el User Journey Map permitió obtener información relevante sobre los usuarios objetivo, sus necesidades, comportamientos y desafíos. Como resultado, se estableció una base sólida para la definición de requerimientos y la toma de decisiones en las siguientes etapas del proyecto, asegurando que la propuesta de solución estuviera alineada con las necesidades identificadas. Además, en el Capítulo IV el equipo pasó de la investigación al diseño de la solución: la arquitectura y los Bounded Contexts estratégicos quedaron definidos y sirvieron de base para el diseño táctico de cada contexto.<br><br>
@@ -443,6 +485,8 @@ AV1: Durante esta entrega, el equipo desarrolló actividades de investigación y
 TB1: Durante esta entrega, el equipo trabajó de forma conjunta en el diseño UX/UI de la solución y en el primer sprint de desarrollo. Se definieron las guías de estilo, la arquitectura de información, los wireframes, mock-ups y prototipos de la landing page y de las aplicaciones web y móvil, así como el diseño de los dispositivos IoT. En paralelo, se avanzó en la implementación de los microservicios del Sprint 1, distribuyendo las responsabilidades entre los integrantes. Este trabajo compartido permitió llevar el diseño de la solución a una primera versión funcional del producto.<br><br>
 
 AV2: En esta entrega, el liderazgo se distribuyó por aspectos técnicos: cada uno de los siete aspectos del Sprint 2 tuvo un líder responsable y los demás integrantes participaron como colaboradores. Un documento único de contratos v1 permitió que el Edge Gateway, los microservicios IoT, el ApiGateway y el firmware avanzaran en paralelo sin bloquearse, y el resultado conjunto se validó con 7 escenarios de punta a punta a través del ApiGateway.<br><br>
+
+TB2: En esta entrega, el liderazgo volvió a distribuirse por aspectos: microservicios y ApiGateway, Web Application, aplicación móvil, tarjetas y nodos ESP32, pagos y finanzas, Landing Page y presentación, y documentación. Cada líder descompuso sus historias en tasks y los demás integrantes colaboraron en los otros aspectos, lo que permitió conectar la Web Application y la aplicación móvil con los microservicios reales sin bloqueos entre frentes.<br><br>
 </td>
 </tr>
 <tr>
@@ -453,10 +497,14 @@ AV1: Estructuré el repositorio del informe con una carpeta por capítulo según
 TB1: Planifiqué el trabajo del frente IoT y Edge dividiéndolo en entregables verificables: historias de usuario, herramientas del Edge Gateway, diseño del dispositivo en Wokwi y firmware de prueba, y cerré el Sprint con los Bounded Context Canvases y la corrección de los Domain Message Flows. Trabajé en ramas por funcionalidad con pull requests hacia main, incorporé el enunciado de la entrega al repositorio como referencia común y depuré el Product Backlog retirando ítems innecesarios para que el equipo trabaje sobre requisitos consistentes con la arquitectura.<br><br>
 AV2: Planifiqué el Sprint 2 del frente IoT como siete hitos (H0 a H6), cada uno con su repositorio, su rama de GitFlow y una métrica de cierre verificable, y dejé la hoja de ruta y los planes por hito versionados en el repositorio del informe para que cualquier integrante pueda retomar una tarea. Cumplí los objetivos de cada hito con TDD y releases con Semantic Versioning, registré las métricas obtenidas con su comando y resultado, y publiqué una colección Postman y la documentación OpenAPI de la API IoT como base común para el trabajo del resto del equipo.<br><br>
 
+TB2: Planifiqué el registro de tarjetas y el descubrimiento de nodos como dos flujos que atraviesan los mismos cinco repositorios, y los desarrollé en orden: primero los contratos y después la nube, el Edge Gateway, el firmware y el móvil, cada paso con sus pruebas. Cumplí la meta con las suites en verde: 91 pruebas en IoT Access Management, 276 en el Edge Gateway y 52 en el firmware.<br><br>
+
 Collantes Carrillo, Diego Mateo<br><br>
 AV1: Fomenté un entorno colaborativo e inclusivo al coordinar la planificación y ejecución estratégica del dominio del proyecto (Strategic-Level Domain-Driven Design). Establecí metas claras facilitando el Design-Level EventStorming (Candidate Context Discovery, Domain Message Flows Modeling y Bounded Context Canvases) y organicé el trabajo en equipo para definir el Context Mapping, cumpliendo exitosamente con los objetivos planteados. <br><br>
 TB1: Establecí como meta que el equipo contara con un entorno de desarrollo, despliegue y seguimiento documentado y reproducible. Para ello definí el flujo de trabajo con GitFlow (ramas main, develop, feature, release y hotfix), las convenciones de commits y versionado, y los pasos de despliegue del Edge Gateway con Docker Compose, y registré en la matriz LACX las responsabilidades de cada integrante, incluidos quienes no tenían tareas propias. Además, consolidé en el Sprint Review las evidencias de commits de los repositorios de Landing Page, Web Application y Edge Gateway, cumpliendo con los objetivos de documentación del Sprint.<br><br>
 AV2: Me propuse que el Sprint Goal se pudiera confirmar con una prueba objetiva. Por ello planifiqué el suite de punta a punta en tres pasos (fixtures, stack y escenarios), redacté los escenarios en Gherkin antes de automatizarlos y fijé como criterio de cierre que los 7 pasaran en verde a través del ApiGateway y que un evento de acceso llegara a la nube en 6 segundos o menos, meta que se cumplió con ~0.5 s.<br><br>
+
+TB2: Me propuse que la Web Application dejara de depender de la fake API y tuviera un diseño consistente. Planifiqué primero la capa de diseño con Tailwind y Zard, y luego reconstruí cada página sobre ella integrándola con los servicios reales. Cumplí la meta: unidades y residentes, áreas comunes, finanzas, comunidad y SmartIOT muestran datos reales del backend.<br><br>
 
 Landa Ortiz, Sergio Javier<br><br>
 AV1: <br>Planifiqué y desarrollé el Capítulo I del proyecto, organizando la información relacionada con la startup, la problemática, el proceso Lean UX y los segmentos objetivo. Establecí una estructura clara para documentar el contexto y la propuesta inicial del producto, permitiendo que el equipo trabajara sobre una base común y alineada. Gracias a ello, se cumplieron los objetivos de la etapa inicial del proyecto y se facilitó el desarrollo de las actividades posteriores de investigación, validación y diseño de la solución.<br>
@@ -464,6 +512,8 @@ AV1: <br>Planifiqué y desarrollé el Capítulo I del proyecto, organizando la i
 TB1: Planifiqué el diseño de la Landing Page en dos etapas, primero los wireframes de cada sección y luego los mock-ups con el diseño visual final, con el fin de validar la estructura antes de definir el aspecto. Cumplí la meta de entregar ambos artefactos dentro del Sprint, lo que permitió que el equipo contara con un diseño aprobado para la implementación de la Landing Page.<br>
 
 AV2: Planifiqué el firmware en releases pequeños (v0.3.0 a v0.5.0), cada uno con sus tests en el host antes de compilar para la placa, para que el equipo pudiera probar el contrato v1 sin depender del hardware. Cumplí la meta de dejar el firmware compilado (Flash 78 %, RAM 15 %) con 28 tests en verde, y cerré el hito con la prueba de aceptación en la placa física.<br>
+
+TB2: Organicé las reuniones de coordinación del Sprint 3 por Discord para revisar el avance de cada aspecto y detectar bloqueos a tiempo, y planifiqué la presentación final a partir de las evidencias del sprint, de modo que cada integrante expusiera la parte que lideró.<br><br>
 
 Lizarbe Alvarez, Ariana Nickole<br><br>
 
@@ -473,13 +523,17 @@ TB1: Planifiqué la revisión del instrumento de entrevistas de la sección 2.2 
 
 AV2: Establecí como meta que la telemetría pudiera consultarse sin afectar a los demás servicios, por lo que separé las lecturas en una hypertable de TimescaleDB y planifiqué el hito en cinco tasks secuenciales, desde la estructura del servicio hasta el release. Cumplí el objetivo: 100 lecturas se ingieren en 1.2 s sin duplicados y la API de telemetría queda documentada para el dashboard de la Web Application.<br><br>
 
+TB2: Planifiqué la aplicación móvil en tres etapas (base del proyecto, sistema de diseño y pantallas del residente), cada una en su propia rama y con pruebas antes de integrarla. Cumplí la meta de entregar las pantallas del residente conectadas a los servicios, con 119 pruebas automatizadas en verde.<br><br>
+
 Ortiz Cardenas, Johanna Antuanete<br><br>
 
 AV1: Planifiqué las sesiones de Design-Level EventStorming para la extensión IoT, definiendo el alcance de eventos a modelar por cada Bounded Context. Cumplí con la meta de dejar documentado y homogéneo todo el Capítulo IV, redactando cada Bounded Context bajo el mismo formato y corrigiendo la numeración de secciones para mantener la trazabilidad del informe.<br><br>
 
 TB1: Me propuse que los microservicios IAM, Residential Management y Payment tuvieran sus funcionalidades principales operativas al cierre del Sprint 1, por lo que organicé su desarrollo servicio por servicio y dejé la integración con la pasarela Culqi, en ambiente de pruebas, como último paso. Cumplí esa meta y, al revisar el informe, corregí las inconsistencias entre las historias de usuario, los bounded contexts y la arquitectura para que el equipo trabajara sobre una base común.<br><br>
 
-AV2: Como colaboradora de todos los aspectos, me encargué de cubrir tasks de distintos hitos para que ningún líder quedara bloqueado y de mantener actualizado el estado de las tasks en el tablero del Sprint. Cumplí las tasks asignadas dentro del Sprint y mantuve la coordinación entre los frentes del Edge Gateway, IoT Access Management y el firmware.
+AV2: Como colaboradora de todos los aspectos, me encargué de cubrir tasks de distintos hitos para que ningún líder quedara bloqueado y de mantener actualizado el estado de las tasks en el tablero del Sprint. Cumplí las tasks asignadas dentro del Sprint y mantuve la coordinación entre los frentes del Edge Gateway, IoT Access Management y el firmware.<br><br>
+
+TB2: Me propuse que cualquier integrante pudiera levantar el sistema completo con datos para probar. Para ello organicé el trabajo servicio por servicio, primero la configuración por entorno, el perfil local y los datos de prueba, y luego las integraciones de la web y el móvil. Cumplí la meta: los diez microservicios arrancan con su propia base y sus datos de prueba, y la web y el móvil operan sobre ellos a través del ApiGateway.<br><br>
 <br><br>
 
 Perez Tuesta, Gabriel
@@ -490,17 +544,23 @@ TB1: Planifiqué el Capítulo V como una estructura completa desde el inicio del
 
 AV2: Preparé el Sprint Planning 2 a partir de la Review y la Retrospective del Sprint 1, definí con el equipo el Sprint Goal, la velocity y la distribución de aspectos, y organicé el tablero del Sprint en Trello con las 42 tasks. Me propuse que los desarrolladores web y móvil contaran con una API documentada sin depender del backend, y lo cumplí con la colección Postman, que cubre el 100 % de los endpoints del contrato, y con las rutas IoT del ApiGateway.<br><br>
 
+TB2: Planifiqué la documentación del Sprint 3 sección por sección y verifiqué cada dato contra los repositorios: las tasks y sus horas contra los commits, las capturas contra el sistema levantado con Docker y las pruebas contra su ejecución. Armé el tablero del Sprint 3 en Trello con el historial de cada task y cumplí la meta de dejar el informe completo para la entrega final.<br><br>
+
 Sarmiento Medina, Loreley
 <br><br>
 AV1: Colaboré en la organización y revisión de los Bounded Contexts, User Stories y artefactos del proyecto, realizando correcciones generales para mantener la consistencia del informe y contribuir al cumplimiento de los objetivos de la entrega.
 <br><br>
 TB1: Me propuse que el modelo del sistema incluyera también el riego automático y que la investigación inicial reflejara los hallazgos de las entrevistas. Para ello incorporé el Bounded Context Smart Irrigation con todas sus capas, actualicé el ERD y las referencias, y revisé el Capítulo I (Lean UX, Lean UX Canvas, segmentos objetivo y competidores), cumpliendo con los objetivos del Sprint y manteniendo la coherencia entre el Capítulo I y el diseño de la solución.<br><br>
-AV2: Planifiqué el hito de IoT Access Management en tasks pequeñas y ordenadas por dependencia (estructura del servicio, gateways y dispositivos, credenciales, morosidad, reservas y comandos), de modo que cada una se pudiera revisar por separado. Cumplí el objetivo de llevar a la nube la gestión de credenciales, morosidad y reservas que el Edge Gateway resolvía localmente, con un p95 de ~85 ms en el alta de credenciales.
+AV2: Planifiqué el hito de IoT Access Management en tasks pequeñas y ordenadas por dependencia (estructura del servicio, gateways y dispositivos, credenciales, morosidad, reservas y comandos), de modo que cada una se pudiera revisar por separado. Cumplí el objetivo de llevar a la nube la gestión de credenciales, morosidad y reservas que el Edge Gateway resolvía localmente, con un p95 de ~85 ms en el alta de credenciales.<br><br>
+
+TB2: Planifiqué la revisión del flujo de pagos desde la deuda hasta el reporte: primero la consulta de deudas por unidad, luego el pago y finalmente su efecto en la recaudación y la morosidad. Con ello el equipo comprobó que los montos que el residente ve en el móvil coinciden con los que el administrador ve en Finanzas.<br><br>
 </td>
 <td>
 AV1: Durante esta entrega, el equipo organizó y ejecutó las actividades correspondientes a la fase de investigación y análisis del proyecto. La planificación de entrevistas, el análisis del mercado y la construcción de artefactos centrados en el usuario permitieron recopilar información relevante y estructurar el conocimiento obtenido. Gracias a ello, se cumplieron los objetivos planteados para la etapa de descubrimiento, generando insumos que sirvieron como base para la definición de requerimientos y el diseño de la solución propuesta. Además, trabajar sobre un único repositorio del informe, con un pipeline automatizado para generar el PDF y un registro de versiones, permitió que los integrantes avanzaran en paralelo y que cada aporte quedara trazable en los commits.<br><br>
 TB1: El equipo estableció como metas de esta entrega completar el diseño UX/UI y avanzar el Sprint 1. Para ello, se planificaron y distribuyeron las tareas de diseño de interfaces e implementación de microservicios, y se realizaron correcciones en el informe para mantener la consistencia entre los requisitos, la arquitectura y el diseño. Como resultado, se cumplieron los objetivos planteados, obteniendo un diseño de interfaces validado y los primeros microservicios implementados como base para los siguientes sprints.<br><br>
 AV2: El equipo fijó un Sprint Goal medible y lo descompuso en 12 historias (65 story points) y 42 tasks, seguidas en el tablero del Sprint. Cada hito tuvo una métrica de cierre, lo que permitió verificar el avance de forma objetiva y repartir el trabajo sin bloqueos. Se cumplió el objetivo de conectar los dispositivos del edificio con la plataforma en la nube y de validar el producto con usuarios de ambos segmentos.<br><br>
+
+TB2: El equipo fijó un Sprint Goal centrado en el flujo completo del residente y lo descompuso en 18 historias (82 story points) y 43 tasks de 4 a 8 horas, seguidas en el tablero del Sprint 3 desde To-Do hasta Done. El cumplimiento se verificó sobre el sistema completo: el residente registrado en la web inicia sesión en el móvil, consulta su deuda, reserva áreas comunes y su acceso queda registrado en la bitácora.<br><br>
 </td>
 </tr>
 </tbody>
