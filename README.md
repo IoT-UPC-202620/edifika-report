@@ -13251,10 +13251,14 @@ En el Video About-the-Team, cada uno de los siete integrantes de Condomia presen
 
 | Secuencia | Sección / Contenido | Timing de inicio (`hh:mm:ss`) |
 |---|---|---|
-| 1 | Introducción de Condomia, presentación del equipo y proceso colaborativo del proyecto | `00:00:00` |
-| 2 | Testimonios de los integrantes sobre diseño UX/UI, arquitectura DDD y requisitos | *(Verificar timing exacto del video)* |
-| 3 | Testimonios de los integrantes sobre implementación de microservicios, Web Application, Mobile Application y frente IoT (Edge Gateway y ESP32) | *(Verificar timing exacto del video)* |
-| 4 | Reflexión final grupal sobre liderazgo compartido, entorno colaborativo e inclusivo y logro del Student Outcome 5 | *(Verificar timing exacto del video)* |
+| 1 | Portada: Edifika, startup Condomia, docente e integrantes | `00:00:00` |
+| 2 | Testimonio de Perez Tuesta, Gabriel: elaboración del informe, Landing Page y apoyo en la Web Application y los servicios de los sprints | `00:00:06` |
+| 3 | Testimonio de Acuña Corahua, Jonatan Ariel: integración del dispositivo IoT con ESP32, los servicios y la Web Application, y la maqueta del nodo | `00:01:08` |
+| 4 | Testimonio de Landa Ortiz, Sergio Javier: Landing Page, documento del informe y presentaciones | `00:02:18` |
+| 5 | Testimonio de Collantes Carrillo, Diego Mateo: Sprint Planning, Sprint Goal y reparto de tasks según líderes y colaboradores de cada aspecto | `00:03:46` |
+| 6 | Testimonio de Ortiz Cardenas, Johanna Antuanete: integración del backend con la Web Application y la aplicación móvil, telemetría, roles y pagos con Culqi | `00:05:52` |
+| 7 | Testimonio de Sarmiento Medina, Loreley: aplicación móvil, microservicio financiero y pruebas con el prototipo IoT | `00:07:59` |
+| 8 | Testimonio de Lizarbe Alvarez, Ariana Nickole: wireframes, mock-ups y wireflows en Figma, y elaboración del informe | `00:09:02` |
 
 <p align="center">
   <img src="assets/img/video-about-the-team.png" alt="Portada del Video About-the-Team de Edifika" width="800" />
