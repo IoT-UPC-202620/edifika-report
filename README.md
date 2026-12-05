@@ -160,7 +160,7 @@
         - Actualización de Project Report Collaboration Insights (narrativa por entrega), 6.1.2 Source Code Management y 6.1.4 Software Deployment Configuration con todos los repositorios y productos vigentes <br>
         - Completado de 6.2.3 Sprint 3 (tabla de commits de Testing en 6.2.3.5, repositorios y commits de documentación en 6.2.3.7, evidencias de despliegue en 6.2.3.8 e interpretación de analíticos en 6.2.3.9) <br>
         - Re-priorización del Product Backlog (3.3) por valor de negocio, notas de entrega incremental y alineación cronológica de los 3 sprints y entrevistas de validación <br>
-        - Actualización de Conclusiones y Recomendaciones al cierre del proyecto, estructuración de Video About-the-Team, Anexos (Anexo A y Anexo B con tablero del Sprint 3) y corrección de términos del Anexo E y duplicación de perfil en 1.1.2
+        - Actualización de Conclusiones y Recomendaciones al cierre del proyecto, estructuración de Video About-the-Team, Anexos (Anexo A, Anexo B con tablero del Sprint 3 y Anexo C con Términos y Condiciones y Política de Protección de Datos) y corrección de duplicación de perfil en 1.1.2
       </td>
     </tr>
   </tbody>
@@ -434,6 +434,7 @@ Para la entrega final TB2, el equipo consolidó la sección 6.2.3 correspondient
 - [Anexos](#anexos)
   - [Anexo A: Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
   - [Anexo B: Repositorios, Despliegues y Recursos del Proyecto](#anexo-b-repositorios-despliegues-y-recursos-del-proyecto)
+  - [Anexo C: Términos y Condiciones del Servicio y Política de Protección de Datos Personales](#anexo-c-términos-y-condiciones-del-servicio-y-política-de-protección-de-datos-personales)
 
 <div style="page-break-after: always;"></div>
 
@@ -515,7 +516,7 @@ TB1: Asumí el desarrollo principal del Capítulo V (Solution UI/UX Design). Def
 
 AV2: Preparé y dirigí el Sprint Planning 2 y lideré las rutas IoT y la documentación de la API. Configuré en el ApiGateway las rutas <code>/api/v1/iot/**</code>, <code>/api/v1/access/**</code> y de telemetría, preparé la colección Postman con su entorno local para la aplicación móvil y documenté los 35 endpoints IoT en la sección 6.2.2.7. También colaboré en la definición de los contratos v1 como JSON Schema.<br><br>
 
-TB2: Lideré la documentación y la entrega del Sprint 3. Consolidé el Capítulo VI con el Sprint 3 completo a partir de los commits de los 15 repositorios del proyecto: Sprint Planning, matriz de aspectos, Sprint Backlog con 43 tasks y su tablero en Trello, y evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue e insights. Además, corregí los Sprint Backlogs 1 y 2 para que todas las tasks quedaran entre 4 y 8 horas, e incorporé los videos About-the-Product y About-the-Team y los anexos del informe.<br><br>
+TB2: Lideré la documentación y la entrega del Sprint 3. Consolidé el Capítulo VI con el Sprint 3 completo a partir de los commits de los 15 repositorios del proyecto: Sprint Planning, matriz de aspectos, Sprint Backlog con 60 tasks y su tablero en Trello, y evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue en Render e insights. Además, corregí los Sprint Backlogs 1 y 2 para que todas las tasks quedaran entre 4 y 8 horas, e incorporé los videos About-the-Product y About-the-Team y los anexos del informe.<br><br>
 
 Sarmiento Medina, Loreley<br><br>
 
@@ -608,7 +609,7 @@ AV1: Durante esta entrega, el equipo organizó y ejecutó las actividades corres
 TB1: El equipo estableció como metas de esta entrega completar el diseño UX/UI y avanzar el Sprint 1. Para ello, se planificaron y distribuyeron las tareas de diseño de interfaces e implementación de microservicios, y se realizaron correcciones en el informe para mantener la consistencia entre los requisitos, la arquitectura y el diseño. Como resultado, se cumplieron los objetivos planteados, obteniendo un diseño de interfaces validado y los primeros microservicios implementados como base para los siguientes sprints.<br><br>
 AV2: El equipo fijó un Sprint Goal medible y lo descompuso en 12 historias (65 story points) y 42 tasks, seguidas en el tablero del Sprint. Cada hito tuvo una métrica de cierre, lo que permitió verificar el avance de forma objetiva y repartir el trabajo sin bloqueos. Se cumplió el objetivo de conectar los dispositivos del edificio con la plataforma en la nube y de validar el producto con usuarios de ambos segmentos.<br><br>
 
-TB2: El equipo fijó un Sprint Goal centrado en el flujo completo del residente y lo descompuso en 18 historias (82 story points) y 43 tasks de 4 a 8 horas, seguidas en el tablero del Sprint 3 desde To-Do hasta Done. El cumplimiento se verificó sobre el sistema completo: el residente registrado en la web inicia sesión en el móvil, consulta su deuda, reserva áreas comunes y su acceso queda registrado en la bitácora.<br><br>
+TB2: El equipo fijó un Sprint Goal centrado en el flujo completo del residente y el despliegue integral en la nube, descomponiéndolo en 35 historias (170 story points) y 60 tasks de 4 a 8 horas (346 horas estimadas), seguidas en el tablero del Sprint 3 desde To-Do hasta Done. El cumplimiento se verificó sobre el sistema completo y desplegado en Render: el residente registrado en la web inicia sesión en el móvil, consulta su deuda, reserva áreas comunes y su acceso queda registrado en la bitácora.<br><br>
 </td>
 </tr>
 </tbody>
@@ -634,16 +635,16 @@ Asimismo, Condomia busca impulsar la evolución hacia comunidades residenciales 
 | ![team member profile photo](assets/img/profiles/jonatan_acuna.jpeg) **Acuña Corahua, Jonatan Ariel (u20211b995)** | Soy estudiante del 8vo ciclo de la carrera de Ingeniería de Software en la UPC. Me gustó la carrera tras aprender desarrollo web y desde entonces, sigo aprendiendo para mejorar mis habilidades cada vez más, actualmente me enfoco en aprender tecnologías relacionadas a DevSecOps. En mi tiempo libre juego videojuegos y de vez en cuando salir en bicicleta|
 | ![team member profile photo](assets/img/profiles/diego_collantes.png) **Collantes Carrillo, Diego Mateo (u202311823)** | Mi nombre es Diego Collantes. Tengo 21 años. Soy estudiante de octavo ciclo en la Universidad Peruana de Ciencias Aplicadas (UPC). Disfruto de leer, redactar y escuchar música en mi tiempo libre. Elegí esta carrera, ya que me interesó todo el proceso que hay detrás de cada aplicación o programa que usamos en nuestro día a día. Personalmente, espero ampliar mis conocimientos en este ámbito a lo largo de este curso. Además, estoy comprometido a contribuir en todo lo que sea posible con el equipo y a desempeñarme de manera adecuada. |
 | ![team member profile photo](assets/img/profiles/antuanete_ortiz.png) **Ortiz Cardenas, Johanna Antuanete (u202310358)** | Mi nombre es Johanna Antuanete Ortiz Cardenas, tengo 20 años y actualmente curso el octavo ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Me considero una persona proactiva, responsable y orientada a la calidad, con especial interés en el desarrollo frontend, área en la que disfruto crear interfaces intuitivas y visualmente atractivas. Me apasiona mantenerme actualizada sobre las últimas tendencias y avances tecnológicos, lo que me permite aportar soluciones modernas y fundamentadas a cada proyecto. En mi tiempo libre, disfruto escuchar música y leer cómics, actividades que nutren mi creatividad y perspectiva. En el marco de este proyecto grupal, me comprometo a colaborar de manera activa y responsable, aportando ideas de valor y cumpliendo con los entregables en los plazos establecidos, con el objetivo de alcanzar resultados de alta calidad. |
-| ![team member profile photo](assets/img//Sergio-Landa.jpeg) **Landa Ortiz, Sergio Javier (u202311086)** | Soy Sergio Landa Ortiz, tengo 20 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Me considero una persona responsable y activa, siempre con la actitud de ofrecer ayuda al equipo, cuento con experiencia trabajando como desarrollador frontend. Asimismo, en cuanto a habilidades extracurriculares, soy bailarín y profesor de marinera norteña, me apasionan los deportes y estar actualizado con las nuevas tecnologías que se actualizan día a día en el mundo. |
+| ![team member profile photo](assets/img/Sergio-Landa.jpeg) **Landa Ortiz, Sergio Javier (u202311086)** | Soy Sergio Landa Ortiz, tengo 20 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Me considero una persona responsable y activa, siempre con la actitud de ofrecer ayuda al equipo, cuento con experiencia trabajando como desarrollador frontend. Asimismo, en cuanto a habilidades extracurriculares, soy bailarín y profesor de marinera norteña, me apasionan los deportes y estar actualizado con las nuevas tecnologías que se actualizan día a día en el mundo. |
 | ![team member profile photo](assets/img/profiles/gabriel.png) **Perez Tuesta, Gabriel (u202321281)** | Soy Gabriel Perez Tuesta, tengo 23 años. Soy estudiante de la UPC de la carrera de Ingeniería de Software y me encuentro cursando el séptimo ciclo. Cuento con habilidades de programación en C++ y Python, así como aptitudes para el desarrollo en UX y UI. Asimismo, en cuanto a habilidades extracurriculares, he contribuido en proyectos con edición de video y fomentando una actitud colaborativa en el equipo. |
 | ![team member profile photo](assets/img/profiles/ariana_lizarbe.jpg) **Lizarbe Alvarez, Ariana Nickole (u202311704)** | Mi nombre es Ariana Lizarbe, tengo 21 años y me encuentro cursando el octavo ciclo de Ingeniería de Software en la UPC. Me considero una persona responsable y aplicada, siempre estoy dispuesta a aprender nuevos conceptos y tecnologías. Además de ello, trabajo muy bien en equipo, logrando dividir y delegar tareas a mis compañeros de manera eficiente. |
-| ![team member profile photo](assets/img/profiles/loreley_sarmiento.jpg) **Sarmiento Medina, Loreley (u202310005)** | Mi nombre es Loreley Sarmiento, tengo 20 años y actualmente curso la carrera de Ingeniería de Software. Me considero una persona responsable, organizada y con buena disposición para el trabajo en equipo, ya que valoro la comunicación y la colaboración como elementos clave para lograr buenos resultados. Me interesa seguir aprendiendo constantemente y asumir nuevos retos que me permitan fortalecer mis habilidades.En este proyecto, busco participar de manera activa, apoyar a mis compañeros, aportar ideas que contribuyan al desarrollo del equipo y cumplir con las tareas asignadas dentro de los plazos establecidos, con el objetivo de alcanzar un resultado de calidad. |
+| ![team member profile photo](assets/img/profiles/loreley_sarmiento.jpg) **Sarmiento Medina, Loreley (u202310005)** | Mi nombre es Loreley Sarmiento, tengo 20 años y actualmente curso la carrera de Ingeniería de Software. Me considero una persona responsable, organizada y con buena disposición para el trabajo en equipo, ya que valoro la comunicación y la colaboración como elementos clave para lograr buenos resultados. Me interesa seguir aprendiendo constantemente y asumir nuevos retos que me permitan fortalecer mis habilidades. En este proyecto, busco participar de manera activa, apoyar a mis compañeros, aportar ideas que contribuyan al desarrollo del equipo y cumplir con las tareas asignadas dentro de los plazos establecidos, con el objetivo de alcanzar un resultado de calidad. |
 
 ## 1.2. Solution Profile
 
 Edifika es una plataforma tecnológica orientada a centralizar y simplificar la gestión de condominios y edificios residenciales, ofreciendo a administradores y residentes un entorno digital accesible e intuitivo para organizar sus actividades cotidianas. La plataforma contempla funcionalidades para la gestión y seguimiento de pagos y deudas, la reserva de áreas comunes, la publicación de comunicados oficiales y la consulta de información administrativa. De esta manera, busca reducir la dependencia de procesos manuales y herramientas dispersas, facilitando la comunicación, la transparencia y la coordinación entre los miembros de la comunidad residencial.
 
-Como propuesta de innovación, Edifika incorpora tecnologías de Internet de las Cosas (IoT) para conectar determinados procesos digitales con operaciones físicas del edificio. Esta integración contempla el control inteligente de acceso a áreas comunes, la automatización de iluminación y la recopilación de información de dispositivos conectados para su monitoreo. Mediante una arquitectura que combina dispositivos IoT, Edge Computing y Cloud Computing, se busca facilitar la supervisión de espacios compartidos y mejorar la coordinación de las operaciones residenciales. La propuesta de valor de Edifika consiste en integrar la administración digital y la automatización inteligente dentro de un mismo ecosistema tecnológico, proporcionando herramientas que contribuyan a una gestión residencial más organizada, transparente y eficiente.
+Como propuesta de innovación, Edifika incorpora tecnologías de Internet de las Cosas (IoT) para conectar determinados procesos digitales con operaciones físicas del edificio. Esta integración contempla el control inteligente de acceso a áreas comunes, la automatización de iluminación y la recopilación de información de dispositivos conectados para su monitoreo. Mediante una arquitectura que combina dispositivos IoT, Edge Computing y Cloud Computing, se busca facilitar la supervisión de espacios compartidos y mejorar la coordinación de las operaciones residenciales. La propuesta de valor de Edifika consiste en integrar la administración digital y la automatización inteligente dentro de un mismo ecosistema tecnológico, proporcionando herramientas que contribuyan a una gestión residencial más organizada, transparente y eficiente. Asimismo, la prestación del servicio y el tratamiento de información personal, financiera y de accesos físicos se rigen por los **Términos y Condiciones del Servicio** y la **Política de Protección de Datos Personales** (conforme a la Ley N.° 29733), detallados en el [Anexo C](#anexo-c-términos-y-condiciones-del-servicio-y-política-de-protección-de-datos-personales).
 
 ### 1.2.1. Antecedentes y problemática
 
@@ -2992,105 +2993,62 @@ En esta sección se presentan las épicas, user stories y technical stories de E
 
 ## Justificación y Trazabilidad de las Historias de Usuario
 
-La siguiente tabla relaciona cada user story con el user persona que la origina, la necesidad o pain identificado en las entrevistas y su justificación. La columna **Evidencia** indica el respaldo de cada historia: **Directa**, cuando un entrevistado mencionó el problema explícitamente; **Indirecta**, cuando la historia se deriva de un problema mencionado, aunque la solución no fue planteada en las entrevistas; y **Propuesta**, cuando corresponde a una capacidad incorporada por el equipo dentro del alcance IoT de la solución o como requisito habilitante de otras historias.
+La siguiente tabla relaciona las **50 User Stories vigentes (`US01`–`US50`)** con el User Persona o actor que las origina, la necesidad o *pain* identificado en las entrevistas y su justificación. La columna **Evidencia** indica el respaldo de cada historia: **Directa**, cuando un entrevistado mencionó el problema explícitamente; **Indirecta**, cuando la historia se deriva de un problema mencionado en entrevistas o en la User Task Matrix; y **Propuesta**, cuando corresponde a una capacidad incorporada por el equipo dentro del alcance IoT/Edge o como requisito habilitante de la solución.
 
-| Historia de Usuario | User Persona | Necesidad / Pain Identificado | Evidencia | Justificación |
+| Historia de Usuario | Actor / User Persona | Necesidad / Pain Identificado | Evidencia | Justificación |
 |---|---|---|---|---|
-| **US01 – Crear cuenta vinculada a unidad** | Residente | Información de residentes gestionada en Excel y registros manuales. | Directa | César administra 15 edificios con Excel, WhatsApp y procesos manuales. Vincular a cada residente con su unidad centraliza esa información en la plataforma. |
-| **US02 – Registro con correo** | Usuario | Acceso a la plataforma con identidad propia. | Propuesta | Es un requisito habilitante de la solución: sin cuenta no es posible acceder a ninguna función. |
-| **US03 – Inicio de sesión** | Usuario | Acceso seguro a la información personal. | Propuesta | Es un requisito habilitante de la solución: la autenticación permite diferenciar los datos de cada usuario. |
-| **US04 – Verificar información por torre y dpto.** | Administrador | Información de residentes gestionada mediante procesos manuales. | Directa | César administra 15 edificios con Excel, WhatsApp y procesos manuales. Verificar los datos por torre y departamento reduce la dependencia de registros manuales. |
-| **US05 – Actualizar información de usuarios** | Administrador | Dificultad para mantener actualizados los datos de residentes. | Directa | Los administradores usan Excel y registros manuales; poder corregir datos desde la plataforma los mantiene centralizados. |
-| **US06 – Editar perfil** | Residente | Contacto desactualizado de los residentes. | Indirecta | Se deriva de la dificultad para mantener actualizados los datos de residentes: que cada residente edite su perfil reparte esa carga. |
-| **US07 – Registrar edificio y unidades** | Administrador | Gestión de múltiples edificios con herramientas separadas. | Directa | César administra 15 edificios con Excel, WhatsApp y procesos manuales, lo que evidencia la necesidad de centralizar edificios y unidades. |
-| **US08 – Notificaciones de emergencias** | Residente o administrador | Atención lenta de situaciones urgentes. | Indirecta | Los residentes mencionan lentitud en la atención de consultas y la matriz de tareas incluye reportar una avería (prioridad y frustración Altas); los avisos inmediatos buscan acelerar esa atención. |
-| **US09 – Recordatorios de pago** | Residente | Pagos realizados fuera de plazo. | Indirecta | Se deriva del problema de seguimiento de pagos señalado por Alejandro; los recordatorios reducen los pagos tardíos. |
-| **US10 – Recepción de comunicados** | Residente | Información dispersa entre WhatsApp, correos y otros medios. | Directa | Melina señala que la gran cantidad de mensajes en WhatsApp dificulta encontrar información relevante. Un canal oficial de comunicados en la app ordena esa información. |
-| **US11 – Notificaciones de reservas** | Residente | Desorganización en el uso de áreas comunes. | Indirecta | La gestión de reservas es uno de los procesos problemáticos de las entrevistas; las notificaciones evitan depender de avisos informales. |
-| **US12 – Configuración de notificaciones** | Residente | Saturación de mensajes en WhatsApp y correos. | Indirecta | Se deriva de la saturación de mensajes que describe Melina: elegir qué avisos recibir evita sobrecargar al residente. |
-| **US13 – Publicar comunicados oficiales** | Administrador | Información dispersa entre WhatsApp, correos y otros medios. | Directa | Los administradores identificaron dificultades para comunicar información de forma organizada. Una plataforma permitiría centralizar los comunicados oficiales. |
-| **US14 – Visualizar comunicados anteriores** | Residente | Dificultad para encontrar información anterior. | Indirecta | Melina señala que la gran cantidad de mensajes en WhatsApp dificulta encontrar información relevante; un historial de comunicados lo resuelve. |
-| **US15 – Seguimiento de visualización de comunicados** | Administrador | Falta de confirmación sobre si los comunicados fueron recibidos. | Directa | Alejandro señaló la falta de confirmación de la recepción de comunicados; saber quién los leyó responde directamente a esa necesidad. |
-| **US16 – Ver disponibilidad de áreas comunes** | Residente o administrador | Cruces de horarios al reservar áreas comunes. | Directa | Marcelo menciona cruces de horarios al reservar áreas comunes. Ver la disponibilidad antes de reservar previene esos conflictos. |
-| **US17 – Reservar área común** | Residente | Cruces de horarios y conflictos al reservar. | Directa | Marcelo menciona cruces de horarios al reservar áreas comunes. La reserva en la plataforma bloquea los horarios ocupados. |
-| **US18 – Aprobar o rechazar reservas** | Administrador | Desorganización en la gestión de reservas. | Directa | Las entrevistas evidencian que las reservas se realizan mediante procesos manuales que generan conflictos; la aprobación administrativa permite controlarlas. |
-| **US19 – Evitar reservas duplicadas** | Administrador | Cruces de horarios y conflictos al reservar. | Directa | Marcelo menciona cruces de horarios al reservar áreas comunes; el sistema previene las reservas duplicadas. |
-| **US20 – Cancelar reserva** | Residente | Conflictos derivados de cambios en el uso de áreas comunes. | Indirecta | Se deriva de los problemas de gestión manual de reservas: cancelar libera espacios cuando hay cambios. |
-| **US21 – Ver deuda actual** | Residente | Desconocimiento del monto pendiente de mantenimiento. | Directa | La matriz de tareas del residente incluye consultar el monto exacto de la cuota del mes (prioridad Muy Alta). Ver la deuda actual lo resuelve. |
-| **US22 – Registrar pago con comprobante** | Residente | Comprobantes enviados manualmente por WhatsApp o correo. | Directa | Los propietarios envían hoy sus comprobantes por WhatsApp o correo; adjuntarlos en la plataforma centraliza su revisión. |
-| **US23 – Registrar pagos en el sistema** | Administrador | Seguimiento de pagos mediante comprobantes enviados manualmente. | Directa | Alejandro señala la falta de seguimiento eficiente de pagos, lo que justifica centralizar el registro de pagos. |
-| **US24 – Visualizar residentes morosos** | Administrador | Dificultad para controlar los pagos pendientes. | Directa | Alejandro señala la falta de seguimiento eficiente de pagos; la matriz de tareas incluye identificar deudores críticos. Una vista de morosos responde a esa necesidad. |
-| **US25 – Generar reportes financieros** | Administrador | Falta de transparencia en los gastos administrativos. | Directa | Jarol y Marcelo señalan la falta de transparencia en los gastos; la matriz de tareas del administrador marca los reportes financieros mensuales como prioridad Muy Alta. |
-| **US26 – Exportar reportes financieros** | Administrador | Necesidad de compartir información financiera. | Indirecta | Se deriva de la preocupación por la transparencia de los gastos: exportar permite compartir los reportes con la comunidad. |
-| **US27 – Ver resumen de gastos** | Residente | Poca claridad sobre el uso del dinero del edificio. | Directa | Jarol y Marcelo señalan la falta de transparencia en los gastos; el resumen de gastos permite al residente verlos. |
-| **US28 – Consultar pagos pasados** | Residente | Falta de historial digital de pagos. | Directa | Las entrevistas a residentes mencionan la falta de un historial digital de pagos. |
-| **US29 – Publicar mensaje en la comunidad** | Residente | Saturación de mensajes en WhatsApp. | Indirecta | Melina señala que la gran cantidad de mensajes en WhatsApp dificulta encontrar información relevante. Un muro comunitario organiza la conversación entre vecinos. |
-| **US30 – Pagar deuda en línea** | Residente | Pagos y envío de comprobantes manuales. | Indirecta | Se deriva del problema de seguimiento de pagos y del envío manual de comprobantes: pagar en línea confirma el pago al instante. |
-| **US31 – Notificación por reserva (Admin)** | Administrador | Necesidad de conocer oportunamente las solicitudes de reserva. | Indirecta | La gestión de reservas es un proceso problemático en las entrevistas; las notificaciones evitan depender de mensajes informales. |
-| **US32 – Consultar Leyes y Manuales** | Administrador | Información del edificio dispersa. | Propuesta | Se relaciona con la necesidad general de centralizar la gestión del condominio, aunque las entrevistas no mencionan específicamente leyes o manuales. |
-| **US33 – Ver disponibilidad global (Admin)** | Administrador | Desorganización y cruces de horarios en áreas comunes. | Indirecta | Se deriva de los cruces de horarios que menciona Marcelo: una vista global de ocupación permite al administrador anticiparlos. |
-| **US34 – Activar/Desactivar cuentas** | Administrador | Control de quién accede a la información de la comunidad. | Propuesta | Se relaciona con la centralización de la gestión de residentes, aunque la necesidad no fue mencionada explícitamente en las entrevistas. |
-| **US35 – Cancelar reserva (Admin)** | Administrador | Problemas derivados de la gestión manual de reservas. | Indirecta | Anular una reserva permite al administrador corregir situaciones derivadas de cambios, conflictos o restricciones en el uso de áreas comunes. |
-| **US36 – Crear encuestas o votaciones para la comunidad** | Administrador | Participación de los residentes. | Propuesta | Se relaciona con la centralización de la comunicación comunitaria, aunque las entrevistas no mencionan encuestas o votaciones. |
-| **US37 – Moderar mensajes del muro comunitario** | Administrador | Saturación y desorganización de mensajes en WhatsApp. | Directa | Melina señala que la gran cantidad de mensajes en WhatsApp dificulta encontrar información relevante. Un espacio comunitario moderado permite organizar la comunicación. |
-| **US38 – Habilitar o deshabilitar área común** | Administrador | Control de la disponibilidad de áreas comunes. | Indirecta | Los problemas en la gestión y reserva de espacios justifican que el administrador actualice la disponibilidad según las condiciones reales. |
-| **US39 – Configurar reglas de área común** | Administrador | Procesos poco organizados para reservar áreas comunes. | Indirecta | Las entrevistas muestran problemas de organización en las reservas; establecer horarios y reglas regula el uso. |
-| **US40 – Ver historial de uso de áreas comunes** | Administrador | Falta de control y trazabilidad en las reservas. | Indirecta | La gestión manual de reservas dificulta mantener un historial organizado; esta historia centraliza el registro de uso. |
-| **US41 – Visualizar sección Hero de la Landing Page** | Visitante | Entender rápidamente la propuesta de valor. | Propuesta | Requisito de la solución: la landing page presenta Edifika a los prospectos antes de su registro. |
-| **US42 – Navegar entre secciones de la Landing Page** | Visitante | Encontrar información sin esfuerzo. | Propuesta | Requisito de la solución: la navegación de la landing page facilita recorrer sus secciones. |
-| **US43 – Cambiar idioma de la Landing Page** | Visitante internacional | Acceso para visitantes de distintos idiomas. | Propuesta | Requisito de la solución: la landing page soporta español e inglés. |
-| **US44 – Cambiar tema visual (claro/oscuro)** | Visitante | Comodidad visual de lectura. | Propuesta | Requisito de la solución: mejora la experiencia en la landing page. |
-| **US45 – Visualizar sección de funcionalidades** | Visitante | Evaluar si la plataforma se adapta a sus necesidades. | Propuesta | Requisito de la solución: muestra los módulos que resuelven los problemas identificados en las entrevistas. |
-| **US46 – Visualizar sección del equipo** | Visitante | Generar confianza en el equipo detrás del producto. | Propuesta | Requisito de la solución: presenta al equipo a los prospectos. |
-| **US47 – Acceder a la app web desde la Landing Page** | Usuario registrado | Acceso directo a la aplicación. | Propuesta | Requisito de la solución: dirige a los usuarios registrados a la app web desde la landing page. |
-| **US48 – Registrar tarjeta de acceso a áreas comunes** | Administrador | Gestión centralizada del acceso a espacios. | Indirecta | Se relaciona con la gestión de áreas comunes, aunque las entrevistas no identifican explícitamente el uso de tarjetas de acceso. |
-| **US49 – Desactivar acceso a áreas comunes por morosidad** | Sistema | Relación entre pagos pendientes y control de acceso. | Indirecta | Puede relacionarse con el problema de seguimiento de morosidad, pero las entrevistas no establecen que el acceso deba restringirse por falta de pago. |
-| **US50 – Configurar horarios de riego automático** | Administrador | Optimización del mantenimiento de áreas verdes. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Funcionalidad propuesta dentro del alcance del sistema. |
-| **US51 – Riego automático según humedad del suelo** | Sistema | Automatización del mantenimiento de áreas verdes. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. |
-| **US52 – Detección de fugas en tanque de agua** | Administrador | Prevención de pérdidas relacionadas con infraestructura. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. |
-| **US53 – Encendido automático de luces por movimiento** | Sistema | Automatización y control de áreas comunes. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. |
-| **US54 – Otorgar acceso temporal por reserva aprobada** | Residente | Desorganización en la reserva y uso de áreas comunes. | Indirecta | Se relaciona con los problemas de organización de reservas que mencionan Melina, Jarol y Marcelo. Que la reserva aprobada habilite el ingreso es una propuesta del equipo; las entrevistas no hablan de control de acceso automático. |
-| **US55 – Consultar bitácora de accesos** | Administrador | Falta de control y trazabilidad en el uso de áreas comunes. | Indirecta | Se relaciona con la falta de trazabilidad en las reservas (misma necesidad que US40), aunque las entrevistas no mencionan una bitácora de accesos. |
-| **US56 – Apertura remota de acceso** | Administrador | Gestionar varios edificios sin desplazarse. | Indirecta | César administra 15 edificios, por lo que atender un acceso a distancia reduciría traslados. Él no mencionó la apertura remota; es una inferencia del equipo. |
-| **US57 – Configurar reglas de automatización de iluminación** | Administrador | Uso eficiente de la energía en áreas comunes. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Corresponde a una funcionalidad propuesta dentro del alcance IoT del sistema. |
-| **US58 – Encender o apagar luces manualmente (override)** | Residente con una reserva vigente o como administrador | Control manual sobre la iluminación automática. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es el complemento de seguridad de US57: permite actuar cuando la automatización no cubre el caso. |
-| **US59 – Encender área al iniciar una reserva** | Sistema | Que el espacio reservado esté listo al iniciar el uso. | Indirecta | Se apoya en el problema de organización de reservas descrito por los residentes. El encendido automático al iniciar la reserva es una propuesta del equipo. |
-| **US60 – Registrar y consultar luminarias** | Administrador | Inventario actualizado de equipos del edificio. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es soporte técnico de US57–US59, que necesitan saber qué luminarias existen. |
-| **US61 – Visualizar consumo energético por área y periodo** | Administrador | Transparencia y control de los gastos del edificio. | Indirecta | Se relaciona con la escasa transparencia en los gastos que señalan Jarol y Marcelo. Las entrevistas no mencionan el consumo eléctrico por área; es una propuesta del equipo y responde al requisito del curso sobre procesamiento y visualización de datos. |
-| **US62 – Alertar consumo anómalo** | Administrador | Detectar gastos anormales a tiempo. | Indirecta | Misma base que US61 (control de gastos). La detección de desviaciones es una propuesta del equipo. |
-| **US63 – Detectar falla de luminaria** | Administrador | Atención oportuna de averías. | Indirecta | Se relaciona con la tarea "reportar una avería o incidencia" de la matriz del residente (prioridad y frustración Altas). La detección automática de fallas es una propuesta del equipo. |
-| **US64 – Monitorear estado de conexión de dispositivos** | Administrador | Saber qué equipos requieren atención sin revisarlos en sitio. | Indirecta | César administra 15 edificios, lo que justifica ver el estado de los equipos de forma remota. No mencionó dispositivos IoT; es una inferencia del equipo. |
-| **US65 – Consultar lecturas de sensores en tiempo real e históricas** | Administrador | Contar con datos para analizar el uso del edificio. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Responde al requisito del curso de procesar y visualizar información cuantitativa recolectada por dispositivos (4.2.12). |
-| **US66 – Configurar reglas de detección de fugas** | Administrador | Prevenir pérdidas de agua. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Corresponde a una funcionalidad propuesta dentro del alcance IoT del sistema. |
-| **US67 – Cortar automáticamente la bomba ante una fuga** | Sistema | Reducir el daño de una fuga. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Depende de US66 y es una decisión de diseño del equipo. |
-| **US68 – Gestionar alertas de fuga** | Administrador | Seguimiento de incidencias. | Indirecta | Se relaciona con la tarea "reportar una avería o incidencia" de la matriz del residente y con la lentitud de atención de consultas que mencionan los residentes. El flujo de alertas de fuga es propuesta del equipo. |
-| **US69 – Apagar manualmente una bomba de agua** | Administrador | Poder actuar de inmediato ante una emergencia. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es el complemento manual de US67. |
-| **US70 – Detectar falla de bomba por caída de presión** | Administrador | Atender fallas de equipos. | Indirecta | Se relaciona con la tarea de reportar averías (matriz del residente). El diagnóstico por caída de presión es una propuesta del equipo. |
-| **US71 – Leer tarjeta RFID y resolver el acceso** | Residente | Ingresar a áreas comunes sin depender de otra persona. | Indirecta | Se relaciona con la desorganización en el uso de áreas comunes que mencionan los residentes. La tarjeta RFID es una solución propuesta, no una necesidad mencionada. |
-| **US72 – Abrir la cerradura eléctrica y re-bloquearla automáticamente** | Sistema | Seguridad física del acceso. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una decisión técnica que garantiza que la puerta no quede abierta tras un acceso (derivada de US71). |
-| **US73 – Emitir señales sonoras con el buzzer** | Residente | Saber el resultado del acceso rápidamente. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una decisión de usabilidad del equipo sobre el hardware del nodo. |
-| **US74 – Mostrar mensajes de estado en la pantalla OLED** | Residente | Entender por qué se permite o niega un ingreso. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una decisión de usabilidad del equipo sobre el hardware del nodo. |
-| **US75 – Registrar y sincronizar accesos generados sin conexión** | Administrador | No perder la auditoría de accesos. | Indirecta | Se relaciona con la falta de trazabilidad en reservas y accesos (US55). La operación sin internet es una decisión del equipo. |
-| **US76 – Medir la humedad con el sensor de humedad** | Sistema | Disponer de datos confiables del área verde. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Está ligada a US50 y US51 (riego), diferidas por falta de hardware. |
-| **US77 – Medir el nivel de agua con el sensor ultrasónico** | Administrador | Conocer el nivel del tanque sin revisarlo físicamente. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Corresponde a una funcionalidad propuesta; las entrevistas no tratan el tanque de agua. |
-| **US78 – Alertar localmente un nivel crítico** | Administrador | Actuar a tiempo ante un nivel crítico. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Depende de US77 y responde a la prevención de pérdidas de infraestructura. |
-| **US79 – Registrar y autenticar nodos ESP32** | Administrador | Que solo dispositivos autorizados operen. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es un requisito de seguridad de la arquitectura Edge del equipo. |
-| **US80 – Monitorear el estado de los nodos desde el Edge Gateway** | Administrador | Detectar fallas de hardware o de red. | Indirecta | César administra 15 edificios; saber cuándo un nodo deja de responder evita revisiones en sitio. Él no mencionó nodos IoT; es una inferencia del equipo. |
-| **US81 – Sincronizar credenciales, reservas y blacklist desde la nube** | Sistema | Decidir accesos aunque no haya internet. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una decisión de arquitectura del equipo (Edge offline-first, 4.1.1.1). |
-| **US82 – Reenviar telemetría y eventos a la nube** | Sistema | Alimentar la analítica y las alertas. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una capacidad habilitadora de US61–US65. |
-| **US83 – Ejecutar comandos remotos sobre los dispositivos** | Administrador | Atender situaciones a distancia. | Indirecta | Se relaciona con el caso de César (15 edificios). Los comandos remotos son una propuesta del equipo. |
-| **US84 – Mostrar fecha y hora en la pantalla OLED** | Residente | Verificar la hora y su horario de reserva. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una mejora de usabilidad del nodo, derivada de US54. |
-| **US85 – Mantener y sincronizar el reloj del nodo** | Sistema | Permisos por horario y marcas de tiempo confiables. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es un requisito técnico de US54, US84 y US87. |
-| **US86 – Enrolar una tarjeta RFID desde el lector del nodo** | Administrador | Asignar tarjetas sin digitar números de serie. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Complementa US48 y reduce errores de registro; es propuesta del equipo. |
-| **US87 – Restringir el acceso a un área por horario** | Administrador | Regular el uso de áreas comunes por horario. | Indirecta | Se relaciona con los problemas de organización en las reservas y con US39 (reglas y horarios). Aplicarlo al control de acceso es propuesta del equipo. |
-| **US88 – Avisar el fin de una reserva en el punto de acceso** | Residente | Desocupar el espacio a tiempo. | Indirecta | Se relaciona con los conflictos de horarios en las reservas que mencionan los residentes. El aviso en el punto de acceso es propuesta del equipo. |
-| **US89 – Activar el modo mantenimiento en un dispositivo** | Administrador | Mantener los equipos sin falsas alertas. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una necesidad operativa propia de la solución IoT. |
-| **US90 – Acceder a un área con el teléfono móvil** | Residente | Ingresar sin llevar una tarjeta. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es una extensión de US71 propuesta por el equipo. |
-| **US91 – Revocar la credencial móvil de un teléfono** | Residente o administrador | Evitar el uso indebido de un teléfono perdido. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es un requisito de seguridad derivado de US90. |
-| **US92 – Calibrar los sensores de un nodo** | Administrador | Que las lecturas reflejen las condiciones reales. | Propuesta | No existe evidencia directa en las entrevistas que sustente esta necesidad. Es soporte técnico de US77, US78 y US76. |
-| **US93 – Consultar el estado del Edge Gateway sin internet** | Administrador | Operar y diagnosticar el edificio sin internet. | Indirecta | César administra 15 edificios, por lo que poder diagnosticar localmente es útil. Las entrevistas no tratan los cortes de internet; es una decisión de arquitectura del equipo. |
+| **US01 – Registrar residente y vincularlo a su unidad** | Administrador | Información de residentes gestionada en Excel y registros manuales. | Directa | César y Kattya administran 15 edificios con Excel y procesos manuales; vincular cada residente a su unidad centraliza el padrón y aprovisiona su acceso móvil. |
+| **US02 – Inicio de sesión** | Usuario (Admin / Residente) | Acceso seguro y diferenciado por rol. | Propuesta | Requisito habilitante de autenticación mediante JWT que aísla la Web Application (admin) y la Mobile Application (residente/admin). |
+| **US03 – Actualizar información de usuarios** | Administrador | Datos de contacto desactualizados en hojas de cálculo. | Directa | Los administradores requieren mantener actualizado el padrón de residentes sin duplicar planillas. |
+| **US04 – Registrar edificio y unidades** | Administrador | Gestión de múltiples edificios con herramientas separadas. | Directa | César (15 edificios), Kattya (15) y Alejandro (4) necesitan modelar torres y departamentos en una sola plataforma. |
+| **US05 – Activar/Desactivar cuentas** | Administrador | Control de quién conserva acceso a la plataforma del edificio. | Propuesta | Permite revocar el acceso ante mudanzas o cambios de inquilino sin perder el historial financiero. |
+| **US06 – Recibir y consultar comunicados** | Residente | Información oficial dispersa y perdida en grupos de WhatsApp. | Directa | Melina, Jarol y Marcelo señalan saturación en chats grupales que diluye los avisos importantes. |
+| **US07 – Publicar comunicados oficiales** | Administrador | Falta de un canal formal para difundir disposiciones del edificio. | Directa | Los tres administradores entrevistados dependen de WhatsApp y avisos impresos para comunicar novedades. |
+| **US08 – Seguimiento de visualización de comunicados** | Administrador | Falta de confirmación sobre si los residentes leyeron un aviso. | Directa | Alejandro y César señalaron la dificultad de comprobar que todos los residentes tomaron conocimiento de los comunicados. |
+| **US09 – Publicar mensaje en la comunidad** | Residente | Chats vecinales desordenados sin historial estructurado. | Indirecta | Un foro privado del edificio canaliza la convivencia vecinal con historial consultable. |
+| **US10 – Moderar publicaciones del foro** | Administrador | Necesidad de mantener un ambiente respetuoso en la comunidad. | Propuesta | Complementa el foro comunitario permitiendo ocultar publicaciones inapropiadas (diferido a Release 2). |
+| **US11 – Notificaciones de reservas** | Residente / Administrador | Avisos manuales y tardíos sobre cambios en reservas. | Indirecta | Reduce la dependencia de mensajes informales informando confirmaciones y cancelaciones vía notificaciones. |
+| **US12 – Ver disponibilidad de áreas comunes** | Residente / Administrador | Cruces de horarios al reservar áreas comunes. | Directa | Melina y Marcelo señalaron la falta de calendarios en tiempo real y frecuentes empalmes de horarios. |
+| **US13 – Reservar área común** | Residente | Trámite manual y demorado para separar espacios compartidos. | Directa | Las entrevistas y la literatura (Asto-Aguilar et al., 2021) evidencian demoras y conflictos por reservas manuales. |
+| **US14 – Aprobar o rechazar reservas** | Administrador | Control administrativo opcional sobre solicitudes de reserva. | Indirecta | Planteada para edificios con validación previa; en Release 1 se resuelve mediante disponibilidad en tiempo real y pasa a Release 2. |
+| **US15 – Cancelar reserva** | Residente / Administrador | Liberación oportuna de horarios cuando cambian los planes. | Indirecta | Permite liberar franjas reservadas sin intervención manual y evitar espacios bloqueados sin uso. |
+| **US16 – Configurar reglas y estado de área común** | Administrador | Reglas de aforo, horarios y precios gestionadas en documentos sueltos. | Directa | Permite regular el uso de cada área común directamente en el sistema de reservas. |
+| **US17 – Recordatorios de pago** | Residente | Pagos realizados fuera de plazo por olvido. | Indirecta | Derivada del seguimiento de morosidad reportado por administradores y confirmada en validación con residentes (planificada para Release 2). |
+| **US18 – Ver deuda actual** | Residente | Desconocimiento del monto exacto mensual y falta de visibilidad. | Directa | La User Task Matrix del residente marca consultar la cuota mensual con prioridad Muy Alta. |
+| **US19 – Registrar pago con comprobante** | Residente | Envío manual de vouchers por WhatsApp o correo electrónico. | Directa | Melina y Jarol describieron el envío manual de capturas y el riesgo de extravío de comprobantes. |
+| **US20 – Registrar pagos en el sistema** | Administrador | Conciliación manual de depósitos bancarios en Excel. | Directa | Alejandro y César señalaron la conciliación manual de cuotas como una de las tareas más lentas. |
+| **US21 – Visualizar residentes morosos** | Administrador | Dificultad para identificar deudores críticos y controlar morosidad. | Directa | La User Task Matrix del administrador incluye identificar deudores críticos con prioridad Alta. |
+| **US22 – Generar y exportar reportes financieros** | Administrador | Falta de transparencia en gastos y elaboración manual de reportes. | Directa | Jarol y Marcelo reclaman transparencia financiera; la matriz del administrador marca reportes mensuales con prioridad Muy Alta. |
+| **US23 – Consultar pagos pasados** | Residente | Falta de historial digital de pagos y necesidad de archivar recibos físicos. | Directa | Melina guarda copias físicas ante la ausencia de un historial contable accesible en línea. |
+| **US24 – Pagar deuda en línea** | Residente | Pagos presenciales o transferencias interbancarias engorrosas. | Directa | Marcelo y las validaciones con residentes destacan la necesidad de pagar con tarjeta o billeteras digitales (Culqi). |
+| **US25 – Resolver pago en verificación** | Administrador | Revisión y validación ordenada de pagos con comprobante o pendientes. | Indirecta | Evita dobles cobros y asegura que la deuda solo se libere tras confirmación administrativa. |
+| **US26 – Visualizar hero y navegar en la Landing Page** | Visitante | Comprender rápidamente la propuesta de valor antes de adoptar la plataforma. | Propuesta | Canal público de captación y presentación del producto para ambos segmentos objetivo. |
+| **US27 – Visualizar sección de funcionalidades** | Visitante | Evaluar si la solución cubre las necesidades del condominio. | Propuesta | Muestra los módulos administrativos e IoT que resuelven los dolores validados. |
+| **US28 – Acceder a la aplicación desde la Landing Page** | Usuario | Ingreso directo a la aplicación correspondiente según el rol. | Propuesta | Conecta el sitio público con la Web Application y la aplicación móvil. |
+| **US29 – Registrar tarjeta RFID de acceso a áreas comunes** | Administrador | Vulnerabilidad de llaves tradicionales y libretas físicas en portería. | Directa | César, Alejandro, Kattya y Jarol señalaron la inseguridad y lentitud de controles manuales en portería. |
+| **US30 – Desactivar acceso a áreas comunes por morosidad** | Sistema / Administrador | Herramienta efectiva para reducir morosidad en cuotas comunes. | Indirecta | Vincula la morosidad detectada en pagos con el control de acceso a áreas recreativas, validado positivamente por César en 6.3.2. |
+| **US31 – Configurar horarios de riego automático** | Administrador | Programación centralizada de ciclos de riego de jardines. | Directa | Kattya señaló quejas por jardines secos debido a olvidos en el riego manual (programación cloud diferida a Release 2). |
+| **US32 – Riego automático según humedad del suelo** | Sistema | Desperdicio de agua y descuido en el mantenimiento de áreas verdes. | Directa | Kattya, Alejandro, Melina, Jarol y Marcelo respaldaron el riego automatizado según necesidad real del suelo. |
+| **US33 – Otorgar acceso temporal por reserva aprobada** | Residente | Dependencia del administrador o portero para ingresar a un espacio reservado. | Indirecta | Conecta la reserva de un área común con la habilitación automática de la puerta IoT en esa franja horaria. |
+| **US34 – Consultar bitácora de accesos** | Administrador | Pérdida o adulteración de libros de registro en papel. | Directa | César y Kattya exigieron bitácoras digitales auditables de uso exclusivo de la administración. |
+| **US35 – Apertura remota de acceso** | Administrador | Atención de incidencias en múltiples edificios sin desplazarse físicamente. | Indirecta | César y Kattya gestionan 15 edificios cada uno; la apertura remota reduce traslados ante excepciones. |
+| **US36 – Controlar manualmente el riego** | Administrador | Intervención manual ante excepciones climáticas o mantenimiento. | Indirecta | Complemento manual al riego automático (diferido a Release 2). |
+| **US37 – Encendido automático de luces por movimiento** | Sistema | Alto gasto eléctrico por luminarias encendidas sin presencia de personas. | Directa | Todos los entrevistados y Fabian Malvaceda (2021) identificaron desperdicio eléctrico en áreas comunes. |
+| **US38 – Configurar reglas de automatización de iluminación** | Administrador | Personalización avanzada por lux, horarios y prioridad. | Indirecta | Extensión cloud de la iluminación por presencia planificada para Release 2. |
+| **US39 – Encender o apagar luces manualmente (override)** | Administrador / Residente | Control manual temporal en situaciones fuera de regla. | Propuesta | Complemento de seguridad de la automatización lumínica (diferido a Release 2). |
+| **US40 – Encender área al iniciar una reserva** | Sistema | Encontrar el espacio reservado listo al comenzar la franja horaria. | Indirecta | Integración entre reservas y microservicio dedicado de iluminación (diferido a Release 2). |
+| **US41 – Visualizar consumo de energía y agua** | Administrador | Transparencia y seguimiento cuantitativo de recibos de luz y agua comunes. | Directa | Jarol, Marcelo y Alejandro señalaron los costos variables de agua y luz como fuente frecuente de reclamos (medición kWh/caudal en Release 2). |
+| **US42 – Alertar consumo anómalo** | Administrador | Detección temprana de desviaciones o fugas en el consumo común. | Indirecta | Analítica predictiva sobre consumo (diferido a Release 2). |
+| **US43 – Detectar falla de dispositivo** | Administrador | Atención oportuna de sensores o actuadores averiados. | Indirecta | Permite al administrador detectar sensores fuera de rango o sin respuesta sin inspecciones presenciales constantes. |
+| **US44 – Monitorear estado de conexión de dispositivos** | Administrador | Visibilidad centralizada de equipos instalados en varios edificios. | Directa | César, Alejandro y Kattya valoraron un panel exclusivo de supervisión del estado de dispositivos IoT. |
+| **US45 – Leer tarjeta RFID y resolver el acceso** | Residente | Ingreso ágil y seguro a áreas comunes sin trámites en portería. | Indirecta | Materializa en hardware ESP32 + RC522 el control de accesos validado con ambos segmentos. |
+| **US46 – Abrir la cerradura eléctrica y re-bloquearla automáticamente** | Sistema | Seguridad física del acceso evitando puertas dejadas abiertas. | Propuesta | Decisión de seguridad física del nodo de acceso (energización controlada y diseño *fail-safe*). |
+| **US47 – Mostrar el resultado del acceso en el punto de acceso** | Residente | Retroalimentación inmediata sobre por qué se concedió o denegó el ingreso. | Propuesta | Pantalla LCD/OLED, LED RGB y buzzer cumplen el presupuesto de respuesta física definido en 5.1.2. |
+| **US48 – Registrar y sincronizar datos generados sin conexión** | Administrador | Evitar pérdida de auditoría y telemetría ante cortes de internet. | Propuesta | Resiliencia *offline-first* del Edge Gateway con cola de salida SQLite e idempotencia. |
+| **US49 – Registrar y autenticar nodos ESP32** | Administrador | Garantizar que solo dispositivos autorizados operen en el edificio. | Propuesta | Responde a las barreras de autorización y seguridad IoT descritas por Trabelsi et al. (2023). |
+| **US50 – Sincronizar credenciales, reservas, reglas y blacklist desde la nube** | Sistema | Continuidad operativa del edificio sin depender de conectividad constante. | Propuesta | Mantiene el caché local del Edge Gateway alineado con las reglas de negocio de la nube. |
 
-De las 93 historias de usuario, 19 tienen evidencia directa en las entrevistas, 35 se derivan de problemas mencionados y 39 corresponden a capacidades propuestas por el equipo o a requisitos habilitantes. Estas últimas deberán validarse con los usuarios en las siguientes iteraciones del proyecto.
+De las **50 historias de usuario vigentes (`US01`–`US50`)**, **25** cuentan con evidencia directa en las entrevistas, **15** se derivan de forma indirecta de problemas reportados en entrevistas o en la User Task Matrix, y **10** corresponden a requisitos habilitantes o decisiones técnicas de arquitectura IoT/Edge propuestas por el equipo.
 
 ## 3.2. Impact Mapping
 
@@ -3102,101 +3060,105 @@ El Impact Map muestra la relación entre el objetivo de negocio de Edifika y los
 
 En esta sección se presenta el Product Backlog de Edifika como una recopilación ordenada de las historias definidas en 3.1. La estimación se realizó mediante story points basados en la escala de Fibonacci, con el fin de tener una planificación clara y una gestión eficiente del desarrollo.
 
-El backlog contiene la totalidad del alcance vigente del proyecto (82 ítems: 50 User Stories y 32 Technical Stories, 397 story points). El orden sigue dos criterios alineados con Scrum: primero la prioridad MoSCoW (`Must Have`, `Should Have`, `Could Have`) y, dentro de cada prioridad, el **valor entregado al negocio y a los usuarios** —ubicando desde el inicio las historias de la Landing Page requeridas en el Sprint 1 y los flujos core del condominio (gestión residencial, pagos, reservas, comunicados y control de accesos IoT)—, seguidos por las Technical Stories habilitadoras y de seguridad/infraestructura.
+El backlog contiene la totalidad del alcance identificado para el producto (**82 ítems: 50 User Stories y 32 Technical Stories, 397 story points**). El orden sigue dos criterios alineados con Scrum y priorización **MoSCoW**: primero la prioridad (`Must Have`, `Should Have`, `Could Have` para el **Release 1 / MVP** ejecutado en los Sprints 1–3, y `Won't Have (Release 2)` para las capacidades diferidas a la fase de expansión post-MVP) y, dentro de cada prioridad, el **valor entregado al negocio y a los usuarios** —ubicando desde el inicio las historias de la Landing Page y los flujos core del condominio (gestión residencial, pagos, reservas, comunicados y control de accesos IoT)—, seguidos por las Technical Stories habilitadoras y de infraestructura. La columna **Estado / Sprint** concilia el estado real de cada ítem frente a los Sprints 1, 2 y 3.
 
-| Orden | User Story ID | Título | Descripción | Epic ID | Story Points | MoSCoW |
-|-------|--------------|--------|-------------|---------|--------------|--------|
-| 1 | US26 | Visualizar hero y navegar en la Landing Page | Como visitante, quiero ver la propuesta de valor de Edifika y navegar entre secciones para entender rápidamente de qué trata el producto. | EP06 | 2 | Must Have |
-| 2 | US28 | Acceder a la aplicación desde la Landing Page | Como usuario, quiero acceder a la aplicación que corresponde a mi rol directamente desde la landing page. | EP06 | 1 | Must Have |
-| 3 | US04 | Registrar edificio y unidades | Como administrador, quiero configurar la estructura del edificio (torres/unidades). | EP01 | 8 | Must Have |
-| 4 | US01 | Registrar residente y vincularlo a su unidad | Como administrador, quiero registrar a un residente y vincularlo a su unidad para que pueda acceder a la aplicación móvil de su edificio. | EP01 | 5 | Must Have |
-| 5 | US18 | Ver deuda actual | Como residente, quiero saber cuánto debo pagar de mantenimiento. | EP04 | 3 | Must Have |
-| 6 | US24 | Pagar deuda en línea | Como residente, quiero pagar mi deuda con tarjeta de crédito, débito o Yape desde la app. | EP04 | 8 | Must Have |
-| 7 | US19 | Registrar pago con comprobante | Como residente, quiero subir la foto de mi voucher para validar un pago realizado fuera de línea. | EP04 | 5 | Must Have |
-| 8 | US20 | Registrar pagos en el sistema | Como administrador, quiero registrar manualmente los pagos de los residentes para mantener el sistema actualizado. | EP04 | 3 | Must Have |
-| 9 | US21 | Visualizar residentes morosos | Como administrador, quiero ver la lista de deudores. | EP04 | 5 | Must Have |
-| 10 | US25 | Resolver pago en verificación | Como administrador, quiero confirmar o rechazar un pago que quedó en verificación para evitar dobles cobros y liberar la deuda cuando corresponda. | EP04 | 3 | Must Have |
-| 11 | US12 | Ver disponibilidad de áreas comunes | Como residente o administrador, quiero ver qué áreas están libres. | EP03 | 5 | Must Have |
-| 12 | US13 | Reservar área común | Como residente, quiero separar un espacio para uso personal sin cruces de horario. | EP03 | 8 | Must Have |
-| 13 | US14 | Aprobar o rechazar reservas | Como administrador, quiero aprobar o rechazar reservas de áreas comunes para mantener el control sobre su uso. | EP03 | 3 | Must Have |
-| 14 | US16 | Configurar reglas y estado de área común | Como administrador, quiero definir las reglas, horarios y estado de cada área común para regular su uso correctamente. | EP03 | 8 | Must Have |
-| 15 | US07 | Publicar comunicados oficiales | Como administrador, quiero difundir noticias a la comunidad. | EP02 | 3 | Must Have |
-| 16 | US06 | Recibir y consultar comunicados | Como residente, quiero recibir y consultar la información oficial del condominio. | EP02 | 3 | Must Have |
-| 17 | US29 | Registrar tarjeta RFID de acceso a áreas comunes | Como administrador, quiero asignar una tarjeta RFID a cada residente para controlar el ingreso a las áreas comunes del edificio. | EP07 | 5 | Must Have |
-| 18 | US30 | Desactivar acceso a áreas comunes por morosidad | Como sistema, quiero desactivar automáticamente el acceso de un residente moroso a las áreas comunes para asegurar el cumplimiento de pagos, permitiendo que el administrador lo revierta en casos de emergencia. | EP07 | 5 | Must Have |
-| 19 | US33 | Otorgar acceso temporal por reserva aprobada | Como residente, quiero que mi reserva aprobada me habilite automáticamente el ingreso al área común solo durante mi horario, para no depender del administrador para entrar. | EP07 | 5 | Must Have |
-| 20 | US45 | Leer tarjeta RFID y resolver el acceso | Como residente, quiero acercar mi tarjeta RFID al lector de la puerta para ingresar a un área común sin depender de otra persona. | EP10 | 5 | Must Have |
-| 21 | US46 | Abrir la cerradura eléctrica y re-bloquearla automáticamente | Como sistema, quiero energizar la cerradura eléctrica solo el tiempo necesario cuando se concede un acceso, para que la puerta no quede abierta. | EP10 | 5 | Must Have |
-| 22 | US49 | Registrar y autenticar nodos ESP32 | Como administrador, quiero registrar cada ESP32 en el Edge Gateway con sus sensores y actuadores, para que solo los dispositivos autorizados puedan operar. | EP10 | 5 | Must Have |
-| 23 | US48 | Registrar y sincronizar datos generados sin conexión | Como administrador, quiero que los accesos y la telemetría registrados sin internet se sincronicen luego con la nube, para no perder la auditoría ni los datos de consumo. | EP10 | 8 | Must Have |
-| 24 | US50 | Sincronizar credenciales, reservas, reglas y blacklist desde la nube | Como sistema, quiero que el Edge Gateway mantenga una copia local de credenciales, reservas vigentes, blacklist y reglas de iluminación y riego, para operar sin depender de internet. | EP10 | 5 | Must Have |
-| 25 | US03 | Actualizar información de usuarios | Como administrador, quiero editar datos de usuarios para corregir errores. | EP01 | 2 | Must Have |
-| 26 | US05 | Activar/Desactivar cuentas | Como administrador, quiero controlar quién tiene acceso a la app. | EP01 | 3 | Must Have |
-| 27 | US02 | Inicio de sesión | Como usuario, quiero iniciar sesión para acceder a mi información. | EP01 | 2 | Must Have |
-| 28 | TS06 | Configuración base del microservicio Residential Management | Como desarrollador, quiero crear el microservicio de gestión residencial para administrar edificios, unidades y la vinculación de residentes con sus unidades, de forma independiente del microservicio IAM. | EP05 | 5 | Must Have |
-| 29 | TS07 | Configuración base del microservicio Payment con integración Culqi | Como desarrollador, quiero crear el microservicio de pagos para gestionar deudas y pagos del condominio integrándose con Culqi mediante un Saga, garantizando que una deuda nunca se cobre dos veces ni quede en un estado inconsistente. | EP05 | 8 | Must Have |
-| 30 | TS08 | Configuración base del microservicio Reservation | Como desarrollador, quiero crear el microservicio de reservas para gestionar la disponibilidad y el uso de las áreas comunes, garantizando que no existan reservas duplicadas. | EP05 | 5 | Must Have |
-| 31 | TS09 | Configuración base del microservicio Communication | Como desarrollador, quiero crear el microservicio de comunicados para que los administradores publiquen avisos oficiales con trazabilidad de lectura. | EP05 | 5 | Must Have |
-| 32 | TS10 | Configuración base del microservicio Notification con Firebase | Como desarrollador, quiero crear el microservicio de notificaciones integrado con Firebase Cloud Messaging para enviar alertas push ante eventos relevantes del sistema. | EP05 | 5 | Must Have |
-| 33 | TS16 | Configuración base del microservicio IoT Access Management | Como desarrollador, quiero crear el microservicio IoT Access Management para gestionar tarjetas RFID, permisos de acceso por área común, restricciones por morosidad y la auditoría de accesos. | EP05 | 5 | Must Have |
-| 34 | TS23 | Configuración base del Edge Gateway con Python, Flask, Peewee ORM y SQLite | Como desarrollador, quiero crear el servicio Edge Gateway con Python, Flask, Peewee ORM y SQLite con configuración por variables de entorno y endpoint de salud, para tener una base ejecutable en el equipo del edificio. | EP05 | 5 | Must Have |
-| 35 | TS24 | Contrato de mensajes MQTT entre el Edge Gateway y los ESP32 | Como desarrollador, quiero definir y validar el contrato de tópicos y mensajes JSON entre el Edge Gateway y los nodos ESP32, para que firmware y servicio evolucionen sin romperse. | EP05 | 5 | Must Have |
-| 36 | TS25 | Persistencia local con SQLite y cola de salida | Como desarrollador, quiero almacenar localmente credenciales, reglas, lecturas y eventos pendientes en SQLite, para garantizar la operación offline y la entrega confiable a la nube. | EP05 | 5 | Must Have |
-| 37 | TS26 | Firmware base del ESP32 con lectura de sensores y reconexión | Como desarrollador, quiero implementar el firmware base del ESP32 que lea los sensores (RFID, PIR, LDR, ACS712, humedad y flujo), controle los actuadores (cerradura, buzzer, OLED, luminaria y válvula) y mantenga la conexión Wi-Fi y MQTT. | EP05 | 8 | Must Have |
-| 38 | TS31 | Contrato de integración entre el Edge Gateway y el backend | Como desarrollador, quiero un contrato de integración entre el Edge Gateway y el backend con entrega por lotes e idempotencia, para transportar la información de los nodos sin pérdidas ni duplicados. | EP05 | 5 | Must Have |
-| 39 | TS17 | Comunicación con dispositivos ESP32 a través del Edge Gateway | Como desarrollador, quiero que los microservicios IoT se comuniquen con las placas ESP32 a través del Edge Gateway y el broker MQTT, para recibir lecturas de sensores y enviar comandos de actuación (abrir acceso, encender luces, abrir o cerrar válvulas) de forma confiable. | EP05 | 8 | Must Have |
-| 40 | TS21 | Implementación del Edge Gateway con operación sin conexión y sincronización | Como desarrollador, quiero implementar el Edge Gateway que se comunica por MQTT local con los nodos ESP32 y se sincroniza con la nube, para que el condominio siga operando aun sin conexión a internet. | EP05 | 8 | Must Have |
-| 41 | TS22 | Publicación y consumo de eventos de dominio mediante el broker | Como desarrollador, quiero implementar la mensajería de eventos de dominio mediante el broker AMQP/MQTT con consumo idempotente, para integrar los contextos sin acoplarlos. | EP05 | 5 | Must Have |
-| 42 | TS13 | Comunicación entre microservicios mediante REST con manejo de fallos | Como desarrollador, quiero implementar la comunicación síncrona entre microservicios mediante REST con manejo controlado de errores, para los casos en que el servicio que llama necesita la respuesta para continuar. | EP05 | 5 | Must Have |
-| 43 | TS04 | Configuración del API Gateway como punto de entrada centralizado | Como desarrollador, quiero configurar un API Gateway que centralice todas las solicitudes de la Web Application y la Mobile Application hacia los microservicios de Edifika, para gestionar el enrutamiento, la validación de tokens JWT y las políticas de seguridad en un único punto de acceso. | EP05 | 5 | Must Have |
-| 44 | TS05 | Configuración de base de datos independiente por microservicio | Como desarrollador, quiero que cada microservicio de Edifika tenga su propia base de datos, implementada como un schema y una credencial exclusivos dentro de la instancia PostgreSQL, para garantizar el aislamiento de datos y la autonomía de cada dominio. | EP05 | 8 | Must Have |
-| 45 | TS15 | Configuración de CORS en el API Gateway | Como desarrollador, quiero configurar las políticas de CORS en el API Gateway para que la Web Application y la Mobile Application se comuniquen con el backend en desarrollo y producción. | EP05 | 3 | Must Have |
-| 46 | TS01 | Configuración de autenticación y autorización con JWT | Como desarrollador, quiero implementar autenticación y autorización basada en JWT en el microservicio IAM, para que solo los usuarios autorizados (administradores y residentes) accedan a los endpoints protegidos según su rol. | EP05 | 5 | Must Have |
-| 47 | TS02 | Implementación de endpoints de registro e inicio de sesión con validaciones | Como desarrollador, quiero implementar los endpoints de registro e inicio de sesión del microservicio IAM con validaciones estrictas de datos, para garantizar que solo administradores con información válida puedan autorregistrarse. | EP05 | 5 | Must Have |
-| 48 | TS03 | Implementación de endpoints de gestión de usuarios | Como desarrollador, quiero implementar los endpoints CRUD de gestión de usuarios y consulta de roles en el microservicio IAM, para que los administradores puedan consultar, actualizar y desactivar usuarios del sistema. | EP05 | 8 | Must Have |
-| 49 | US27 | Visualizar sección de funcionalidades | Como visitante, quiero ver las funcionalidades principales de Edifika para evaluar si la plataforma se adapta a mis necesidades. | EP06 | 2 | Should Have |
-| 50 | US17 | Recordatorios de pago | Como residente, quiero recibir alertas de mis deudas próximas a vencer. | EP04 | 3 | Should Have |
-| 51 | US23 | Consultar pagos pasados | Como residente, quiero ver mi historial de transacciones. | EP04 | 2 | Should Have |
-| 52 | US15 | Cancelar reserva | Como residente o administrador, quiero cancelar una reserva para liberar el espacio. | EP03 | 3 | Should Have |
-| 53 | US11 | Notificaciones de reservas | Como residente o administrador, quiero recibir avisos sobre las reservas de áreas comunes. | EP03 | 3 | Should Have |
-| 54 | US08 | Seguimiento de visualización de comunicados | Como administrador, quiero saber quién ha visto los comunicados para asegurar su alcance. | EP02 | 5 | Should Have |
-| 55 | US22 | Generar y exportar reportes financieros | Como administrador, quiero generar y descargar el reporte de ingresos, deudas pendientes y morosidad del edificio. | EP04 | 8 | Should Have |
-| 56 | US34 | Consultar bitácora de accesos | Como administrador, quiero consultar la bitácora de intentos de acceso a las áreas comunes para auditar quién ingresó y detectar accesos no autorizados. | EP07 | 3 | Should Have |
-| 57 | US47 | Mostrar el resultado del acceso en el punto de acceso | Como residente, quiero ver en la pantalla OLED y escuchar una señal sonora con el resultado de mi acceso, para saber si puedo pasar y por qué. | EP10 | 3 | Should Have |
-| 58 | US37 | Encendido automático de luces por movimiento | Como sistema, quiero encender automáticamente las luces de áreas comunes al detectar movimiento para mejorar la seguridad y el ahorro energético del edificio. | EP08 | 3 | Should Have |
-| 59 | US38 | Configurar reglas de automatización de iluminación | Como administrador, quiero configurar reglas de iluminación por área común (presencia, umbral de lux, franja horaria, tiempo de apagado y prioridad) para automatizar el uso eficiente de la energía. | EP08 | 5 | Should Have |
-| 60 | US40 | Encender área al iniciar una reserva | Como sistema, quiero encender automáticamente las luces del área reservada al iniciar la reserva, para que el residente encuentre el espacio listo para su uso. | EP08 | 3 | Should Have |
-| 61 | US44 | Monitorear estado de conexión de dispositivos | Como administrador, quiero ver el estado de conexión de todos los dispositivos IoT del edificio, para saber cuáles requieren atención. | EP09 | 5 | Should Have |
-| 62 | US41 | Visualizar consumo de energía y agua | Como administrador, quiero visualizar el consumo de energía (kWh) y agua (litros) por área común y periodo, para identificar dónde se puede reducir el gasto. | EP09 | 8 | Should Have |
-| 63 | US31 | Configurar horarios de riego automático | Como administrador, quiero configurar los horarios y la duración del riego de cada zona verde para optimizar el mantenimiento del edificio. | EP07 | 3 | Should Have |
-| 64 | US32 | Riego automático según humedad del suelo | Como sistema, quiero activar el riego según la humedad del suelo para evitar el desperdicio de agua en las áreas verdes. | EP07 | 5 | Should Have |
-| 65 | TS11 | Configuración base del microservicio Report | Como desarrollador, quiero crear el microservicio de reportes para que los administradores generen y exporten reportes financieros y de consumo del condominio. | EP05 | 8 | Should Have |
-| 66 | TS14 | Documentación de API con Swagger y autenticación JWT | Como desarrollador, quiero integrar Swagger con soporte de autenticación JWT en cada microservicio, para que los endpoints estén documentados y puedan probarse desde una interfaz gráfica. | EP05 | 3 | Should Have |
-| 67 | TS18 | Configuración base del microservicio Smart Lighting & Automation | Como desarrollador, quiero crear el microservicio Smart Lighting & Automation para gestionar luminarias, reglas de automatización y comandos de override de forma independiente de los demás microservicios. | EP05 | 5 | Should Have |
-| 68 | TS19 | Configuración base del microservicio IoT Telemetry & Analytics con TimescaleDB | Como desarrollador, quiero crear el microservicio de telemetría con almacenamiento en TimescaleDB para ingerir lecturas de sensores y resolver consultas analíticas con baja latencia. | EP05 | 8 | Should Have |
-| 69 | TS20 | Configuración base del microservicio Smart Irrigation | Como desarrollador, quiero crear el microservicio Smart Irrigation para gestionar zonas de riego, programaciones, umbrales de humedad y overrides manuales de forma independiente de los demás microservicios. | EP05 | 5 | Should Have |
-| 70 | TS27 | Seguridad de la comunicación del Edge Gateway | Como desarrollador, quiero asegurar la comunicación entre los ESP32, el Edge Gateway y la nube, para evitar accesos o comandos no autorizados. | EP05 | 5 | Should Have |
-| 71 | TS28 | Estandarización de marcas de tiempo y sincronización de reloj | Como desarrollador, quiero que todos los componentes registren las marcas de tiempo en UTC (ISO 8601), las muestren en America/Lima y mantengan el reloj sincronizado, para que los permisos por horario y los eventos sean confiables. | EP05 | 5 | Should Have |
-| 72 | TS29 | Despliegue del Edge Gateway con Docker Compose | Como desarrollador, quiero desplegar el Edge Gateway, el broker MQTT y un backend simulado con Docker Compose, para ejecutar y demostrar la solución con un solo comando. | EP05 | 5 | Should Have |
-| 73 | TS30 | Simulador de nodos ESP32 para pruebas sin hardware | Como desarrollador, quiero un simulador de nodos ESP32 que respete el contrato MQTT, para probar el Edge Gateway sin depender del hardware físico. | EP05 | 3 | Should Have |
-| 74 | TS32 | Pruebas automatizadas del Edge Gateway | Como desarrollador, quiero una suite de pruebas automatizadas del Edge Gateway que no dependa del broker ni de la red, para detectar regresiones antes de cada integración. | EP05 | 5 | Should Have |
-| 75 | US09 | Publicar mensaje en la comunidad | Como residente, quiero escribir en el foro de mi edificio. | EP02 | 3 | Could Have |
-| 76 | US10 | Moderar publicaciones del foro | Como administrador, quiero ocultar publicaciones inapropiadas del foro para mantener un ambiente respetuoso. | EP02 | 3 | Could Have |
-| 77 | US35 | Apertura remota de acceso | Como administrador, quiero abrir remotamente un acceso desde la aplicación web para atender situaciones excepcionales sin desplazarme al lector. | EP07 | 5 | Could Have |
-| 78 | US36 | Controlar manualmente el riego | Como administrador, quiero activar o detener manualmente el riego de una zona para atender situaciones que la programación no contempla. | EP07 | 3 | Could Have |
-| 79 | US39 | Encender o apagar luces manualmente (override) | Como residente con una reserva vigente o como administrador, quiero encender o apagar manualmente las luces de un área por un tiempo determinado, para cubrir situaciones que la automatización no contempla. | EP08 | 5 | Could Have |
-| 80 | US42 | Alertar consumo anómalo | Como administrador, quiero recibir una alerta cuando el consumo de un área se desvíe de su comportamiento habitual, para investigar posibles fallas o usos indebidos. | EP09 | 8 | Could Have |
-| 81 | US43 | Detectar falla de dispositivo | Como administrador, quiero ser notificado cuando un dispositivo no funcione pese a haber recibido una orden, para repararlo oportunamente. | EP09 | 5 | Could Have |
-| 82 | TS12 | Configuración base del microservicio Messaging / Forum | Como desarrollador, quiero crear el microservicio de foro para que los residentes publiquen mensajes en el foro de su edificio con un límite de una publicación diaria. | EP05 | 5 | Could Have |
+| Orden | User Story ID | Título | Descripción | Epic ID | Story Points | MoSCoW | Estado / Sprint |
+|-------|--------------|--------|-------------|---------|--------------|--------|-----------------|
+| 1 | US26 | Visualizar hero y navegar en la Landing Page | Como visitante, quiero ver la propuesta de valor de Edifika y navegar entre secciones para entender rápidamente de qué trata el producto. | EP06 | 2 | Must Have | Done (S1) |
+| 2 | US28 | Acceder a la aplicación desde la Landing Page | Como usuario, quiero acceder a la aplicación que corresponde a mi rol directamente desde la landing page. | EP06 | 1 | Must Have | Done (S1) |
+| 3 | US04 | Registrar edificio y unidades | Como administrador, quiero configurar la estructura del edificio (torres/unidades). | EP01 | 8 | Must Have | Done (S1, S3) |
+| 4 | US01 | Registrar residente y vincularlo a su unidad | Como administrador, quiero registrar a un residente y vincularlo a su unidad para que pueda acceder a la aplicación móvil de su edificio. | EP01 | 5 | Must Have | Done (S1, S3) |
+| 5 | US18 | Ver deuda actual | Como residente, quiero saber cuánto debo pagar de mantenimiento. | EP04 | 3 | Must Have | Done (S1, S3) |
+| 6 | US24 | Pagar deuda en línea | Como residente, quiero pagar mi deuda con tarjeta de crédito, débito o Yape desde la app. | EP04 | 8 | Must Have | Done (S3) |
+| 7 | US19 | Registrar pago con comprobante | Como residente, quiero subir la foto de mi voucher para validar un pago realizado fuera de línea. | EP04 | 5 | Must Have | Done (S3) |
+| 8 | US20 | Registrar pagos en el sistema | Como administrador, quiero registrar manualmente los pagos de los residentes para mantener el sistema actualizado. | EP04 | 3 | Must Have | Done (S1) |
+| 9 | US21 | Visualizar residentes morosos | Como administrador, quiero ver la lista de deudores. | EP04 | 5 | Must Have | Done (S1) |
+| 10 | US25 | Resolver pago en verificación | Como administrador, quiero confirmar o rechazar un pago que quedó en verificación para evitar dobles cobros y liberar la deuda cuando corresponda. | EP04 | 3 | Must Have | Done (S1) |
+| 11 | US12 | Ver disponibilidad de áreas comunes | Como residente o administrador, quiero ver qué áreas están libres. | EP03 | 5 | Must Have | Done (S1) |
+| 12 | US13 | Reservar área común | Como residente, quiero separar un espacio para uso personal sin cruces de horario. | EP03 | 8 | Must Have | Done (S1, S3) |
+| 13 | US14 | Aprobar o rechazar reservas | Como administrador, quiero aprobar o rechazar reservas de áreas comunes para mantener el control sobre su uso. | EP03 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 14 | US16 | Configurar reglas y estado de área común | Como administrador, quiero definir las reglas, horarios y estado de cada área común para regular su uso correctamente. | EP03 | 8 | Must Have | Done (S1) |
+| 15 | US07 | Publicar comunicados oficiales | Como administrador, quiero difundir noticias a la comunidad. | EP02 | 3 | Must Have | Done (S3) |
+| 16 | US06 | Recibir y consultar comunicados | Como residente, quiero recibir y consultar la información oficial del condominio. | EP02 | 3 | Must Have | Done (S3) |
+| 17 | US29 | Registrar tarjeta RFID de acceso a áreas comunes | Como administrador, quiero asignar una tarjeta RFID a cada residente para controlar el ingreso a las áreas comunes del edificio. | EP07 | 5 | Must Have | Done (S1, S2, S3) |
+| 18 | US30 | Desactivar acceso a áreas comunes por morosidad | Como sistema, quiero desactivar automáticamente el acceso de un residente moroso a las áreas comunes para asegurar el cumplimiento de pagos, permitiendo que el administrador lo revierta en casos de emergencia. | EP07 | 5 | Must Have | Done (S1, S2) |
+| 19 | US33 | Otorgar acceso temporal por reserva aprobada | Como residente, quiero que mi reserva aprobada me habilite automáticamente el ingreso al área común solo durante mi horario, para no depender del administrador para entrar. | EP07 | 5 | Must Have | Done (S1, S2) |
+| 20 | US45 | Leer tarjeta RFID y resolver el acceso | Como residente, quiero acercar mi tarjeta RFID al lector de la puerta para ingresar a un área común sin depender de otra persona. | EP10 | 5 | Must Have | Done (S1) |
+| 21 | US46 | Abrir la cerradura eléctrica y re-bloquearla automáticamente | Como sistema, quiero energizar la cerradura eléctrica solo el tiempo necesario cuando se concede un acceso, para que la puerta no quede abierta. | EP10 | 5 | Must Have | Done (S1) |
+| 22 | US49 | Registrar y autenticar nodos ESP32 | Como administrador, quiero registrar cada ESP32 en el Edge Gateway con sus sensores y actuadores, para que solo los dispositivos autorizados puedan operar. | EP10 | 5 | Must Have | Done (S1, S3) |
+| 23 | US48 | Registrar y sincronizar datos generados sin conexión | Como administrador, quiero que los accesos y la telemetría registrados sin internet se sincronicen luego con la nube, para no perder la auditoría ni los datos de consumo. | EP10 | 8 | Must Have | Done (S1) |
+| 24 | US50 | Sincronizar credenciales, reservas, reglas y blacklist desde la nube | Como sistema, quiero que el Edge Gateway mantenga una copia local de credenciales, reservas vigentes, blacklist y reglas de iluminación y riego, para operar sin depender de internet. | EP10 | 5 | Must Have | Done (S1) |
+| 25 | US03 | Actualizar información de usuarios | Como administrador, quiero editar datos de usuarios para corregir errores. | EP01 | 2 | Must Have | Done (S1) |
+| 26 | US05 | Activar/Desactivar cuentas | Como administrador, quiero controlar quién tiene acceso a la app. | EP01 | 3 | Must Have | Done (S3) |
+| 27 | US02 | Inicio de sesión | Como usuario, quiero iniciar sesión para acceder a mi información. | EP01 | 2 | Must Have | Done (S1, S3) |
+| 28 | TS06 | Configuración base del microservicio Residential Management | Como desarrollador, quiero crear el microservicio de gestión residencial para administrar edificios, unidades y la vinculación de residentes con sus unidades, de forma independiente del microservicio IAM. | EP05 | 5 | Must Have | Done (S3) |
+| 29 | TS07 | Configuración base del microservicio Payment con integración Culqi | Como desarrollador, quiero crear el microservicio de pagos para gestionar deudas y pagos del condominio integrándose con Culqi mediante un Saga, garantizando que una deuda nunca se cobre dos veces ni quede en un estado inconsistente. | EP05 | 8 | Must Have | Done (S3) |
+| 30 | TS08 | Configuración base del microservicio Reservation | Como desarrollador, quiero crear el microservicio de reservas para gestionar la disponibilidad y el uso de las áreas comunes, garantizando que no existan reservas duplicadas. | EP05 | 5 | Must Have | Done (S3) |
+| 31 | TS09 | Configuración base del microservicio Communication | Como desarrollador, quiero crear el microservicio de comunicados para que los administradores publiquen avisos oficiales con trazabilidad de lectura. | EP05 | 5 | Must Have | Done (S3) |
+| 32 | TS10 | Configuración base del microservicio Notification con Firebase | Como desarrollador, quiero crear el microservicio de notificaciones integrado con Firebase Cloud Messaging para enviar alertas push ante eventos relevantes del sistema. | EP05 | 5 | Must Have | Done (S3) |
+| 33 | TS16 | Configuración base del microservicio IoT Access Management | Como desarrollador, quiero crear el microservicio IoT Access Management para gestionar tarjetas RFID, permisos de acceso por área común, restricciones por morosidad y la auditoría de accesos. | EP05 | 5 | Must Have | Done (S2) |
+| 34 | TS23 | Configuración base del Edge Gateway con Python, Flask, Peewee ORM y SQLite | Como desarrollador, quiero crear el servicio Edge Gateway con Python, Flask, Peewee ORM y SQLite con configuración por variables de entorno y endpoint de salud, para tener una base ejecutable en el equipo del edificio. | EP05 | 5 | Must Have | Done (S1) |
+| 35 | TS24 | Contrato de mensajes MQTT entre el Edge Gateway y los ESP32 | Como desarrollador, quiero definir y validar el contrato de tópicos y mensajes JSON entre el Edge Gateway y los nodos ESP32, para que firmware y servicio evolucionen sin romperse. | EP05 | 5 | Must Have | Done (S1) |
+| 36 | TS25 | Persistencia local con SQLite y cola de salida | Como desarrollador, quiero almacenar localmente credenciales, reglas, lecturas y eventos pendientes en SQLite, para garantizar la operación offline y la entrega confiable a la nube. | EP05 | 5 | Must Have | Done (S1) |
+| 37 | TS26 | Firmware base del ESP32 con lectura de sensores y reconexión | Como desarrollador, quiero implementar el firmware base del ESP32 que lea los sensores (RFID, PIR, LDR, ACS712, humedad y flujo), controle los actuadores (cerradura, buzzer, OLED, luminaria y válvula) y mantenga la conexión Wi-Fi y MQTT. | EP05 | 8 | Must Have | Done (S2) |
+| 38 | TS31 | Contrato de integración entre el Edge Gateway y el backend | Como desarrollador, quiero un contrato de integración entre el Edge Gateway y el backend con entrega por lotes e idempotencia, para transportar la información de los nodos sin pérdidas ni duplicados. | EP05 | 5 | Must Have | Done (S1) |
+| 39 | TS17 | Comunicación con dispositivos ESP32 a través del Edge Gateway | Como desarrollador, quiero que los microservicios IoT se comuniquen con las placas ESP32 a través del Edge Gateway y el broker MQTT, para recibir lecturas de sensores y enviar comandos de actuación (abrir acceso, encender luces, abrir o cerrar válvulas) de forma confiable. | EP05 | 8 | Must Have | Done (S2) |
+| 40 | TS21 | Implementación del Edge Gateway con operación sin conexión y sincronización | Como desarrollador, quiero implementar el Edge Gateway que se comunica por MQTT local con los nodos ESP32 y se sincroniza con la nube, para que el condominio siga operando aun sin conexión a internet. | EP05 | 8 | Must Have | Done (S1) |
+| 41 | TS22 | Publicación y consumo de eventos de dominio mediante el broker | Como desarrollador, quiero implementar la mensajería de eventos de dominio mediante el broker AMQP/MQTT con consumo idempotente, para integrar los contextos sin acoplarlos. | EP05 | 5 | Must Have | Done (S2) |
+| 42 | TS13 | Comunicación entre microservicios mediante REST con manejo de fallos | Como desarrollador, quiero implementar la comunicación síncrona entre microservicios mediante REST con manejo controlado de errores, para los casos en que el servicio que llama necesita la respuesta para continuar. | EP05 | 5 | Must Have | Done (S3) |
+| 43 | TS04 | Configuración del API Gateway como punto de entrada centralizado | Como desarrollador, quiero configurar un API Gateway que centralice todas las solicitudes de la Web Application y la Mobile Application hacia los microservicios de Edifika, para gestionar el enrutamiento, la validación de tokens JWT y las políticas de seguridad en un único punto de acceso. | EP05 | 5 | Must Have | Done (S3) |
+| 44 | TS05 | Configuración de base de datos independiente por microservicio | Como desarrollador, quiero que cada microservicio de Edifika tenga su propia base de datos, implementada como un schema y una credencial exclusivos dentro de la instancia PostgreSQL, para garantizar el aislamiento de datos y la autonomía de cada dominio. | EP05 | 8 | Must Have | Done (S3) |
+| 45 | TS15 | Configuración de CORS en el API Gateway | Como desarrollador, quiero configurar las políticas de CORS en el API Gateway para que la Web Application y la Mobile Application se comuniquen con el backend en desarrollo y producción. | EP05 | 3 | Must Have | Done (S3) |
+| 46 | TS01 | Configuración de autenticación y autorización con JWT | Como desarrollador, quiero implementar autenticación y autorización basada en JWT en el microservicio IAM, para que solo los usuarios autorizados (administradores y residentes) accedan a los endpoints protegidos según su rol. | EP05 | 5 | Must Have | Done (S3) |
+| 47 | TS02 | Implementación de endpoints de registro e inicio de sesión con validaciones | Como desarrollador, quiero implementar los endpoints de registro e inicio de sesión del microservicio IAM con validaciones estrictas de datos, para garantizar que solo administradores con información válida puedan autorregistrarse. | EP05 | 5 | Must Have | Done (S3) |
+| 48 | TS03 | Implementación de endpoints de gestión de usuarios | Como desarrollador, quiero implementar los endpoints CRUD de gestión de usuarios y consulta de roles en el microservicio IAM, para que los administradores puedan consultar, actualizar y desactivar usuarios del sistema. | EP05 | 8 | Must Have | Done (S3) |
+| 49 | US27 | Visualizar sección de funcionalidades | Como visitante, quiero ver las funcionalidades principales de Edifika para evaluar si la plataforma se adapta a mis necesidades. | EP06 | 2 | Should Have | Done (S1) |
+| 50 | US17 | Recordatorios de pago | Como residente, quiero recibir alertas de mis deudas próximas a vencer. | EP04 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 51 | US23 | Consultar pagos pasados | Como residente, quiero ver mi historial de transacciones. | EP04 | 2 | Should Have | Done (S3) |
+| 52 | US15 | Cancelar reserva | Como residente o administrador, quiero cancelar una reserva para liberar el espacio. | EP03 | 3 | Should Have | Done (S1, S3) |
+| 53 | US11 | Notificaciones de reservas | Como residente o administrador, quiero recibir avisos sobre las reservas de áreas comunes. | EP03 | 3 | Should Have | Done (S3) |
+| 54 | US08 | Seguimiento de visualización de comunicados | Como administrador, quiero saber quién ha visto los comunicados para asegurar su alcance. | EP02 | 5 | Should Have | Done (S3) |
+| 55 | US22 | Generar y exportar reportes financieros | Como administrador, quiero generar y descargar el reporte de ingresos, deudas pendientes y morosidad del edificio. | EP04 | 8 | Should Have | Done (S1) |
+| 56 | US34 | Consultar bitácora de accesos | Como administrador, quiero consultar la bitácora de intentos de acceso a las áreas comunes para auditar quién ingresó y detectar accesos no autorizados. | EP07 | 3 | Should Have | Done (S1, S3) |
+| 57 | US47 | Mostrar el resultado del acceso en el punto de acceso | Como residente, quiero ver en la pantalla OLED y escuchar una señal sonora con el resultado de mi acceso, para saber si puedo pasar y por qué. | EP10 | 3 | Should Have | Done (S2) |
+| 58 | US37 | Encendido automático de luces por movimiento | Como sistema, quiero encender automáticamente las luces de áreas comunes al detectar movimiento para mejorar la seguridad y el ahorro energético del edificio. | EP08 | 3 | Should Have | Done (S3) |
+| 59 | US38 | Configurar reglas de automatización de iluminación | Como administrador, quiero configurar reglas de iluminación por área común (presencia, umbral de lux, franja horaria, tiempo de apagado y prioridad) para automatizar el uso eficiente de la energía. | EP08 | 5 | Won't Have (Release 2) | Diferido (Release 2) |
+| 60 | US40 | Encender área al iniciar una reserva | Como sistema, quiero encender automáticamente las luces del área reservada al iniciar la reserva, para que el residente encuentre el espacio listo para su uso. | EP08 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 61 | US44 | Monitorear estado de conexión de dispositivos | Como administrador, quiero ver el estado de conexión de todos los dispositivos IoT del edificio, para saber cuáles requieren atención. | EP09 | 5 | Should Have | Done (S1, S2, S3) |
+| 62 | US41 | Visualizar consumo de energía y agua | Como administrador, quiero visualizar el consumo de energía (kWh) y agua (litros) por área común y periodo, para identificar dónde se puede reducir el gasto. | EP09 | 8 | Won't Have (Release 2) | Diferido (Release 2) |
+| 63 | US31 | Configurar horarios de riego automático | Como administrador, quiero configurar los horarios y la duración del riego de cada zona verde para optimizar el mantenimiento del edificio. | EP07 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 64 | US32 | Riego automático según humedad del suelo | Como sistema, quiero activar el riego según la humedad del suelo para evitar el desperdicio de agua en las áreas verdes. | EP07 | 5 | Should Have | Done (S3) |
+| 65 | TS11 | Configuración base del microservicio Report | Como desarrollador, quiero crear el microservicio de reportes para que los administradores generen y exporten reportes financieros y de consumo del condominio. | EP05 | 8 | Should Have | Done (S3) |
+| 66 | TS14 | Documentación de API con Swagger y autenticación JWT | Como desarrollador, quiero integrar Swagger con soporte de autenticación JWT en cada microservicio, para que los endpoints estén documentados y puedan probarse desde una interfaz gráfica. | EP05 | 3 | Should Have | Done (S2) |
+| 67 | TS18 | Configuración base del microservicio Smart Lighting & Automation | Como desarrollador, quiero crear el microservicio Smart Lighting & Automation para gestionar luminarias, reglas de automatización y comandos de override de forma independiente de los demás microservicios. | EP05 | 5 | Won't Have (Release 2) | Diferido (Release 2) |
+| 68 | TS19 | Configuración base del microservicio IoT Telemetry & Analytics con TimescaleDB | Como desarrollador, quiero crear el microservicio de telemetría con almacenamiento en TimescaleDB para ingerir lecturas de sensores y resolver consultas analíticas con baja latencia. | EP05 | 8 | Should Have | Done (S2) |
+| 69 | TS20 | Configuración base del microservicio Smart Irrigation | Como desarrollador, quiero crear el microservicio Smart Irrigation para gestionar zonas de riego, programaciones, umbrales de humedad y overrides manuales de forma independiente de los demás microservicios. | EP05 | 5 | Won't Have (Release 2) | Diferido (Release 2) |
+| 70 | TS27 | Seguridad de la comunicación del Edge Gateway | Como desarrollador, quiero asegurar la comunicación entre los ESP32, el Edge Gateway y la nube, para evitar accesos o comandos no autorizados. | EP05 | 5 | Won't Have (Release 2) | Diferido (Release 2) |
+| 71 | TS28 | Estandarización de marcas de tiempo y sincronización de reloj | Como desarrollador, quiero que todos los componentes registren las marcas de tiempo en UTC (ISO 8601), las muestren en America/Lima y mantengan el reloj sincronizado, para que los permisos por horario y los eventos sean confiables. | EP05 | 5 | Should Have | Done (S1) |
+| 72 | TS29 | Despliegue del Edge Gateway con Docker Compose | Como desarrollador, quiero desplegar el Edge Gateway, el broker MQTT y un backend simulado con Docker Compose, para ejecutar y demostrar la solución con un solo comando. | EP05 | 5 | Should Have | Done (S1) |
+| 73 | TS30 | Simulador de nodos ESP32 para pruebas sin hardware | Como desarrollador, quiero un simulador de nodos ESP32 que respete el contrato MQTT, para probar el Edge Gateway sin depender del hardware físico. | EP05 | 3 | Should Have | Done (S1) |
+| 74 | TS32 | Pruebas automatizadas del Edge Gateway | Como desarrollador, quiero una suite de pruebas automatizadas del Edge Gateway que no dependa del broker ni de la red, para detectar regresiones antes de cada integración. | EP05 | 5 | Should Have | Done (S1) |
+| 75 | US09 | Publicar mensaje en la comunidad | Como residente, quiero escribir en el foro de mi edificio. | EP02 | 3 | Could Have | Done (S1, S3) |
+| 76 | US10 | Moderar publicaciones del foro | Como administrador, quiero ocultar publicaciones inapropiadas del foro para mantener un ambiente respetuoso. | EP02 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 77 | US35 | Apertura remota de acceso | Como administrador, quiero abrir remotamente un acceso desde la aplicación web para atender situaciones excepcionales sin desplazarme al lector. | EP07 | 5 | Could Have | Done (S1) |
+| 78 | US36 | Controlar manualmente el riego | Como administrador, quiero activar o detener manualmente el riego de una zona para atender situaciones que la programación no contempla. | EP07 | 3 | Won't Have (Release 2) | Diferido (Release 2) |
+| 79 | US39 | Encender o apagar luces manualmente (override) | Como residente con una reserva vigente o como administrador, quiero encender o apagar manualmente las luces de un área por un tiempo determinado, para cubrir situaciones que la automatización no contempla. | EP08 | 5 | Won't Have (Release 2) | Diferido (Release 2) |
+| 80 | US42 | Alertar consumo anómalo | Como administrador, quiero recibir una alerta cuando el consumo de un área se desvíe de su comportamiento habitual, para investigar posibles fallas o usos indebidos. | EP09 | 8 | Won't Have (Release 2) | Diferido (Release 2) |
+| 81 | US43 | Detectar falla de dispositivo | Como administrador, quiero ser notificado cuando un dispositivo no funcione pese a haber recibido una orden, para repararlo oportunamente. | EP09 | 5 | Could Have | Done (S1, S2) |
+| 82 | TS12 | Configuración base del microservicio Messaging / Forum | Como desarrollador, quiero crear el microservicio de foro para que los residentes publiquen mensajes en el foro de su edificio con un límite de una publicación diaria. | EP05 | 5 | Could Have | Done (S3) |
 
-**Resumen del Product Backlog**
+**Resumen y Conciliación del Product Backlog (Release 1 vs. Release 2)**
 
-| MoSCoW | User Stories | Technical Stories | Total de ítems | Story Points |
-|---|---|---|---|---|
-| Must Have | 27 | 21 | 48 | 244 |
-| Should Have | 16 | 10 | 26 | 116 |
-| Could Have | 7 | 1 | 8 | 37 |
-| **Total** | **50** | **32** | **82** | **397** |
+| MoSCoW | User Stories | Technical Stories | Total de ítems | Story Points | Completados (S1–S3) | Avance |
+|---|---|---|---|---|---|---|
+| Must Have (Release 1) | 26 | 21 | 47 | 241 | 47 (241 SP) | 100 % |
+| Should Have (Release 1) | 11 | 7 | 18 | 79 | 18 (79 SP) | 100 % |
+| Could Have (Release 1) | 3 | 1 | 4 | 18 | 4 (18 SP) | 100 % |
+| **Subtotal Release 1 (MVP comprometido)** | **40** | **29** | **69** | **338** | **69 (338 SP)** | **100 %** |
+| Won't Have (Diferido a Release 2) | 10 | 3 | 13 | 59 | 0 (0 SP) | Diferido |
+| **Total Product Backlog** | **50** | **32** | **82** | **397** | **69 (338 SP)** | **84.1 % ítems / 85.1 % SP** |
+
+**Criterio de conciliación del alcance:** El **100 % del alcance comprometido para el Release 1** (**69 ítems únicos, 338 SP**) quedó implementado e integrado a lo largo de los Sprints 1, 2 y 3 (los 10 microservicios cloud desplegados en Render, el ApiGateway, la Web Application, la Mobile Application en Flutter, la Landing Page, el Edge Gateway y los nodos ESP32 de acceso/presencia y riego automático en Wokwi). Los **13 ítems diferidos al Release 2 (59 SP)** corresponden a capacidades de expansión post-MVP justificadas técnica y operativamente: (i) aprobación manual de reservas (`US14`), dado que en Release 1 el motor de disponibilidad valida y confirma reservas sin solapamientos en tiempo real; (ii) recordatorios automáticos por correo (`US17`) y moderación del foro (`US10`); (iii) microservicios cloud dedicados y overrides avanzados de iluminación y riego (`TS18`, `TS20`, `US31`, `US36`, `US38`, `US39`, `US40`), ya que en Release 1 la iluminación por presencia (`US37`) y el riego por humedad (`US32`) operan en el nivel embebido/Edge reportando telemetría a `IoT Telemetry`; (iv) medición de kWh/caudal y alertas de consumo anómalo (`US41`, `US42`), que requieren sensores de corriente/flujo adicionales; y (v) endurecimiento TLS/autenticación MQTT en producción (`TS27`), priorizado para la fase de piloto en edificio real.
 
 **Análisis de costos y viabilidad económica del despliegue Edge por edificio**
 
@@ -3919,7 +3881,7 @@ El Container Diagram abre la caja de Edifika y muestra los 33 containers de la s
 |---|---|---|---|
 | Presentación | Landing Page | HTML5 / CSS3 / JavaScript | Sitio estático con el modelo de negocio, segmentos objetivo y precios; redirige al Administrator a la web y al residente a la tienda de aplicaciones. |
 | Presentación | Web Application | Angular / TypeScript (SPA) | Solo para administradores: residentes, unidades, deudas, aprobación de pagos, comunicados, reservas, reportes, reglas IoT y dashboards de telemetría. |
-| Presentación | Mobile Application | Flutter / Dart | Solo para residentes:** consulta y pago de deudas, reservas, comunicados, foro y notificaciones push en iOS y Android. Tokeniza la tarjeta directamente con Culqi usando la llave pública. |
+| Presentación | Mobile Application | Flutter / Dart | **Solo para residentes y gestión IoT móvil:** consulta y pago de deudas, reservas, comunicados, foro y notificaciones push en iOS y Android (más registro de tarjetas y adopción de nodos para administradores). Tokeniza la tarjeta directamente con Culqi usando la llave pública. |
 | Entrada | API Gateway | Spring Cloud Gateway / Java | Punto único de entrada: enrutamiento, validación del JWT, políticas CORS, rate limiting y canal SSE de disponibilidad en tiempo real. |
 | Cloud — gestión | IAM / Auth Service | Spring Boot / Spring Data JPA / Java | Autenticación, autorización, roles y emisión de JWT. |
 | Cloud — gestión | Residential Management Service | Spring Boot / Spring Data JPA / Java | Edificios, unidades, residentes y su vínculo con las unidades. |
@@ -4001,7 +3963,7 @@ La infraestructura responde al perfil de carga de cada pieza: los servicios de R
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-En esta sección se detalla el diseño táctico de los doce Bounded Contexts de Edifika, especificando para cada uno sus cuatro capas arquitectónicas (*Domain*, *Interface*, *Application* e *Infrastructure*), su diagrama de componentes C4, sus diagramas de clases UML de la capa de dominio y el diseño relacional o de series de tiempo para su persistencia.
+En esta sección se detalla el diseño táctico de los doce Bounded Contexts de Edifika, especificando para cada uno sus cuatro capas arquitectónicas (*Domain*, *Interface*, *Application* e *Infrastructure*), su diagrama de componentes C4, sus diagramas de clases UML de la capa de dominio y el diseño relacional o de series de tiempo para su persistencia. En la **Interface Layer** de cada servicio se especifican los endpoints RESTful bajo convenciones consistentes: versionado en URI (`/api/v1/`), sustantivos en plural orientados a recursos, uso semántico de verbos HTTP (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), códigos de estado estándar (`200`, `201`, `202`, `204`, `400`, `401`, `403`, `404`, `409`), payloads JSON y autorización basada en JWT (`Authorization: Bearer <token>`) enrutada a través del `ApiGateway`.
 
 ### 4.2.1. Bounded Context: IAM / Auth
 
@@ -4074,7 +4036,21 @@ Representa la sesión de un usuario autenticado. Se firma con **HMAC-SHA256**, t
 
 #### 4.2.1.2. Interface Layer
 
-**AuthenticationController**: registro del administrador e inicio de sesión. **UserController**: consulta, actualización, activación y desactivación de usuarios. **RoleController**: consulta de los roles disponibles. Como *Consumer*: `ResidentAssignedEventConsumer`, suscrito al evento `ResidentAssignedToUnit` de Residential Management para crear la cuenta del residente.
+**AuthenticationController**: registro del administrador e inicio de sesión. **UserController**: consulta, actualización, activación y desactivación de usuarios. **ResidentUsersController**: creación y búsqueda de cuentas de residentes (`OWNER`/`TENANT`). **RolesController**: consulta de los roles disponibles. **InternalUsersController**: consultas internas entre microservicios protegidas por token interno. Como *Consumer*: `ResidentAssignedEventConsumer`, suscrito al evento `ResidentAssignedToUnit` de Residential Management para crear la cuenta del residente.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/authentication/sign-up` | Público | Registra una nueva cuenta de administrador (`ADMIN`). |
+| `POST` | `/api/v1/authentication/sign-in` | Público | Autentica credenciales y emite el token JWT. |
+| `GET` | `/api/v1/users` | ADMIN | Lista todos los usuarios registrados. |
+| `GET` | `/api/v1/users/{id}` | ADMIN / Autenticado | Consulta un usuario por su identificador. |
+| `PUT` | `/api/v1/users/{id}` | ADMIN | Actualiza los datos o el estado de un usuario. |
+| `DELETE` | `/api/v1/users/{id}` | ADMIN | Desactiva o elimina un usuario por su identificador. |
+| `POST` | `/api/v1/users/residents` | ADMIN | Crea una cuenta de residente (`OWNER` o `TENANT`). |
+| `GET` | `/api/v1/users/search` | ADMIN | Busca residentes por `documentNumber` o `name`. |
+| `GET` | `/api/v1/roles` | Autenticado | Lista los roles disponibles (`ADMIN`, `OWNER`, `TENANT`). |
+| `GET` | `/api/v1/authentication/internal/users/email-exists` | Interno | Verifica si un correo electrónico ya se encuentra registrado. |
+| `GET` | `/api/v1/authentication/internal/users/{id}` | Interno | Devuelve datos básicos y roles de un usuario para otros microservicios. |
 
 Los controladores no contienen lógica de negocio: validan el formato de la solicitud y delegan en la Application Layer.
 
@@ -4224,7 +4200,26 @@ Los agregados identificados son:
 
 #### 4.2.2.2. Interface Layer
 
-**BuildingController**: registro y consulta de edificios y de sus unidades, incluida la carga masiva. **UnitController**: consulta y edición de unidades; además expone la consulta de existencia de una unidad que usa Payment antes de generar una deuda. **ResidentUnitController**: vinculación, retiro y consulta de residentes por edificio.
+**ResidentialController**: registro y consulta de edificios, unidades, asignación/traslado de residentes y alta integrada con IAM. **ResidentAccessController**: consultas de residencia del usuario autenticado (`/residents/me`), asignación de residentes a unidades y verificación de existencia de unidades consumida por Payment.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/residential/buildings` | ADMIN | Registra un nuevo edificio o condominio. |
+| `GET` | `/api/v1/residential/buildings` | ADMIN / RESIDENT | Lista todos los edificios registrados. |
+| `GET` | `/api/v1/residential/buildings/{idBuilding}` | ADMIN / RESIDENT | Consulta el detalle de un edificio por ID. |
+| `GET` | `/api/v1/residential/buildings/{idBuilding}/units` | ADMIN / RESIDENT | Lista las unidades pertenecientes a un edificio. |
+| `GET` | `/api/v1/residential/buildings/{idBuilding}/residents` | ADMIN | Lista los residentes asignados a un edificio. |
+| `POST` | `/api/v1/residential/units` | ADMIN | Registra una nueva unidad residencial en un edificio. |
+| `GET` | `/api/v1/residential/units` | ADMIN | Lista todas las unidades registradas. |
+| `GET` | `/api/v1/residential/units/{idUnit}` | ADMIN / Interno | Consulta una unidad por ID (validación usada por Payment). |
+| `PUT` | `/api/v1/residential/units/{idUnit}` | ADMIN | Actualiza los datos de una unidad residencial. |
+| `POST` | `/api/v1/residential/residents` | ADMIN | Registra un residente y lo vincula a su unidad (aprovisionando su usuario en IAM). |
+| `POST` | `/api/v1/residential/residents/assignments` | ADMIN | Asigna un residente existente a una unidad. |
+| `GET` | `/api/v1/residential/residents/me` | RESIDENT | Obtiene el edificio, unidad y tipo de relación del residente autenticado. |
+| `POST` | `/api/v1/residential/user-units` | ADMIN | Crea una asignación directa usuario-unidad. |
+| `GET` | `/api/v1/residential/user-units` | ADMIN | Lista todas las asignaciones usuario-unidad. |
+| `PUT` | `/api/v1/residential/user-units/move` | ADMIN | Traslada un residente de una unidad a otra. |
+| `GET` | `/api/v1/residential/users/{idUser}/active-unit` | ADMIN / Interno | Consulta la unidad activa vinculada a un usuario. |
 
 #### 4.2.2.3. Application Layer
 
@@ -4371,7 +4366,16 @@ La regla central del contexto se resuelve mediante el Domain Service **Availabil
 
 #### 4.2.3.2. Interface Layer
 
-**ReservationController**: solicitud y cancelación de reservas por el residente. **ReservationApprovalController**: aprobación, rechazo y cancelación administrativa. **CommonAreaController**: registro de áreas, reglas, horario y habilitación. **AvailabilityQueryController**: disponibilidad para el residente y vista global para el administrador; expone además el flujo **SSE** con los cambios de disponibilidad en tiempo real.
+**CommonAreaController**: registro y consulta de áreas comunes y sus reglas de uso. **ReservationController**: creación de reservas sin solapamientos, consulta de disponibilidad por fecha y área común, listado global o filtrado por residente y cancelación de reservas.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/common-areas` | ADMIN | Registra una nueva área común con sus reglas y aforo. |
+| `GET` | `/api/v1/common-areas` | ADMIN / RESIDENT | Lista todas las áreas comunes del condominio. |
+| `POST` | `/api/v1/reservations` | RESIDENT | Crea una nueva reserva validando disponibilidad y conflictos (`409 Conflict`). |
+| `GET` | `/api/v1/reservations` | ADMIN / RESIDENT | Lista todas las reservas (ADMIN) o filtradas por `residentId` (RESIDENT). |
+| `GET` | `/api/v1/reservations/availability` | ADMIN / RESIDENT | Consulta la disponibilidad de franjas horarias por `commonAreaId` y `date`. |
+| `POST` | `/api/v1/reservations/{reservationId}/cancelations` | ADMIN / RESIDENT | Registra la cancelación de una reserva y libera la franja horaria. |
 
 #### 4.2.3.3. Application Layer
 
@@ -4521,19 +4525,20 @@ Nunca se almacena el número de tarjeta ni el CVV: la tarjeta se tokeniza en la 
 
 #### 4.2.4.2. Interface Layer
 
-**PaymentController** expone los endpoints del contexto:
+**PaymentController** expone los endpoints del contexto (deudas, pagos en línea vía Culqi o con comprobante, conciliación administrativa e historial):
 
-| Endpoint | Rol | Descripción |
-|---|---|---|
-| `POST /api/v1/payments/debts` | ADMIN | Registra una deuda para una unidad. |
-| `GET /api/v1/payments/debts/unit/{unitId}` | ADMIN / RESIDENT | Consulta las deudas de una unidad. |
-| `POST /api/v1/payments` | RESIDENT | Registra un pago en línea; exige el header `Idempotency-Key`. |
-| `GET /api/v1/payments/user/{userId}` | RESIDENT | Historial de pagos del residente. |
-| `GET /api/v1/payments/pending-review` | ADMIN | Pagos con comprobante o en verificación. |
-| `PUT /api/v1/payments/{id}/confirm` | ADMIN | Confirma un pago. |
-| `PUT /api/v1/payments/{id}/reject` | ADMIN | Rechaza un pago y libera la deuda. |
-
-**DelinquencyController**: listado de residentes morosos con filtros y paginación.
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/payments/debts` | ADMIN | Registra una deuda para una unidad. |
+| `GET` | `/api/v1/payments/debts/{debtId}` | ADMIN / RESIDENT | Consulta una deuda específica por su identificador. |
+| `GET` | `/api/v1/payments/debts/unit/{unitId}` | ADMIN / RESIDENT | Lista las deudas de una unidad (el residente solo consulta su propia unidad). |
+| `POST` | `/api/v1/payments` | OWNER / RESIDENT | Registra un pago en línea (Culqi) o con comprobante; soporta idempotencia. |
+| `GET` | `/api/v1/payments/{paymentId}` | ADMIN / RESIDENT | Consulta el detalle de un pago por ID. |
+| `GET` | `/api/v1/payments/pending-review` | ADMIN | Lista pagos con comprobante o pendientes de verificación. |
+| `PUT` | `/api/v1/payments/{paymentId}/confirm` | ADMIN | Aprueba y confirma un pago pendiente. |
+| `PUT` | `/api/v1/payments/{paymentId}/reject` | ADMIN | Rechaza un pago pendiente y libera la deuda asociada. |
+| `GET` | `/api/v1/payments/user/{userId}` | ADMIN / RESIDENT | Consulta el historial completo de pagos de un residente. |
+| `GET` | `/api/v1/payments/user/{userId}/year/{year}` | ADMIN / RESIDENT | Consulta el historial de pagos de un residente filtrado por año. |
 
 #### 4.2.4.3. Application Layer
 
@@ -4645,7 +4650,17 @@ El agregado principal identificado es:
 
 #### 4.2.5.2. Interface Layer
 
-**NotificationController**: historial y marcado de lectura de las notificaciones del usuario. Como *Consumers*: `PaymentEventConsumer`, `ReservationEventConsumer`, `AnnouncementEventConsumer`, `ForumEventConsumer`, `AccessEventConsumer`, `IrrigationEventConsumer` y `TelemetryAlertEventConsumer`, suscritos al Message & Event Broker.
+**NotificationController**: creación, historial y marcado de lectura de las notificaciones del usuario. **DeviceTokenController**: registro y consulta de tokens de Firebase Cloud Messaging (FCM) por usuario. Como *Consumers*: `PaymentEventConsumer`, `ReservationEventConsumer`, `AnnouncementEventConsumer`, `ForumEventConsumer`, `AccessEventConsumer`, `IrrigationEventConsumer` y `TelemetryAlertEventConsumer`, suscritos al Message & Event Broker.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/device-tokens` | ADMIN / RESIDENT | Registra o actualiza de forma idempotente el token FCM del dispositivo del usuario. |
+| `GET` | `/api/v1/device-tokens/user/{userId}` | ADMIN / Interno | Consulta el token de dispositivo registrado para un usuario. |
+| `GET` | `/api/v1/device-tokens/{id}` | ADMIN | Obtiene un registro de token de dispositivo por ID. |
+| `POST` | `/api/v1/notifications` | ADMIN / Interno | Crea y despacha una notificación hacia el usuario. |
+| `GET` | `/api/v1/notifications/user/{userId}` | ADMIN / RESIDENT | Lista el historial de notificaciones de un usuario. |
+| `GET` | `/api/v1/notifications/{id}` | ADMIN / RESIDENT | Consulta el detalle de una notificación por ID. |
+| `PATCH` | `/api/v1/notifications/{id}/read` | ADMIN / RESIDENT | Marca una notificación como leída. |
 
 #### 4.2.5.3. Application Layer
 
@@ -4754,7 +4769,17 @@ El agregado principal identificado es:
 
 #### 4.2.6.2. Interface Layer
 
-**AnnouncementController**: redacción, publicación y consulta del historial de comunicados. **ReadReceiptController**: registro de lectura y métricas de alcance, con filtro de residentes que no leyeron.
+**CommunicationController**: redacción, publicación, archivado y consulta del historial de comunicados oficiales, así como el registro de confirmaciones de lectura y métricas de alcance.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/announcements` | ADMIN | Crea y publica un nuevo comunicado oficial del edificio. |
+| `GET` | `/api/v1/announcements` | ADMIN / RESIDENT | Lista los comunicados oficiales filtrados por `buildingId`. |
+| `GET` | `/api/v1/announcements/{announcementId}` | ADMIN / RESIDENT | Consulta el detalle de un comunicado por ID. |
+| `POST` | `/api/v1/announcements/{announcementId}/read` | RESIDENT | Registra la confirmación de lectura de un comunicado por usuario. |
+| `GET` | `/api/v1/announcements/reads` | ADMIN / RESIDENT | Lista los comunicados confirmados como leídos por `userId`. |
+| `PUT` | `/api/v1/announcements/{announcementId}/archive` | ADMIN | Archiva un comunicado publicado. |
+| `GET` | `/api/v1/announcements/{announcementId}/metrics` | ADMIN | Consulta métricas de alcance y tasa de lectura del comunicado. |
 
 #### 4.2.6.3. Application Layer
 
@@ -4871,7 +4896,13 @@ Los agregados identificados son:
 
 #### 4.2.7.2. Interface Layer
 
-**PostController**: publicación y consulta de mensajes del foro del edificio. **ModerationController**: ocultamiento de publicaciones por el administrador.
+**PostController**: publicación y consulta paginada de mensajes del foro comunitario del edificio, tomando la identidad del autor y su rol desde el token JWT.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/posts` | ADMIN / RESIDENT | Crea una nueva publicación en el foro comunitario del edificio. |
+| `GET` | `/api/v1/posts` | ADMIN / RESIDENT | Lista las publicaciones del foro con paginación (`page`, `size`). |
+| `GET` | `/api/v1/posts/{id}` | ADMIN / RESIDENT | Consulta el detalle de una publicación por ID. |
 
 #### 4.2.7.3. Application Layer
 
@@ -4958,7 +4989,11 @@ Report es un contexto de análisis y de solo lectura: consolida información de 
 
 #### 4.2.8.2. Interface Layer
 
-**ReportController**: generación del reporte financiero, de morosidad y de consumo por periodo. **ReportExportController**: exportación del reporte en PDF o Excel para compartirlo con la comunidad.
+**FinancialReportController**: generación y consulta del reporte financiero consolidado por edificio (recaudación, deudas pendientes y tasa de morosidad).
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `GET` | `/api/v1/reports/financial/buildings/{buildingId}` | ADMIN | Genera y devuelve el reporte financiero consolidado (ingresos, deudas y morosidad) de un edificio. |
 
 #### 4.2.8.3. Application Layer
 
@@ -5107,7 +5142,48 @@ Copia local de la morosidad publicada por Payment, para decidir accesos sin cons
 
 #### 4.2.9.2. Interface Layer
 
-**AccessCredentialController**: asignación, suspensión, reactivación y reporte de pérdida de tarjetas RFID. **AccessDeviceController**: registro y consulta de lectores. **DoorControlController**: apertura remota por el administrador. **AccessAuditController**: bitácora de accesos con filtros. **EdgeSyncController**: recepción de los intentos registrados por el Edge API y consulta del estado vigente para su caché. Como *Consumers*: `ResidentialEventConsumer`, `ReservationEventConsumer` y `PaymentEventConsumer`.
+**EdgeGatewayController**, **IotDeviceController**, **CardEnrollmentController**, **DiscoveredDeviceController**, **AccessCredentialController**, **DoorReservationController**, **ReservationAuthorizationController**, **DeviceControlController**, **MyAccessController**, **AccessAuditController**, **ResidentStatusController** y **EdgeSyncController** exponen la API RESTful de gestión IoT y control de accesos. Como *Consumers*: eventos AMQP del Edge Gateway (`access.attempt`, `card.enrolled`, `device.discovered`, `command.ack`) y eventos de dominio de Residential Management y Payment.
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/iot/gateways` | ADMIN | Registra un Edge Gateway y emite su API key inicial. |
+| `GET` | `/api/v1/iot/gateways` | ADMIN | Lista los Edge Gateways (filtrable por `buildingId`). |
+| `GET` | `/api/v1/iot/gateways/{id}` | ADMIN | Consulta un Edge Gateway por ID. |
+| `POST` | `/api/v1/iot/gateways/{id}/api-key` | ADMIN | Rota la API key de autenticación de un Edge Gateway. |
+| `POST` | `/api/v1/iot/devices` | ADMIN | Registra un nuevo dispositivo ESP32 en un gateway. |
+| `GET` | `/api/v1/iot/devices` | ADMIN | Lista dispositivos IoT por `gatewayId` o `buildingId`. |
+| `GET` | `/api/v1/iot/devices/{id}` | ADMIN | Obtiene el detalle de un dispositivo IoT por ID. |
+| `PATCH` | `/api/v1/iot/devices/{id}` | ADMIN | Actualiza nombre, ubicación o capacidades de un dispositivo. |
+| `PUT` | `/api/v1/iot/devices/{id}/maintenance` | ADMIN | Activa o finaliza el modo mantenimiento del dispositivo. |
+| `DELETE` | `/api/v1/iot/devices/{id}` | ADMIN | Da de baja un dispositivo (`DECOMMISSIONED`) y lo retira del Edge. |
+| `POST` | `/api/v1/iot/devices/{id}/enrollment` | ADMIN | Coloca el lector en modo registro de tarjetas RFID (60 s). |
+| `GET` | `/api/v1/iot/devices/{id}/enrollment` | ADMIN | Consulta la sesión activa de registro y el UID capturado. |
+| `DELETE` | `/api/v1/iot/devices/{id}/enrollment` | ADMIN | Cancela o cierra el modo registro del lector. |
+| `GET` | `/api/v1/iot/discovered-devices` | ADMIN | Lista nodos ESP32 descubiertos pendientes de adopción. |
+| `POST` | `/api/v1/iot/discovered-devices/{id}/identify` | ADMIN | Envía señal de parpadeo y tono para identificar físicamente la placa. |
+| `POST` | `/api/v1/iot/discovered-devices/{id}/adopt` | ADMIN | Adopta un nodo descubierto creando el dispositivo en su gateway. |
+| `POST` | `/api/v1/iot/discovered-devices/{id}/ignore` | ADMIN | Marca un nodo descubierto como ignorado. |
+| `PUT` | `/api/v1/iot/devices/{id}/led` | RESIDENT (titular) | Envía comando de color al LED RGB del nodo reservado (`202 Accepted`). |
+| `GET` | `/api/v1/iot/device-commands/{commandId}` | ADMIN / RESIDENT | Consulta el estado de ejecución (`PENDING`/`ACKED`/`EXPIRED`) de un comando. |
+| `POST` | `/api/v1/access/credentials` | ADMIN | Registra una tarjeta RFID y la sincroniza hacia el Edge Gateway. |
+| `GET` | `/api/v1/access/credentials` | ADMIN | Lista las credenciales RFID por edificio o usuario. |
+| `PATCH` | `/api/v1/access/credentials/{id}/status` | ADMIN | Activa, suspende o revoca una credencial RFID. |
+| `GET` | `/api/v1/iot/devices/{id}/reservations` | ADMIN / RESIDENT | Consulta franjas de reserva de una puerta IoT. |
+| `POST` | `/api/v1/iot/devices/{id}/reservations` | RESIDENT | Crea una reserva de puerta IoT para el residente. |
+| `GET` | `/api/v1/access/reservations` | ADMIN | Lista reservas de puertas con filtros. |
+| `GET` | `/api/v1/access/reservations/{id}` | ADMIN / RESIDENT | Consulta el detalle de una reserva de puerta. |
+| `DELETE` | `/api/v1/access/reservations/{id}` | ADMIN / RESIDENT | Cancela una reserva de puerta y libera el modo de acceso. |
+| `POST` | `/api/v1/access/reservations/{id}/authorizations` | RESIDENT (titular) | Autoriza a un residente invitado en una reserva de puerta. |
+| `GET` | `/api/v1/access/reservations/{id}/authorizations` | ADMIN / RESIDENT | Lista los invitados autorizados en una reserva. |
+| `DELETE` | `/api/v1/access/reservations/{id}/authorizations/{userId}` | RESIDENT (titular) | Revoca la autorización de un invitado. |
+| `GET` | `/api/v1/access/me/doors` | RESIDENT | Devuelve las puertas asignadas y el estado de acceso del residente. |
+| `GET` | `/api/v1/access/me/credentials` | RESIDENT | Lista las credenciales RFID propias con UID enmascarado (`****B2C3`). |
+| `GET` | `/api/v1/access/me/reservations` | RESIDENT | Lista las reservas de puerta del residente autenticado. |
+| `GET` | `/api/v1/access/me/attempts` | RESIDENT | Consulta el historial propio de intentos de acceso. |
+| `GET` | `/api/v1/access/attempts` | ADMIN | Bitácora global de auditoría de intentos de acceso físico. |
+| `GET` | `/api/v1/access/residents/{userId}/status` | ADMIN / Propio usuario | Consulta el estado de morosidad y deudas vencidas de un residente. |
+| `POST` | `/api/v1/access/residents/{userId}/debt-check` | ADMIN | Fuerza la re-evaluación de morosidad y suspensión automática de tarjetas. |
+| `GET` | `/api/v1/edge/sync` | Edge Gateway (API Key) | Entrega snapshot completo o incremental (`since`) para el caché offline del Edge. |
 
 #### 4.2.9.3. Application Layer
 
@@ -5280,7 +5356,19 @@ La decisión se resuelve mediante el Domain Service **AutomationDecisionService*
 
 #### 4.2.10.2. Interface Layer
 
-**AutomationRuleController**: registro y edición de reglas por el administrador. **LightingOverrideController**: encendido y apagado manual por el residente con reserva vigente o el administrador. **LuminaireController**: registro y consulta de luminarias y su estado. Como *Consumers*: `PresenceEventConsumer` y `ReservationEventConsumer`.
+**AutomationRuleController**: registro y edición de reglas por el administrador. **LightingOverrideController**: encendido y apagado manual por el residente con reserva vigente o el administrador. **LuminaireController**: registro y consulta de luminarias y su estado. Como *Consumers*: `PresenceEventConsumer` y `ReservationEventConsumer`. *(En el Release 1, la iluminación automática por presencia `US37` se ejecuta de forma autónoma en el nodo ESP32 mediante el sensor HC-SR04 y el actuador `DimmableLed`; el contrato RESTful siguiente corresponde al diseño de la capa cloud planificada para el Release 2).*
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/lighting/luminaires` | ADMIN | Registra una luminaria o circuito de iluminación en un área común. |
+| `GET` | `/api/v1/lighting/luminaires` | ADMIN | Lista luminarias y su estado operativo actual por edificio. |
+| `GET` | `/api/v1/lighting/luminaires/{id}` | ADMIN | Consulta el detalle y nivel PWM de una luminaria. |
+| `POST` | `/api/v1/lighting/rules` | ADMIN | Crea una regla de automatización (presencia, umbral de lux, franja horaria y prioridad). |
+| `GET` | `/api/v1/lighting/rules` | ADMIN | Lista las reglas de automatización configuradas. |
+| `PUT` | `/api/v1/lighting/rules/{id}` | ADMIN | Actualiza los parámetros de una regla existente. |
+| `DELETE` | `/api/v1/lighting/rules/{id}` | ADMIN | Elimina una regla de automatización. |
+| `POST` | `/api/v1/lighting/luminaires/{id}/overrides` | ADMIN / RESIDENT (con reserva) | Aplica un override manual temporal sobre la luminaria. |
+| `DELETE` | `/api/v1/lighting/luminaires/{id}/overrides/{overrideId}` | ADMIN / RESIDENT | Finaliza el override manual y devuelve el control a las reglas automáticas. |
 
 #### 4.2.10.3. Application Layer
 
@@ -5454,7 +5542,14 @@ Lectura inmutable de un sensor; se persiste en la hypertable `sensor_readings`.
 
 #### 4.2.11.2. Interface Layer
 
-**TelemetryQueryController**: series históricas de un sensor. **ConsumptionController**: consumo de energía y agua por área y periodo. **AnomalyController**: consulta de anomalías y fallas. **DeviceController**: registro de nodos y panel de estado de conexión. **TelemetryStreamController**: expone, a través del API Gateway, un flujo **Server-Sent Events (SSE)** por el que la Web Application recibe en tiempo real las lecturas de los sensores, los cambios de estado de los dispositivos y las alertas, sin recargar el dashboard. Como *Consumer*: `TelemetryIngestionConsumer`, suscrito por MQTT a las lecturas que el Edge API reenvía al broker.
+**TelemetryDeviceController**: consulta de dispositivos con telemetría, estado de conexión y últimas lecturas por magnitud. **TelemetryReadingController**: series de lecturas crudas o agregadas por intervalo temporal sobre TimescaleDB. **TelemetryAlertController**: consulta de alertas por valores fuera de rango o fallas de sensor. Como *Consumers*: consumidores AMQP idempotentes suscritos a las lecturas y alertas que el Edge Gateway reenvía desde los nodos ESP32 (acceso, presencia y riego).
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `GET` | `/api/v1/telemetry/devices` | ADMIN | Lista los dispositivos con telemetría y su estado de conexión (filtrable por `buildingId`). |
+| `GET` | `/api/v1/telemetry/devices/{deviceCode}/latest` | ADMIN | Obtiene la última lectura registrada de cada magnitud del dispositivo. |
+| `GET` | `/api/v1/telemetry/readings` | ADMIN | Consulta series históricas crudas o agregadas (`deviceCode`, `magnitude`, `bucket`, `from`, `to`). |
+| `GET` | `/api/v1/telemetry/alerts` | ADMIN | Lista las alertas de telemetría (valores fuera de rango o fallas de sensor). |
 
 #### 4.2.11.3. Application Layer
 
@@ -5599,7 +5694,19 @@ La decisión se resuelve mediante el Domain Service **IrrigationDecisionService*
 
 #### 4.2.12.2. Interface Layer
 
-**IrrigationZoneController**: registro, edición y habilitación de zonas y umbrales. **IrrigationScheduleController**: creación, edición y desactivación de programaciones. **IrrigationControlController**: inicio y detención manual del riego. **IrrigationRunController**: historial y estado de las ejecuciones. Como *Consumers*: `SoilMoistureEventConsumer`, suscrito a `SoilMoistureMeasured` de IoT Telemetry & Analytics, e `IrrigationRunReportedConsumer`, que recibe del Edge API la confirmación de apertura y cierre de la válvula.
+**IrrigationZoneController**: registro, edición y habilitación de zonas y umbrales. **IrrigationScheduleController**: creación, edición y desactivación de programaciones. **IrrigationControlController**: inicio y detención manual del riego. **IrrigationRunController**: historial y estado de las ejecuciones. Como *Consumers*: `SoilMoistureEventConsumer`, suscrito a `SoilMoistureMeasured` de IoT Telemetry & Analytics, e `IrrigationRunReportedConsumer`, que recibe del Edge API la confirmación de apertura y cierre de la válvula. *(En el Release 1, el riego automático por humedad del suelo `US32` opera en el nodo ESP32 `riego-0.1.0` en Wokwi reportando `soil_moisture` y `sprinkler` vía MQTT v1 hacia el Edge Gateway e IoT Telemetry; el contrato RESTful siguiente corresponde al microservicio dedicado proyectado para el Release 2).*
+
+| Método HTTP | Endpoint URL | Rol | Descripción |
+|---|---|---|---|
+| `POST` | `/api/v1/irrigation/zones` | ADMIN | Registra una zona de riego con su sensor de humedad y umbral mínimo. |
+| `GET` | `/api/v1/irrigation/zones` | ADMIN | Lista las zonas de riego y su estado por edificio. |
+| `PATCH` | `/api/v1/irrigation/zones/{id}` | ADMIN | Actualiza el umbral de humedad o el estado de habilitación de una zona. |
+| `POST` | `/api/v1/irrigation/zones/{id}/schedules` | ADMIN | Crea una programación horaria de riego para una zona. |
+| `GET` | `/api/v1/irrigation/zones/{id}/schedules` | ADMIN | Lista las programaciones activas de una zona. |
+| `DELETE` | `/api/v1/irrigation/zones/{id}/schedules/{scheduleId}` | ADMIN | Elimina una programación horaria de riego. |
+| `POST` | `/api/v1/irrigation/zones/{id}/runs` | ADMIN | Inicia una ejecución manual de riego sobre la zona. |
+| `GET` | `/api/v1/irrigation/zones/{id}/runs` | ADMIN | Consulta el historial de ejecuciones de riego de una zona. |
+| `PATCH` | `/api/v1/irrigation/runs/{runId}` | ADMIN | Detiene una ejecución de riego en curso. |
 
 #### 4.2.12.3. Application Layer
 
@@ -6299,7 +6406,7 @@ Los siguientes wireframes de baja fidelidad definen la jerarquía visual, la dis
   <img src="assets/img/Lanfunciones.png" alt="Lanfunciones" width="400" />
 </p>
 
-**Para quien**
+**Para quién**
 <p align="center">
   <img src="assets/img/Lanparaqn.png" alt="Lanparaqn" width="400" />
 </p>
@@ -6339,7 +6446,7 @@ Los mock-ups de alta fidelidad aplican el Design System de Edifika (paleta viole
   <img src="assets/img/Lfunciones.png" alt="Lfunciones" width="400" />
 </p>
 
-**Para quien**
+**Para quién**
 <p align="center">
   <img src="assets/img/Lparaqn.png" alt="Lparaqn" width="400" />
 </p>
@@ -8273,7 +8380,7 @@ edge_gateway/
 
 ### 6.1.4. Software Deployment Configuration
 
-Esta sección describe la configuración y los pasos necesarios para realizar el despliegue exitoso de todos los productos digitales desarrollados en Edifika: la **Landing Page** en GitHub Pages, la **Web Application** en Vercel, el **ecosistema de microservicios y API Gateway** mediante contenedores Docker Compose (expuestos públicamente mediante Cloudflare Tunnel / Render), el **Edge Gateway** on-premise con Docker Compose, la **Mobile Application** en Flutter (distribución de pruebas mediante Firebase App Distribution) y el **Firmware del nodo ESP32** (PlatformIO y simulación en Wokwi).
+Esta sección describe la configuración y los pasos necesarios para realizar el despliegue exitoso de todos los productos digitales desarrollados en Edifika: la **Landing Page** en GitHub Pages, la **Web Application** en Render/Vercel, el **ecosistema de microservicios y API Gateway** mediante contenedores Docker (desplegados en Render y replicables en local con Docker Compose), el **Edge Gateway** on-premise con Docker Compose, la **Mobile Application** en Flutter (compilación de APK release) y el **Firmware del nodo ESP32** (arduino-cli / PlatformIO y simulación en Wokwi).
 
 
 
@@ -8605,15 +8712,15 @@ Para el cierre de la solución en TB2, la configuración de despliegue abarca ad
   2. Ejecutar `docker compose -f docker-compose.full.yml up --build -d` para levantar PostgreSQL/TimescaleDB (con una base independiente por microservicio), RabbitMQ, Mosquitto, los diez microservicios, el `ApiGateway` (puerto `8080`) y el `Edge Gateway` (puerto `8000`).
   3. Exponer los puertos del `ApiGateway`, RabbitMQ y Mosquitto mediante **Cloudflare Tunnel** (documentado en `EXPOSICION-CLOUDFLARE.md` del repositorio `Edifika-IoT-Platform`) para que la Web Application, la Mobile Application y los nodos remotos se conecten sobre HTTPS/TLS.
 
-### 3. Mobile Application (Flutter + Firebase App Distribution)
+### 3. Mobile Application (Flutter – APK Android)
 
 - **Repositorio:** `https://github.com/IoT-UPC-202620/Edifika-MobileApp`
-- **Pasos de compilación y distribución:**
+- **Pasos de compilación e instalación:**
   1. Configurar la URL del `ApiGateway` y la llave pública de Culqi en tiempo de compilación mediante `--dart-define`:
      ```bash
      flutter build apk --release --dart-define=API_BASE_URL=<URL_APIGATEWAY>/api/v1 --dart-define=CULQI_PUBLIC_KEY=<LLAVE_PUBLICA>
      ```
-  2. Subir el artefacto APK generado a **Firebase App Distribution** dentro del proyecto Firebase de Edifika y distribuirlo al grupo de testers del equipo para su validación en dispositivos físicos Android.
+  2. Instalar el artefacto APK generado (`build/app/outputs/flutter-apk/app-release.apk`) en dispositivos físicos Android o emulador mediante `flutter install` / `adb install` para su validación contra el backend desplegado.
 
 ### 4. Embedded Application – Firmware ESP32 (PlatformIO / Wokwi)
 
@@ -11490,8 +11597,8 @@ Por esa razón, el Sprint 3 se planificó alrededor de un objetivo concreto: **c
 | Sprint 3 – 2 Review | En la Review del Sprint 2 se presentaron el Edge Gateway integrado con los microservicios IoT Access Management e IoT Telemetry, sus rutas en el `ApiGateway`, el firmware ESP32 con el contrato v1 y los 7 escenarios de punta a punta en verde, con 65 story points completados. A partir de esa revisión, el Product Owner priorizó para el Sprint 3 conectar la Web Application y la aplicación móvil con los microservicios reales, y llevar a esas aplicaciones el registro de tarjetas y de nodos ESP32. |
 | Sprint 3 – 2 Retrospective | **Start**: dar a cada microservicio su propia base PostgreSQL y un perfil `local` con datos de prueba, para que cualquier integrante levante el sistema completo. <br> Probar cada historia contra el ApiGateway y no contra servicios aislados. <br> **Stop**: depender de la fake API (`json-server`) en la Web Application. <br> Duplicar la configuración de rutas y de CORS entre el ApiGateway y los servicios. <br> **Continue**: trabajar con GitFlow, Conventional Commits y versionado semántico. <br> Desarrollar con pruebas automatizadas y revisar los avances en reuniones cortas por Discord. |
 | Sprint 3 Goal | *Nuestro enfoque está en* conectar la Web Application y la aplicación móvil con los microservicios reales a través del ApiGateway. *Creemos que esto brinda* a los administradores la gestión de residentes, tarjetas RFID y nodos ESP32 desde la web y el celular, y a los residentes sus deudas, pagos, reservas y accesos en la aplicación móvil. *Esto se confirmará cuando* un residente registrado desde la Web Application inicie sesión en la aplicación móvil, vea su deuda, sus reservas y sus accesos, y su tarjeta quede reflejada en la bitácora de la web. |
-| Sprint 3 Velocity | 82 |
-| Sum of Story Points | 82 (18 historias. **Nota sobre cierre de integración incremental:** las historias `US01`, `US02`, `US04`, `US09`, `US13`, `US15`, `US18`, `US29`, `US34`, `US44` y `US49` habían tenido incrementos parciales previos en frontend con `json-server` o en la capa IoT/Edge; en el Sprint 3 se cierran de punta a punta conectando la Web Application y la Mobile Application en Flutter con los diez microservicios reales detrás del `ApiGateway`, midiendo con 82 SP la capacidad comprometida de esta iteración). |
+| Sprint 3 Velocity | 170 |
+| Sum of Story Points | 170 (35 historias: 18 historias de integración web/móvil/IoT por 82 SP + 17 historias de cierre, integración de microservicios core, riego en Wokwi y despliegue en Render por 88 SP. **Nota sobre cierre de integración incremental:** las historias `US01`, `US02`, `US04`, `US09`, `US13`, `US15`, `US18`, `US29`, `US34`, `US44` y `US49` habían tenido incrementos parciales previos en frontend con `json-server` o en la capa IoT/Edge, y los servicios base `TS01`–`TS04` y `TS06`–`TS13` contaban con avance progresivo desde entregas anteriores; en el Sprint 3 se cierran de punta a punta conectando la Web Application y la Mobile Application en Flutter con los diez microservicios reales detrás del `ApiGateway` y desplegando los servicios en la nube con Render, consolidando el 100 % del alcance comprometido del Release 1: 69 ítems únicos / 338 SP del Product Backlog). |
 
 El Sprint Goal se redactó en conjunto con la plantilla de Scrum.org. Su versión completa es la siguiente:
 
@@ -11521,7 +11628,7 @@ En esta sección se definen los líderes y colaboradores de cada aspecto conside
 
 #### 6.2.3.3. Sprint Backlog 3
 
-En esta sección se presenta el Sprint Backlog correspondiente al Sprint 3, el cual contiene las historias de usuario e historias técnicas seleccionadas y las tareas definidas por el equipo para alcanzar el Sprint Goal establecido. Las 43 tasks se estimaron entre 4 y 8 horas cada una (264 horas en total) y se descompusieron a partir de los commits de cada repositorio, de modo que cada task corresponde a trabajo versionado en GitHub (sección 6.2.3.4).
+En esta sección se presenta el Sprint Backlog correspondiente al Sprint 3, el cual contiene las **35 historias** (User Stories y Technical Stories) seleccionadas y las **60 tasks** definidas por el equipo para alcanzar el Sprint Goal y cerrar el alcance comprometido del Release 1. Todas las tasks se estimaron entre 4 y 8 horas cada una (**346 horas en total**, equivalente a ~9 horas semanales por integrante durante las ~5.5 semanas del Sprint 3) y se corresponden directamente con el trabajo versionado en GitHub (sección 6.2.3.4) y el despliegue en la nube (sección 6.2.3.8).
 
 <p align="center">
   <img src="assets/img/sprint3.jpeg" alt="Tablero del Sprint 3 en Trello" width="900" />
@@ -11926,6 +12033,176 @@ Enlace público del Board en Trello: [https://trello.com/b/E4Qydiov/sprint-3](ht
     <td>Autor y rol de la publicación tomados del token, con avatar de iniciales en la web y el móvil</td>
     <td>6</td>
     <td>Ortiz Cardenas, Johanna Antuanete / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS01</td>
+    <td>Configuración de autenticación y autorización con JWT</td>
+    <td>T-44</td>
+    <td>Seguridad JWT y control por roles en IAM</td>
+    <td>Validación de tokens JWT firmados, expiración configurable y separación de permisos por rol (<code>ADMIN</code>, <code>OWNER</code>, <code>TENANT</code>) en IAM y en el resto de servicios</td>
+    <td>6</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Collantes Carrillo, Diego Mateo</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS02</td>
+    <td>Implementación de endpoints de registro e inicio de sesión con validaciones</td>
+    <td>T-45</td>
+    <td>Cierre de endpoints sign-up y sign-in</td>
+    <td>Consolidación y despliegue de <code>POST /api/v1/authentication/sign-up</code> y <code>POST /api/v1/authentication/sign-in</code> con validaciones y despliegue en Render</td>
+    <td>4</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS03</td>
+    <td>Implementación de endpoints de gestión de usuarios</td>
+    <td>T-46</td>
+    <td>Endpoints CRUD de usuarios y roles en IAM</td>
+    <td>Consolidación de <code>GET/PUT/DELETE /api/v1/users</code>, <code>GET /api/v1/roles</code> y consultas internas <code>/authentication/internal/users/**</code></td>
+    <td>6</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Collantes Carrillo, Diego Mateo</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS04</td>
+    <td>Configuración del API Gateway como punto de entrada centralizado</td>
+    <td>T-47</td>
+    <td>Enrutamiento centralizado y despliegue del ApiGateway</td>
+    <td>Configuración de rutas hacia los diez microservicios mediante variables de entorno y despliegue del contenedor <code>edifika-api-gateway</code> en Render</td>
+    <td>6</td>
+    <td>Collantes Carrillo, Diego Mateo / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS06</td>
+    <td>Configuración base del microservicio Residential Management</td>
+    <td>T-48</td>
+    <td>Empaquetado y despliegue de Residential Management</td>
+    <td>Cierre de endpoints de edificios, unidades y asignaciones (<code>ResidentialController</code> y <code>ResidentAccessController</code>) y despliegue de <code>edifika-residential</code> en Render</td>
+    <td>4</td>
+    <td>Collantes Carrillo, Diego Mateo / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS07</td>
+    <td>Configuración base del microservicio Payment con integración Culqi</td>
+    <td>T-49</td>
+    <td>Empaquetado y despliegue de Payment con Culqi</td>
+    <td>Consolidación del flujo de deudas, pagos con Culqi y variables de entorno, y despliegue del servicio Docker <code>edifika-payment</code> en Render</td>
+    <td>6</td>
+    <td>Sarmiento Medina, Loreley / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS08</td>
+    <td>Configuración base del microservicio Reservation</td>
+    <td>T-50</td>
+    <td>Empaquetado y despliegue de Reservation</td>
+    <td>Corrección de compilación con Lombok, cierre de endpoints de áreas comunes/disponibilidad/reservas y despliegue de <code>edifika-reservation</code> en Render</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS09</td>
+    <td>Configuración base del microservicio Communication</td>
+    <td>T-51</td>
+    <td>Empaquetado y despliegue de Communications</td>
+    <td>Cierre de endpoints de comunicados, lecturas, archivado y métricas, y despliegue del servicio <code>edifika-communications</code> en Render</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS10</td>
+    <td>Configuración base del microservicio Notification con Firebase</td>
+    <td>T-52</td>
+    <td>Cierre y empaquetado de Notification con FCM</td>
+    <td>Cierre de <code>DeviceTokenController</code> y <code>NotificationController</code> con configuración por variables de entorno para credenciales de Firebase y Docker</td>
+    <td>4</td>
+    <td>Acuña Corahua, Jonatan Ariel / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS11</td>
+    <td>Configuración base del microservicio Report</td>
+    <td>T-53</td>
+    <td>Cierre y empaquetado de Report financiero</td>
+    <td>Consolidación de <code>GET /api/v1/reports/financial/buildings/{buildingId}</code> conectado al ApiGateway y empaquetado Docker en el stack completo</td>
+    <td>4</td>
+    <td>Sarmiento Medina, Loreley / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS12</td>
+    <td>Configuración base del microservicio Messaging / Forum</td>
+    <td>T-54</td>
+    <td>Empaquetado y despliegue de Forum en Render</td>
+    <td>Cierre de <code>PostController</code> paginado con autor y rol desde JWT y despliegue del contenedor <code>edifika-forum</code> en Render</td>
+    <td>4</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Lizarbe Alvarez, Ariana Nickole</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>TS13</td>
+    <td>Comunicación entre microservicios mediante REST con manejo de fallos</td>
+    <td>T-55</td>
+    <td>Integración REST inter-servicios con manejo de errores</td>
+    <td>Comunicación síncrona configurada por entorno entre Residential↔IAM (<code>APP_INTERNAL_TOKEN</code>), Payment→Residential (<code>UNITS_SERVICE_URL</code>), Report→ApiGateway y Access→Residential/Payment</td>
+    <td>6</td>
+    <td>Ortiz Cardenas, Johanna Antuanete / Acuña Corahua, Jonatan Ariel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>US05</td>
+    <td>Activar/Desactivar cuentas</td>
+    <td>T-56</td>
+    <td>Gestión de estado de cuentas de residentes</td>
+    <td>Integración de la actualización/desactivación de usuarios en IAM (<code>PUT/DELETE /api/v1/users/{id}</code>) desde la gestión de residentes de la Web Application</td>
+    <td>4</td>
+    <td>Collantes Carrillo, Diego Mateo / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>US07</td>
+    <td>Publicar comunicados oficiales</td>
+    <td>T-57</td>
+    <td>Publicación y archivado de comunicados del administrador</td>
+    <td>Integración de <code>POST /api/v1/announcements</code> y <code>PUT /api/v1/announcements/{id}/archive</code> entre el Muro de la Comunidad web y el servicio Communications</td>
+    <td>4</td>
+    <td>Collantes Carrillo, Diego Mateo / Perez Tuesta, Gabriel</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>US11</td>
+    <td>Notificaciones de reservas</td>
+    <td>T-58</td>
+    <td>Notificaciones de avisos y reservas en el móvil</td>
+    <td>Integración de <code>GET /api/v1/notifications/user/{userId}</code> y <code>PATCH /api/v1/notifications/{id}/read</code> en la vista de notificaciones de la aplicación móvil</td>
+    <td>4</td>
+    <td>Lizarbe Alvarez, Ariana Nickole / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>US19</td>
+    <td>Registrar pago con comprobante</td>
+    <td>T-59</td>
+    <td>Flujo de pagos con comprobante y conciliación</td>
+    <td>Integración de los endpoints de pago pendiente (<code>/pending-review</code>, <code>/confirm</code>, <code>/reject</code>) en el microservicio Payment y verificación en la vista Finanzas</td>
+    <td>6</td>
+    <td>Sarmiento Medina, Loreley / Ortiz Cardenas, Johanna Antuanete</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+    <td>US32</td>
+    <td>Riego automático según humedad del suelo</td>
+    <td>T-60</td>
+    <td>Nodo embebido de riego automático en Wokwi</td>
+    <td>Implementación del firmware <code>riego-0.1.0</code> (ModestIoT) para dos zonas verdes con umbral de 35 % de humedad y telemetría <code>soil_moisture</code>/<code>sprinkler</code> vía MQTT v1 hacia Edge Gateway e IoT Telemetry</td>
+    <td>6</td>
+    <td>Acuña Corahua, Jonatan Ariel / Landa Ortiz, Sergio Javier</td>
     <td>Done</td>
   </tr>
 </table>
@@ -12719,7 +12996,7 @@ Tras iniciar sesión como administrador, se muestra el Dashboard Overview con la
 
 ![Deployment Evidence](assets/img/deploy2.jpeg)
 
-Módulo SmartIOT desplegado: resumen del edificio con iluminaria, riego automático y control de accesos, croquis del edificio y telemetría.
+Módulo SmartIOT desplegado: resumen del edificio con iluminación, riego automático y control de accesos, croquis del edificio y telemetría.
 
 ![Deployment Evidence](assets/img/deploy1.jpeg)
 
@@ -12727,7 +13004,7 @@ Módulo SmartIOT desplegado: resumen del edificio con iluminaria, riego automát
 
 **4. Mobile Application**
 
-La aplicación móvil recibe la URL del ApiGateway y la llave pública de Culqi como variables de compilación (`--dart-define`), de modo que el mismo código apunta al entorno local, al túnel o a la nube sin cambios en los repositorios, y permite generar el APK de distribución para pruebas en dispositivos físicos mediante Firebase App Distribution:
+La aplicación móvil recibe la URL del ApiGateway y la llave pública de Culqi como variables de compilación (`--dart-define`), de modo que el mismo código apunta al entorno local o a la nube (Render) sin cambios en los repositorios, permitiendo generar el APK release para instalación y validación en dispositivos físicos Android:
 
 ```bash
 flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8080/api/v1 --dart-define=CULQI_PUBLIC_KEY=<llave-publica>
@@ -12757,31 +13034,40 @@ arduino-cli upload  -b esp32:esp32:esp32 -p <puerto> .
 
 ---
 
-**7. Despliegue en la nube**
+**7. Despliegue persistente en la nube (Render) y exposición Edge con Cloudflare Tunnel**
 
-El backend se publica en internet con **Cloudflare Tunnel**. Se levanta el stack completo de la plataforma con Docker Compose y se crean túneles de Cloudflare para el API Gateway, la consola de RabbitMQ y el broker MQTT.
+Para el cierre del Sprint 3, los microservicios cloud, el `ApiGateway` y la Web Application se desplegaron de forma persistente en **Render** como servicios Docker independientes en la región **Oregon**, eliminando la dependencia de URLs efímeras para el consumo de las APIs desde la web y el móvil.
 
-Los túneles se crearon como *quick tunnels* de Cloudflare (`cloudflared tunnel --url <servicio local>`), que no requieren un dominio propio. Por una limitación técnica de este modo, Cloudflare asigna un subdominio aleatorio de `trycloudflare.com` cada vez que se inicia el túnel, por lo que las URLs públicas varían en cada despliegue: al volver a levantar el stack, se generan direcciones nuevas y se actualizan en la configuración de la Web Application (`serverBaseUrl`) y de la aplicación móvil (`API_BASE_URL`). Las direcciones que se muestran a continuación corresponden a la sesión de despliegue del 15/11/2026; mantener una URL fija requeriría un túnel con nombre asociado a un dominio administrado en Cloudflare.
+![Servicios de Edifika desplegados en Render](assets/tabla-de-servicios.jpeg)
 
-Arranque de los microservicios: cada servicio inicia Spring Boot y se conecta a su base de datos en PostgreSQL.
+| Servicio en Render | Repositorio origen | Runtime | Región | Estado |
+|---|---|---|---|---|
+| `edifika-api-gateway` | `IoT-UPC-202620/Edifika-ApiGateway` | Docker | Oregon | Deployed |
+| `edifika-iam` | `IoT-UPC-202620/Edifika-Microservice-IAM` | Docker | Oregon | Deployed |
+| `edifika-residential` | `IoT-UPC-202620/Edifika-Microservice-Residential-Managemen` | Docker | Oregon | Deployed |
+| `edifika-reservation` | `IoT-UPC-202620/Edifika-Microservice-Reservation` | Docker | Oregon | Deployed |
+| `edifika-payment` | `IoT-UPC-202620/Edifika-Microservice-Payment` | Docker | Oregon | Deployed |
+| `edifika-communications` | `IoT-UPC-202620/Edifika-Microservice-Communications` | Docker | Oregon | Deployed |
+| `edifika-forum` | `IoT-UPC-202620/Edifika-Microservice-Forum` | Docker | Oregon | Deployed |
+| `edifika-iot-access` | `IoT-UPC-202620/Edifika-Microservice-IoT-Access-Management` | Docker | Oregon | Deployed |
+| `edifika-iot-telemetry` | `IoT-UPC-202620/Edifika-Microservice-IoT-Telemetry` | Docker | Oregon | Deployed |
+| `edifika-web` | `IoT-UPC-202620/FrontEnd` | Docker | Oregon | Deployed |
+
+Complementariamente, para la demostración del frente on-premise (Edge Gateway local, broker Mosquitto MQTT y consola de RabbitMQ junto con los contenedores `notification` y `report` del stack Docker Compose), el equipo mantiene documentada la exposición remota sobre HTTPS mediante **Cloudflare Tunnel** (`EXPOSICION-CLOUDFLARE.md`, commit `af3f028`), cuyas capturas de operación y registro de túneles se evidencian a continuación:
+
+Arranque del stack local de microservicios y verificación de conexiones a PostgreSQL y Mosquitto:
 
 ![Deployment Evidence](assets/img/deployment/logs1.jpeg)
 
 ![Deployment Evidence](assets/img/deployment/logs2.jpeg)
 
-Servicios en ejecución: los microservicios inician Tomcat en sus puertos, el ApiGateway arranca y Mosquitto acepta conexiones en el puerto 1883.
-
 ![Deployment Evidence](assets/img/deployment/logs3.jpeg)
 
-Túnel del API Gateway: el túnel apunta a `http://localhost:8080`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
+Túneles de exposición remota para API Gateway (entorno demo local), consola de RabbitMQ y broker MQTT:
 
 ![Deployment Evidence](assets/img/deployment/apigateway-tunnel.jpeg)
 
-Túnel de la consola de RabbitMQ: el túnel apunta a `http://localhost:15672`, las verificaciones de conectividad pasan y queda registrado en Cloudflare con su URL pública de `trycloudflare.com`.
-
 ![Deployment Evidence](assets/img/deployment/rabbitmq-tunnel.jpeg)
-
-Túnel del broker MQTT: Cloudflare genera la URL pública `https://stage-phil-divorce-pittsburgh.trycloudflare.com`, que expone el puerto 1883 de Mosquitto, y el túnel queda registrado.
 
 ![Deployment Evidence](assets/img/deployment/mosquito-tunnel.jpeg)
 
@@ -13285,15 +13571,15 @@ Duración: 00:01:45
 - **Alcance, arquitectura y diseño táctico.** El producto quedó estructurado en 12 Bounded Contexts con trazabilidad directa desde las historias de usuario hasta los microservicios. Aislar cada contexto en su propia base de datos PostgreSQL (para datos transaccionales) y TimescaleDB (para series de tiempo de telemetría) evita degradación en dashboards y mantiene desacopladas las reglas de negocio entre facturación, reservas y control de accesos. La comunicación basada en eventos entre `Payment`, `Reservation` e `IoT Access Management` (por ejemplo, la suspensión automática por morosidad mediante `ResidentMarkedDelinquent`) resolvió las dependencias sin duplicar lógica.
 - **Plataforma IoT, Edge Gateway y Firmware ESP32.** A lo largo de los Sprints 1, 2 y 3, el frente IoT evolucionó de un prototipo con backend simulado (188 pruebas) a una plataforma integrada de punta a punta: el Edge Gateway creció a 276 pruebas automatizadas, sincroniza credenciales, nodos y reservas con RabbitMQ y Mosquitto, entrega eventos de acceso a la nube en ~0.5 s (meta: 6 s o menos) y recupera accesos offline sin duplicados. En el Sprint 3 y el cierre final se incorporaron el modo registro de tarjetas RFID desde lector físico, el descubrimiento y adopción de nodos nuevos mediante identidad MAC, la luz por presencia con sensor HC-SR04 y `DimmableLed` (52 pruebas en el host para el firmware ESP32, Flash 78 %, RAM 15 %) y el soporte de doble nodo (entrada y sala de recreación) en la simulación de Wokwi.
 - **Integración completa de Web Application y Mobile Application (Sprint 3).** Se eliminó la dependencia de la fake API y se conectaron tanto la Web Application (migrada a Tailwind CSS v4 y componentes Zard, restringida a administradores, con telemetría real en SmartIOT y gestión de tarjetas RFID) como la nueva aplicación móvil en Flutter (119 pruebas automatizadas en verde, navegación por rol para propietarios, inquilinos y administradores, consulta y pago de deudas con Culqi por unidad, reservas, comunicados, foro, bitácora de accesos y adopción de nodos IoT) contra los diez microservicios reales detrás del `ApiGateway`.
-- **Validación, pruebas y despliegue reproducible.** Las suites automatizadas cerraron en verde en los frentes clave (91 pruebas en `IoT Access Management`, 276 en `Edge Gateway`, 52 en `Firmware ESP32`, 119 en `Mobile Application` y 7 escenarios E2E a través del `ApiGateway`). El stack completo (PostgreSQL/TimescaleDB, RabbitMQ, Mosquitto, 10 microservicios, `ApiGateway` y `Edge Gateway`) se levanta de forma reproducible con Docker Compose y perfil `local`, con exposición remota documentada mediante Cloudflare Tunnel, la Landing Page publicada en GitHub Pages con el Video About-the-Product y la Web Application desplegada en Vercel.
-- **Trabajo en equipo y cumplimiento del Student Outcome.** Los siete integrantes colaboraron de manera sostenida en los 17 repositorios del proyecto mediante GitFlow, Conventional Commits, Semantic Versioning y matrices de líderes y colaboradores (LACX). En el Sprint 3 se planificaron y completaron 18 historias (82 story points) descompuestas en 43 tasks de 4 a 8 horas (264 horas estimadas) con trazabilidad completa en Trello y GitHub.
+- **Validación, pruebas y despliegue reproducible.** Las suites automatizadas cerraron en verde en los frentes clave (91 pruebas en `IoT Access Management`, 276 en `Edge Gateway`, 52 en `Firmware ESP32`, 119 en `Mobile Application` y 7 escenarios E2E a través del `ApiGateway`). Los servicios cloud principales (`edifika-api-gateway`, `edifika-iam`, `edifika-residential`, `edifika-reservation`, `edifika-payment`, `edifika-communications`, `edifika-forum`, `edifika-iot-access`, `edifika-iot-telemetry` y `edifika-web`) quedaron desplegados de forma persistente en **Render** (Docker, región Oregon), complementados por el stack completo reproducible en Docker Compose con perfil `local`, la exposición Edge mediante Cloudflare Tunnel y la Landing Page publicada en GitHub Pages con el Video About-the-Product.
+- **Trabajo en equipo y cumplimiento del Student Outcome.** Los siete integrantes colaboraron de manera sostenida en los 17 repositorios del proyecto mediante GitFlow, Conventional Commits, Semantic Versioning y matrices de líderes y colaboradores (LACX). En el Sprint 3 se consolidaron y completaron 35 historias (170 story points) descompuestas en 60 tasks de 4 a 8 horas (346 horas estimadas) con trazabilidad en Trello y GitHub, alcanzando el **100 % del alcance comprometido del Release 1** (69 ítems únicos / 338 SP del Product Backlog) y dejando 13 ítems (59 SP) priorizados como Release 2.
 
 **Recomendaciones**
 
 - **Medición cuantitativa en un edificio piloto.** Levantar una línea base real (tiempo de conciliación mensual de pagos, índice de morosidad, conflictos en reservas y horas de iluminación innecesaria) durante un piloto controlado de 3 meses para validar cuantitativamente los criterios de éxito de los `Lean UX Hypothesis Statements`.
 - **Ampliación del hardware físico y cobertura IoT.** Extender el montaje físico más allá del nodo de acceso y presencia hacia los nodos de riego automático y medición de consumo eléctrico/hidráulico diseñados en la sección 5.6, incorporando además la sugerencia de las entrevistas de validación (códigos QR en cuartos de máquinas y bombas de agua para historial de mantenimiento).
 - **Endurecimiento de seguridad y operación offline.** Habilitar TLS y autenticación obligatoria en el broker MQTT en producción, rotar periódicamente las credenciales de los Edge Gateways y definir explícitamente una ventana máxima de operación sin conexión (TTL de caché local) para decisiones de acceso autónomas.
-- **Recordatorios automáticos y distribución móvil continua.** Incorporar alertas automáticas por correo y notificaciones push para deudas próximas a vencer (sugerencia recogida en las validaciones con residentes) y automatizar la publicación de nuevas versiones de la aplicación móvil mediante pipelines CI/CD hacia Firebase App Distribution y las tiendas oficiales.
+- **Recordatorios automáticos y distribución móvil continua.** Incorporar alertas automáticas por correo y notificaciones push para deudas próximas a vencer (sugerencia recogida en las validaciones con residentes) y automatizar la publicación de nuevas versiones de la aplicación móvil mediante pipelines CI/CD hacia Google Play Store y Apple App Store.
 - **Mantenimiento de contratos versionados.** Conservar los contratos v1 validados por JSON Schema como fuente única de verdad para cualquier nueva integración entre microservicios y extender las pruebas de contrato a todos los contextos de negocio.
 
 ## Video About-the-Team
@@ -13418,3 +13704,47 @@ A continuación se presenta la relación progresiva de los videos de exposición
 - Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
 - Video About-the-Team (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQAFHGPjvqCfSbLuTEl9PjF8AZZo9DtOweceLhFspC-pODo?e=e5DwYf`
 - Video About-the-Team (YouTube): `https://youtu.be/n-VIc8vqkGM`
+
+<div style="page-break-after: always;"></div>
+
+## Anexo C: Términos y Condiciones del Servicio y Política de Protección de Datos Personales
+
+### C.1. Términos y Condiciones del Servicio (Service Terms & Conditions)
+
+**1. Identificación y aceptación.** El presente documento regula el acceso y uso de la plataforma **Edifika** (Landing Page, Web Application, Mobile Application, servicios cloud, Edge Gateway on-premise y nodos IoT ESP32), operada por la startup **Condomia** (Lima, Perú). El registro de una cuenta de administrador o el uso de credenciales asignadas por la administración del condominio implica la aceptación expresa de estos Términos y Condiciones.
+
+**2. Objeto y alcance del servicio.** Edifika brinda a administradores, propietarios e inquilinos de edificios multifamiliares y condominios herramientas digitales para gestionar edificios y unidades, cuotas y pagos de mantenimiento, reservas de áreas comunes, comunicados oficiales, foro comunitario y automatización IoT (control de accesos con tarjetas RFID, iluminación automática por presencia, riego automático y monitoreo de telemetría).
+
+**3. Cuentas, roles y responsabilidades.**
+- **Administradores (`ADMIN`):** se registran mediante el portal web, son responsables de la veracidad de los datos de los edificios, unidades y residentes vinculados, así como de la asignación, suspensión o revocación de tarjetas RFID y de la moderación de la comunicación oficial.
+- **Propietarios (`OWNER`) e Inquilinos (`TENANT`):** reciben sus credenciales de acceso vinculadas a su unidad por parte de la administración. Cada usuario es responsable de custodiar su contraseña y su tarjeta RFID personal; la cesión no autorizada de credenciales o tarjetas queda prohibida. En la plataforma, la facultad de consultar y pagar deudas de mantenimiento corresponde exclusivamente al rol habilitado sobre su propia unidad.
+
+**4. Pagos, pasarela externa y reglas de morosidad.** Los pagos en línea con tarjeta de crédito, débito o billeteras digitales se procesan mediante la pasarela externa **Culqi** sobre conexiones cifradas HTTPS/TLS. Condomia no almacena números completos de tarjeta ni códigos CVV; únicamente conserva identificadores de transacción y estados de pago para conciliación e historial. Cuando el reglamento del condominio lo establezca, el sistema puede suspender temporalmente el acceso RFID a áreas comunes recreativas en caso de deudas vencidas, restituyéndolo automáticamente al regularizarse el pago o mediante habilitación administrativa de emergencia.
+
+**5. Operación IoT, disponibilidad y diseño *fail-safe*.** El Edge Gateway instalado en el condominio mantiene una copia local en caché de credenciales, reservas vigentes y reglas para continuar operando ante caídas temporales de internet, sincronizando posteriormente los eventos acumulados con la nube. Los nodos físicos siguen un criterio de diseño a prueba de fallos (*fail-safe*): ante un corte de energía eléctrica, las cerraduras electromagnéticas quedan en posición de apertura segura para evitar encierros y las luminarias permanecen apagadas. Condomia no asume responsabilidad por interrupciones derivadas de cortes eléctricos prolongados sin respaldo UPS, fallas de red local del edificio o manipulación física no autorizada de las placas ESP32, lectores RFID o cableado.
+
+**6. Uso aceptable y propiedad intelectual.** Los usuarios se comprometen a utilizar el muro de comunicados y el foro comunitario de manera respetuosa, absteniéndose de difundir contenido ilícito, difamatorio o no relacionado con la convivencia del edificio. El software, la marca Edifika, el diseño visual, los contratos de integración y la documentación son propiedad intelectual de Condomia.
+
+**7. Vigencia y modificaciones.** Condomia podrá actualizar estos Términos y Condiciones por mejoras técnicas, operativas o exigencias regulatorias, notificando previamente a los administradores y residentes mediante comunicado oficial dentro de la plataforma.
+
+---
+
+### C.2. Política de Protección de Datos Personales y Privacidad (Privacy Protection)
+
+**1. Marco normativo.** El tratamiento de datos personales realizado a través de Edifika cumple con la **Ley N.° 29733 — Ley de Protección de Datos Personales** del Perú, su Reglamento aprobado mediante **D.S. N.° 003-2013-JUS** y las disposiciones de seguridad de la información aplicables.
+
+**2. Categorías de datos recolectados.**
+- **Datos de identificación y contacto:** nombres completos, correo electrónico, número telefónico, tipo y número de documento de identidad, rol (`ADMIN`, `OWNER`, `TENANT`), edificio y unidad residencial asignada.
+- **Datos financieros y transaccionales:** detalle de cuotas y deudas de mantenimiento de la unidad, historial de pagos, comprobantes adjuntos e identificadores de operación devueltos por Culqi (sin almacenar datos sensibles de tarjetas bancarias).
+- **Datos operativos y de control de accesos IoT:** identificador UID de tarjeta RFID asignada, bitácoras inmutables de intentos de acceso (fecha/hora en UTC, puerta y resultado `GRANTED`/`DENIED`), reservas de áreas comunes, tokens de dispositivo de Firebase Cloud Messaging (FCM) para notificaciones push y lecturas ambientales/técnicas de sensores (temperatura, humedad, presencia y humedad de suelo, las cuales no identifican personalmente a residentes).
+
+**3. Finalidad y principio de minimización.** Los datos personales se tratan exclusivamente para: (a) autenticar usuarios y controlar permisos por rol; (b) gestionar cobranzas, pagos, constancias y reportes financieros del edificio; (c) coordinar reservas y comunicados oficiales; y (d) autorizar y auditar el ingreso físico a áreas comunes mediante tarjetas RFID. El acceso a la información está estrictamente segmentado por rol y edificio: cada residente solo visualiza sus propias deudas, pagos, reservas y sus propios intentos de acceso; ningún residente puede acceder a la bitácora de otros vecinos ni a la consola de administración IoT.
+
+**4. Medidas técnicas y organizativas de seguridad.**
+- **Autenticación y cifrado:** contraseñas almacenadas únicamente como hash criptográfico (BCrypt), sesiones protegidas con tokens **JWT** firmados y con expiración controlada, y comunicaciones cliente-servidor sobre **HTTPS/TLS** centralizadas en el `ApiGateway`.
+- **Privacidad en credenciales IoT:** el UID de las tarjetas RFID se expone **enmascarado** en consultas y bitácoras (por ejemplo, `****B2C3`) para prevenir su clonación o exposición indebida.
+- **Aislamiento de datos:** arquitectura *Database per Service* con una base PostgreSQL independiente por microservicio y almacenamiento separado de telemetría en TimescaleDB, evitando acceso cruzado entre dominios.
+
+**5. Encargados de tratamiento y transferencias.** Para la prestación del servicio, Edifika intercambia únicamente los datos mínimos necesarios con tres proveedores externos mediante canales cifrados: **Culqi** (procesamiento de pagos), **Cloudinary** (almacenamiento de imágenes de comunicados, foro y comprobantes) y **Firebase Cloud Messaging** (envío de notificaciones push). Condomia no vende, alquila ni cede bases de datos personales a terceros con fines comerciales.
+
+**6. Conservación de datos y derechos ARCO.** Los datos se conservan mientras el usuario mantenga vínculo activo con el condominio y durante el plazo necesario para cumplir obligaciones contables y de auditoría de la junta de propietarios. Todo titular de datos personales puede ejercer en cualquier momento sus derechos **ARCO** (**Acceso, Rectificación, Cancelación y Oposición**), así como revocar su consentimiento, enviando una solicitud a `privacidad@edifika.pe` o `contacto@edifika.pe` (Av. Primavera 2390, Santiago de Surco, Lima), la cual será atendida dentro de los plazos establecidos por la Ley N.° 29733.
