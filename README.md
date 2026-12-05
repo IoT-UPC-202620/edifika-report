@@ -7667,8 +7667,10 @@ Los URLs de los repositorios del proyecto son los siguientes:
 URLs de despliegue vigentes:
 
 - **Landing Page (GitHub Pages):** `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- **Frontend Web Application (Render):** `https://edifika-web.onrender.com/`
 - **Frontend Web Application (Vercel):** `https://edifika-frontend.vercel.app/`
 - **Simulación del nodo ESP32 (Wokwi):** `https://wokwi.com/projects/480757330574642177`
+- **Simulación del riego automático (Wokwi):** `https://wokwi.com/projects/482495711753968641`
 
 En el caso de **Web Services**, cada repositorio incluye su proyecto Spring Boot configurado con Maven (`pom.xml`), su `Dockerfile`, el código fuente en `src/main`, las pruebas automatizadas en `src/test` y la especificación OpenAPI generada con springdoc. En el caso de `Edifika-IoT-Platform`, el repositorio agrupa los contratos JSON Schema v1, la orquestación Docker Compose y las pruebas de punta a punta con escenarios Gherkin.
 
@@ -12518,6 +12520,18 @@ Al recibir el comando `identify`, el nodo parpadea en blanco y emite un tono dur
 
 ![Execution Evidence](assets/img/s3-wokwi-identificar-placa.jpeg)
 
+**Embedded Application (riego automático en Wokwi):**
+
+El nodo de riego automático (firmware `riego-0.1.0`, construido sobre el framework ModestIoT) controla dos zonas de áreas verdes. Cada zona tiene un sensor de humedad del suelo, representado en la simulación por un potenciómetro (0 % seco, 100 % húmedo), y un aspersor, representado por un módulo relé y un LED azul. Cuando la humedad de una zona baja del umbral de 35 %, el nodo activa su aspersor y lo apaga al recuperarse la humedad. Cada zona se publica como un dispositivo `IRRIGATION` (`riego-wokwi-z1` y `riego-wokwi-z2`) siguiendo el contrato MQTT v1 del Edge Gateway: un `heartbeat` cada 15 s y lecturas en `readings` con el sensor `soil_moisture` (%), enviado cada minuto o cuando cambia 3 puntos, y el estado `sprinkler` (1/0) en cada cambio. El Edge Gateway reenvía estos eventos a la nube.
+
+Proyecto en Wokwi: [https://wokwi.com/projects/482495711753968641](https://wokwi.com/projects/482495711753968641)
+
+Vista del Circuito de Riego:
+
+El ESP32 lee la humedad de las dos zonas en los pines 34 y 35 y acciona los aspersores mediante los relés conectados a los pines 16 y 17.
+
+![Execution Evidence](assets/img/s3-wokwi-riego-circuito.jpeg)
+
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de documentación de los Web Services que se crearon o modificaron durante el Sprint 3. Cada microservicio genera su especificación OpenAPI con springdoc y publica Swagger UI en su propio puerto; todos los endpoints se consumen a través del ApiGateway (`http://localhost:8080/api/v1`). Debajo de cada tabla se muestra la ejecución del endpoint desde Swagger UI con el token JWT del rol correspondiente.
@@ -12686,7 +12700,7 @@ Stack de punta a punta con los microservicios IoT, el ApiGateway, el Edge Gatewa
 
 **3. Web Application**
 
-La Web Application se encuentra desplegada en Vercel en [https://edifika-frontend.vercel.app/](https://edifika-frontend.vercel.app/) y consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponer un entorno local fuera de la red durante demostraciones o pruebas de integración con el stack Docker, la configuración `tunnel` (`npm run start:tunnel`) apunta a la URL pública del túnel (Cloudflare Tunnel / ngrok) y agrega el interceptor correspondiente:
+La Web Application se encuentra desplegada en Render en [https://edifika-web.onrender.com/](https://edifika-web.onrender.com/) y consume el ApiGateway configurado en `serverBaseUrl` del archivo `environment.ts`. Para exponer un entorno local fuera de la red durante demostraciones o pruebas de integración con el stack Docker, la configuración `tunnel` (`npm run start:tunnel`) apunta a la URL pública del túnel (Cloudflare Tunnel / ngrok) y agrega el interceptor correspondiente:
 
 ```bash
 pnpm install
@@ -12695,6 +12709,19 @@ npm run start:tunnel     # ApiGateway expuesto por túnel HTTPS
 ```
 
 Además, el repositorio `Edifika-IoT-Platform` incluye la guía `EXPOSICION-CLOUDFLARE.md` (commit `af3f028`) para exponer públicamente el `ApiGateway`, RabbitMQ y Mosquitto mediante Cloudflare Tunnel (complementando las evidencias de túneles registradas en la sección 6.2.2.8).
+
+
+Despliegue de la Web Application en Render: la pantalla de inicio de sesión carga desde `edifika-web.onrender.com/login`.
+
+![Deployment Evidence](assets/img/deploy0.jpeg)
+
+Tras iniciar sesión como administrador, se muestra el Dashboard Overview con la ocupación, los pagos pendientes, el desempeño financiero y el Community Wall.
+
+![Deployment Evidence](assets/img/deploy2.jpeg)
+
+Módulo SmartIOT desplegado: resumen del edificio con iluminaria, riego automático y control de accesos, croquis del edificio y telemetría.
+
+![Deployment Evidence](assets/img/deploy1.jpeg)
 
 ---
 
@@ -12883,9 +12910,31 @@ En esta sección se presentan las actividades de validación de Edifika con usua
 | **Foto entrevista** | <img src="assets/img/validacion-administrador.png" alt="César Villalobos" /> |
 | **Resumen** | César, administrador de edificios en la empresa GWM EIRL, recorrió la Web Application desde el dashboard, la gestión de unidades y residentes, el calendario y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT, y luego la vista del administrador en la Mobile Application, donde se registró una tarjeta RFID y se abrió la puerta del nodo. Felicitó al equipo y consideró que la demo está bien estructurada y que la tecnología es un beneficio para la labor del administrador. Valoró especialmente el manejo de tarjetas, porque la opción de otorgar o retirar el acceso a una persona es un método fuerte de presión para la cobranza y permite controlar el uso de las áreas compartidas y de las reservas. Señaló que la aplicación móvil está ordenada y que muestra información puntual sin sobrecargar la pantalla, algo que considera clave para que ni el administrador ni el residente se confundan al navegar. Como mejora, sugirió incorporar códigos QR en cuartos de máquinas y de bombas de agua para registrar automáticamente quién ingresa y consultar el historial de mantenimiento de cada equipo, una funcionalidad que su empresa ya busca. |
 
+| **ENTREVISTA 2** | |
+|---|---|
+| **Nombre entrevistado** | Anthony Barrientos |
+| **Edad** | 25 años |
+| **Distrito** | San Miguel |
+| **Fecha y hora** | 4 de diciembre de 2026 – 09:20 p. m. |
+| **Duración** | 00:09:26 |
+| **Link del video** | [Ver video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQC01gFq1mDTRposn3vkq-M8AQ4YT1FBncZyNsoqDXjG0Pg?e=m5CpzW&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Foto entrevista** | <img src="assets/img/validacion-administrador-2.jpeg" alt="Anthony Barrientos" /> |
+| **Resumen** | Anthony administra tres edificios ubicados en Comas, San Miguel y San Isidro. Recorrió la Web Application desplegada: el dashboard, la gestión de unidades y residentes, el calendario y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT con la iluminación, el riego automático, el control de accesos y las tarjetas RFID. Consideró práctico el dashboard porque le permite ver de manera rápida y ordenada cómo se encuentra el edificio, y calificó como sencillo e intuitivo el registro de edificios, unidades y residentes, sin dificultades durante el proceso. Señaló que las reglas de las áreas comunes son concretas y permiten organizar las reservas y evitar inconvenientes entre los residentes, y que la vista de finanzas se entiende con facilidad y ayuda a llevar un mejor control de los pagos y de la morosidad. Afirmó que usaría el muro de la comunidad en lugar de WhatsApp para centralizar la comunicación y tener toda la información del edificio en un mismo lugar. Valoró como una excelente función otorgar o retirar el acceso con la tarjeta RFID y consultar los intentos denegados, por el control y la seguridad que da sobre quién ingresa al edificio, y encontró cómodo e innovador registrar una tarjeta desde el celular. Lo que más le gustó fue reunir varias herramientas útiles en una sola plataforma; como mejora, sugirió agregar más opciones de personalización y de notificaciones. |
+
+| **ENTREVISTA 3** | |
+|---|---|
+| **Nombre entrevistado** | Claudia Cristóbal |
+| **Edad** | 25 años |
+| **Distrito** | San Miguel |
+| **Fecha y hora** | 4 de diciembre de 2026 – 09:48 p. m. |
+| **Duración** | 00:08:02 |
+| **Link del video** | [Ver video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQCXfMETT4uXQKzXWEQt0MS2ATINyhRNwrHAhdHMorcrPEM?e=7TsxL4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Foto entrevista** | <img src="assets/img/validacion-administrador-3.jpeg" alt="Claudia Cristóbal" /> |
+| **Resumen** | Claudia administra doce edificios ubicados en San Miguel, San Isidro y Barranco. Recorrió la Web Application desplegada: el dashboard, la gestión de unidades y residentes, la reserva y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT con la iluminación, el riego automático por zonas y el control de accesos. Consideró muy útil el dashboard como vista rápida del edificio y destacó que la aplicación es fácil de acceder. Le pareció sencillo registrar a los residentes y señaló que las reglas de las áreas comunes (precio, horas y ocupantes) cubren lo que necesita controlar, por lo que el registro y la consulta de horarios le resultan simples y útiles. Indicó que la vista de finanzas deja claro quién debe y cuánto se ha recaudado. Prefiere el muro de la comunidad frente a WhatsApp porque es más sencillo y reúne además el reglamento interno del edificio. Calificó como muy útil y eficaz otorgar o retirar el acceso con la tarjeta RFID y consultar los intentos denegados, y encontró muy sencillo registrar la tarjeta desde el celular, tanto para ella como para los residentes. En general, le gustó toda la solución por su utilidad para el control de sus edificios y no identificó aspectos que mejorar. |
+
 #### Segmento objetivo: Propietarios e Inquilinos
 
-| **ENTREVISTA 2** | |
+| **ENTREVISTA 4** | |
 |---|---|
 | **Nombre entrevistado** | Alejandra Pollack |
 | **Edad** | 45 años |
@@ -13341,6 +13390,7 @@ A continuación se presenta la relación progresiva de los videos de exposición
 
 *Despliegues*
 - Landing Page (GitHub Pages): `https://iot-upc-202620.github.io/Iot-LandingPage/`
+- Frontend Web Application (Render): `https://edifika-web.onrender.com/`
 - Frontend Web Application (Vercel): `https://edifika-frontend.vercel.app/`
 
 *Gestión del proyecto (Trello)*
@@ -13357,9 +13407,12 @@ A continuación se presenta la relación progresiva de los videos de exposición
 
 *Simulación IoT*
 - Simulación del nodo ESP32 en Wokwi: `https://wokwi.com/projects/480757330574642177`
+- Simulación del riego automático en Wokwi: `https://wokwi.com/projects/482495711753968641`
 
 *Videos*
 - Entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
+- Entrevista de validación con administrador (Anthony Barrientos): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQC01gFq1mDTRposn3vkq-M8AQ4YT1FBncZyNsoqDXjG0Pg?e=m5CpzW`
+- Entrevista de validación con administrador (Claudia Cristóbal): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQCXfMETT4uXQKzXWEQt0MS2ATINyhRNwrHAhdHMorcrPEM?e=7TsxL4`
 - Entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
 - Video About-the-Product (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74`
 - Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
