@@ -7670,6 +7670,7 @@ URLs de despliegue vigentes:
 - **Frontend Web Application (Render):** `https://edifika-web.onrender.com/`
 - **Frontend Web Application (Vercel):** `https://edifika-frontend.vercel.app/`
 - **Simulación del nodo ESP32 (Wokwi):** `https://wokwi.com/projects/480757330574642177`
+- **Simulación del riego automático (Wokwi):** `https://wokwi.com/projects/482495711753968641`
 
 En el caso de **Web Services**, cada repositorio incluye su proyecto Spring Boot configurado con Maven (`pom.xml`), su `Dockerfile`, el código fuente en `src/main`, las pruebas automatizadas en `src/test` y la especificación OpenAPI generada con springdoc. En el caso de `Edifika-IoT-Platform`, el repositorio agrupa los contratos JSON Schema v1, la orquestación Docker Compose y las pruebas de punta a punta con escenarios Gherkin.
 
@@ -12519,6 +12520,18 @@ Al recibir el comando `identify`, el nodo parpadea en blanco y emite un tono dur
 
 ![Execution Evidence](assets/img/s3-wokwi-identificar-placa.jpeg)
 
+**Embedded Application (riego automático en Wokwi):**
+
+El nodo de riego automático (firmware `riego-0.1.0`, construido sobre el framework ModestIoT) controla dos zonas de áreas verdes. Cada zona tiene un sensor de humedad del suelo, representado en la simulación por un potenciómetro (0 % seco, 100 % húmedo), y un aspersor, representado por un módulo relé y un LED azul. Cuando la humedad de una zona baja del umbral de 35 %, el nodo activa su aspersor y lo apaga al recuperarse la humedad. Cada zona se publica como un dispositivo `IRRIGATION` (`riego-wokwi-z1` y `riego-wokwi-z2`) siguiendo el contrato MQTT v1 del Edge Gateway: un `heartbeat` cada 15 s y lecturas en `readings` con el sensor `soil_moisture` (%), enviado cada minuto o cuando cambia 3 puntos, y el estado `sprinkler` (1/0) en cada cambio. El Edge Gateway reenvía estos eventos a la nube.
+
+Proyecto en Wokwi: [https://wokwi.com/projects/482495711753968641](https://wokwi.com/projects/482495711753968641)
+
+Vista del Circuito de Riego:
+
+El ESP32 lee la humedad de las dos zonas en los pines 34 y 35 y acciona los aspersores mediante los relés conectados a los pines 16 y 17.
+
+![Execution Evidence](assets/img/s3-wokwi-riego-circuito.jpeg)
+
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de documentación de los Web Services que se crearon o modificaron durante el Sprint 3. Cada microservicio genera su especificación OpenAPI con springdoc y publica Swagger UI en su propio puerto; todos los endpoints se consumen a través del ApiGateway (`http://localhost:8080/api/v1`). Debajo de cada tabla se muestra la ejecución del endpoint desde Swagger UI con el token JWT del rol correspondiente.
@@ -13372,6 +13385,7 @@ A continuación se presenta la relación progresiva de los videos de exposición
 
 *Simulación IoT*
 - Simulación del nodo ESP32 en Wokwi: `https://wokwi.com/projects/480757330574642177`
+- Simulación del riego automático en Wokwi: `https://wokwi.com/projects/482495711753968641`
 
 *Videos*
 - Entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
