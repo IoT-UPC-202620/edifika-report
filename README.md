@@ -12910,9 +12910,31 @@ En esta sección se presentan las actividades de validación de Edifika con usua
 | **Foto entrevista** | <img src="assets/img/validacion-administrador.png" alt="César Villalobos" /> |
 | **Resumen** | César, administrador de edificios en la empresa GWM EIRL, recorrió la Web Application desde el dashboard, la gestión de unidades y residentes, el calendario y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT, y luego la vista del administrador en la Mobile Application, donde se registró una tarjeta RFID y se abrió la puerta del nodo. Felicitó al equipo y consideró que la demo está bien estructurada y que la tecnología es un beneficio para la labor del administrador. Valoró especialmente el manejo de tarjetas, porque la opción de otorgar o retirar el acceso a una persona es un método fuerte de presión para la cobranza y permite controlar el uso de las áreas compartidas y de las reservas. Señaló que la aplicación móvil está ordenada y que muestra información puntual sin sobrecargar la pantalla, algo que considera clave para que ni el administrador ni el residente se confundan al navegar. Como mejora, sugirió incorporar códigos QR en cuartos de máquinas y de bombas de agua para registrar automáticamente quién ingresa y consultar el historial de mantenimiento de cada equipo, una funcionalidad que su empresa ya busca. |
 
+| **ENTREVISTA 2** | |
+|---|---|
+| **Nombre entrevistado** | Anthony Barrientos |
+| **Edad** | 25 años |
+| **Distrito** | San Miguel |
+| **Fecha y hora** | 4 de diciembre de 2026 – 09:20 p. m. |
+| **Duración** | 00:09:26 |
+| **Link del video** | [Ver video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQC01gFq1mDTRposn3vkq-M8AQ4YT1FBncZyNsoqDXjG0Pg?e=m5CpzW&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Foto entrevista** | <img src="assets/img/validacion-administrador-2.jpeg" alt="Anthony Barrientos" /> |
+| **Resumen** | Anthony administra tres edificios ubicados en Comas, San Miguel y San Isidro. Recorrió la Web Application desplegada: el dashboard, la gestión de unidades y residentes, el calendario y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT con la iluminación, el riego automático, el control de accesos y las tarjetas RFID. Consideró práctico el dashboard porque le permite ver de manera rápida y ordenada cómo se encuentra el edificio, y calificó como sencillo e intuitivo el registro de edificios, unidades y residentes, sin dificultades durante el proceso. Señaló que las reglas de las áreas comunes son concretas y permiten organizar las reservas y evitar inconvenientes entre los residentes, y que la vista de finanzas se entiende con facilidad y ayuda a llevar un mejor control de los pagos y de la morosidad. Afirmó que usaría el muro de la comunidad en lugar de WhatsApp para centralizar la comunicación y tener toda la información del edificio en un mismo lugar. Valoró como una excelente función otorgar o retirar el acceso con la tarjeta RFID y consultar los intentos denegados, por el control y la seguridad que da sobre quién ingresa al edificio, y encontró cómodo e innovador registrar una tarjeta desde el celular. Lo que más le gustó fue reunir varias herramientas útiles en una sola plataforma; como mejora, sugirió agregar más opciones de personalización y de notificaciones. |
+
+| **ENTREVISTA 3** | |
+|---|---|
+| **Nombre entrevistado** | Claudia Cristóbal |
+| **Edad** | 25 años |
+| **Distrito** | San Miguel |
+| **Fecha y hora** | 4 de diciembre de 2026 – 09:48 p. m. |
+| **Duración** | 00:08:02 |
+| **Link del video** | [Ver video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQCXfMETT4uXQKzXWEQt0MS2ATINyhRNwrHAhdHMorcrPEM?e=7TsxL4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Foto entrevista** | <img src="assets/img/validacion-administrador-3.jpeg" alt="Claudia Cristóbal" /> |
+| **Resumen** | Claudia administra doce edificios ubicados en San Miguel, San Isidro y Barranco. Recorrió la Web Application desplegada: el dashboard, la gestión de unidades y residentes, la reserva y las reglas de las áreas comunes, la vista de finanzas, el muro de la comunidad, el centro de documentación y el módulo SmartIoT con la iluminación, el riego automático por zonas y el control de accesos. Consideró muy útil el dashboard como vista rápida del edificio y destacó que la aplicación es fácil de acceder. Le pareció sencillo registrar a los residentes y señaló que las reglas de las áreas comunes (precio, horas y ocupantes) cubren lo que necesita controlar, por lo que el registro y la consulta de horarios le resultan simples y útiles. Indicó que la vista de finanzas deja claro quién debe y cuánto se ha recaudado. Prefiere el muro de la comunidad frente a WhatsApp porque es más sencillo y reúne además el reglamento interno del edificio. Calificó como muy útil y eficaz otorgar o retirar el acceso con la tarjeta RFID y consultar los intentos denegados, y encontró muy sencillo registrar la tarjeta desde el celular, tanto para ella como para los residentes. En general, le gustó toda la solución por su utilidad para el control de sus edificios y no identificó aspectos que mejorar. |
+
 #### Segmento objetivo: Propietarios e Inquilinos
 
-| **ENTREVISTA 2** | |
+| **ENTREVISTA 4** | |
 |---|---|
 | **Nombre entrevistado** | Alejandra Pollack |
 | **Edad** | 45 años |
@@ -13389,6 +13411,8 @@ A continuación se presenta la relación progresiva de los videos de exposición
 
 *Videos*
 - Entrevista de validación con administrador: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQCMWyDfh3GjSJxI7tyfzjDjAUxvfiOOBlz39_am3KL7yeo?e=xTeDdS`
+- Entrevista de validación con administrador (Anthony Barrientos): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQC01gFq1mDTRposn3vkq-M8AQ4YT1FBncZyNsoqDXjG0Pg?e=m5CpzW`
+- Entrevista de validación con administrador (Claudia Cristóbal): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311086_upc_edu_pe/IQCXfMETT4uXQKzXWEQt0MS2ATINyhRNwrHAhdHMorcrPEM?e=7TsxL4`
 - Entrevista de validación con residente: `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310358_upc_edu_pe/IQAKo52ws3fIT4ydDvMAIxRDAR1unsFeWHGjhMqPuKdPLNo?e=SRJkk2`
 - Video About-the-Product (Microsoft Stream): `https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321281_upc_edu_pe/IQBi8duM2UIISKWkzocmIKmZAfoRZZ6Iur-dpbPPD4gmlA4?e=FsDB74`
 - Video About-the-Product (YouTube): `https://youtu.be/CJinGEn0ado`
